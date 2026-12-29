@@ -1,9 +1,5 @@
 import type { NextConfig } from "next";
 
-const apiInternalUrl = (
-  process.env.API_INTERNAL_URL ?? "http://localhost:8080"
-).replace(/\/+$/, "");
-
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "DENY" },
@@ -21,17 +17,6 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
-  },
-  async rewrites() {
-    // Development and direct web access proxy /api to the Go API so browser
-    // cookies stay first-party. In the reference production deployment, Caddy
-    // routes /api/* straight to the API before requests reach Next.js.
-    return [
-      {
-        source: "/api/:path*",
-        destination: `${apiInternalUrl}/api/:path*`,
-      },
-    ];
   },
   async headers() {
     return [

@@ -9,8 +9,7 @@
     "binding": "ASSETS"
   },
   "vars": {
-    // Replace with your published InstaBox HTTPS URL (no trailing slash).
-    "API_INTERNAL_URL": "https://8080-<machine-id>.<instabox-domain>"
+    "API_INTERNAL_URL": "https://8080-agribgzkwajydryqweectl5qgy.instabox.tech"
   },
   "triggers": {
     // 14:55 and 14:58 UTC == 20:25 and 20:28 IST (wakes InstaBox before the 20:30 IST reminder job).
