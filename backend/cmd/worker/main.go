@@ -69,6 +69,8 @@ func run(args []string) error {
 	provider := cfg.ActiveEmailProvider()
 	fromEmail := cfg.EffectiveFromEmail()
 	switch provider {
+	case config.EmailProviderAppsScript:
+		sender = email.NewAppsScriptClient(cfg.GASWebhookURL, cfg.GASWebhookSecret, nil)
 	case config.EmailProviderSMTP:
 		sender = email.NewSMTPClient(email.SMTPConfig{
 			Host:     cfg.SMTPHost,

@@ -330,3 +330,61 @@ func TestSMTPEmailConfiguration(t *testing.T) {
 		t.Error("ValidateWorker() accepted missing SMTP credentials")
 	}
 }
+
+func TestAppsScriptEmailConfiguration(t *testing.T) {
+	t.Parallel()
+
+	env := baseEnv()
+	env["GAS_WEBHOOK_URL"] = "https://script.google.com/macros/s/abc/exec"
+	env["GAS_WEBHOOK_SECRET"] = "secret-hex-token"
+	cfg, err := LoadFrom(lookupFrom(env))
+	if err != nil {
+		t.Fatalf("LoadFrom(apps_script) error = %v", err)
+	}
+	if got := cfg.ActiveEmailProvider(); got != EmailProviderAppsScript {
+		t.Errorf("ActiveEmailProvider() = %q, want apps_script", got)
+	}
+	if got := cfg.EffectiveFromEmail(); got != "CS Grind Year" {
+		t.Errorf("EffectiveFromEmail() = %q, want CS Grind Year", got)
+	}
+	if err := cfg.ValidateWorker(); err != nil {
+		t.Errorf("ValidateWorker() error = %v", err)
+	}
+
+	// Explicit EMAIL_PROVIDER=apps_script overrides SMTP credentials.
+	both := baseEnv()
+	both["EMAIL_PROVIDER"] = "apps_script"
+	both["SMTP_USERNAME"] = "me@gmail.com"
+	both["SMTP_PASSWORD"] = "app-pass"
+	both["GAS_WEBHOOK_URL"] = "https://script.google.com/macros/s/abc/exec"
+	both["GAS_WEBHOOK_SECRET"] = "secret-hex-token"
+	both["GAS_FROM_EMAIL"] = "CS Grind Year <me@gmail.com>"
+	cfg, err = LoadFrom(lookupFrom(both))
+	if err != nil {
+		t.Fatalf("LoadFrom(both) error = %v", err)
+	}
+	if cfg.ActiveEmailProvider() != EmailProviderAppsScript || cfg.EffectiveFromEmail() != "CS Grind Year <me@gmail.com>" {
+		t.Fatalf("unexpected apps_script override: provider=%q from=%q", cfg.ActiveEmailProvider(), cfg.EffectiveFromEmail())
+	}
+
+	for _, bad := range []struct {
+		name string
+		env  map[string]string
+	}{
+		{"unpaired url", map[string]string{"GAS_WEBHOOK_URL": "https://script.google.com/macros/s/abc/exec"}},
+		{"unpaired secret", map[string]string{"GAS_WEBHOOK_SECRET": "secret"}},
+		{"http url rejected", map[string]string{"GAS_WEBHOOK_URL": "http://script.google.com/macros/s/abc/exec", "GAS_WEBHOOK_SECRET": "secret"}},
+		{"bad from", map[string]string{"GAS_WEBHOOK_URL": "https://script.google.com/macros/s/abc/exec", "GAS_WEBHOOK_SECRET": "secret", "GAS_FROM_EMAIL": "invalid"}},
+	} {
+		t.Run(bad.name, func(t *testing.T) {
+			t.Parallel()
+			values := baseEnv()
+			for k, v := range bad.env {
+				values[k] = v
+			}
+			if _, err := LoadFrom(lookupFrom(values)); err == nil {
+				t.Fatalf("expected error for %s", bad.name)
+			}
+		})
+	}
+}

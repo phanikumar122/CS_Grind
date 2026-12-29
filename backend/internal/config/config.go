@@ -19,8 +19,9 @@ const (
 	EnvTest        = "test"
 	EnvProduction  = "production"
 
-	EmailProviderResend = "resend"
-	EmailProviderSMTP   = "smtp"
+	EmailProviderResend     = "resend"
+	EmailProviderSMTP       = "smtp"
+	EmailProviderAppsScript = "apps_script"
 
 	defaultHTTPAddr        = ":8080"
 	defaultAppBaseURL      = "http://localhost:3000"
@@ -53,6 +54,9 @@ type Config struct {
 	SMTPUsername         string
 	SMTPPassword         string
 	SMTPFromEmail        string
+	GASWebhookURL        string
+	GASWebhookSecret     string
+	GASFromEmail         string
 	ReminderCatchUpUntil string
 }
 
@@ -95,6 +99,9 @@ func LoadFrom(lookup func(string) (string, bool)) (Config, error) {
 		SMTPUsername:         get("SMTP_USERNAME", ""),
 		SMTPPassword:         get("SMTP_PASSWORD", ""),
 		SMTPFromEmail:        get("SMTP_FROM_EMAIL", ""),
+		GASWebhookURL:        get("GAS_WEBHOOK_URL", ""),
+		GASWebhookSecret:     get("GAS_WEBHOOK_SECRET", ""),
+		GASFromEmail:         get("GAS_FROM_EMAIL", ""),
 		ReminderCatchUpUntil: get("REMINDER_CATCHUP_UNTIL", "22:00"),
 	}
 
@@ -194,9 +201,9 @@ func LoadFrom(lookup func(string) (string, bool)) (Config, error) {
 	}
 
 	switch cfg.EmailProvider {
-	case "", EmailProviderResend, EmailProviderSMTP:
+	case "", EmailProviderResend, EmailProviderSMTP, EmailProviderAppsScript:
 	default:
-		return Config{}, fmt.Errorf("EMAIL_PROVIDER must be one of %q, %q, or empty; got %q", EmailProviderResend, EmailProviderSMTP, cfg.EmailProvider)
+		return Config{}, fmt.Errorf("EMAIL_PROVIDER must be one of %q, %q, %q, or empty; got %q", EmailProviderResend, EmailProviderSMTP, EmailProviderAppsScript, cfg.EmailProvider)
 	}
 	if cfg.SMTPHost == "" {
 		cfg.SMTPHost = defaultSMTPHost
@@ -219,19 +226,36 @@ func LoadFrom(lookup func(string) (string, bool)) (Config, error) {
 			return Config{}, fmt.Errorf("SMTP_FROM_EMAIL: %w", err)
 		}
 	}
+	if (cfg.GASWebhookURL == "") != (cfg.GASWebhookSecret == "") {
+		return Config{}, errors.New("GAS_WEBHOOK_URL and GAS_WEBHOOK_SECRET must be set together")
+	}
+	if cfg.GASWebhookURL != "" {
+		u, err := url.Parse(cfg.GASWebhookURL)
+		if err != nil || u.Scheme != "https" || u.Host == "" {
+			return Config{}, errors.New("GAS_WEBHOOK_URL must be a valid https URL")
+		}
+	}
+	if cfg.GASFromEmail != "" {
+		if err := validateEmailAddress(cfg.GASFromEmail); err != nil {
+			return Config{}, fmt.Errorf("GAS_FROM_EMAIL: %w", err)
+		}
+	}
 	return cfg, nil
 }
 
-// ActiveEmailProvider returns the selected email provider ("smtp" or "resend"),
+// ActiveEmailProvider returns the selected email provider ("resend", "apps_script", or "smtp"),
 // or "" when no provider is configured. Explicit EMAIL_PROVIDER takes precedence;
 // otherwise Resend is preferred when configured to preserve backward compatibility.
 func (c Config) ActiveEmailProvider() string {
 	switch c.EmailProvider {
-	case EmailProviderResend, EmailProviderSMTP:
+	case EmailProviderResend, EmailProviderSMTP, EmailProviderAppsScript:
 		return c.EmailProvider
 	}
 	if c.ResendAPIKey != "" {
 		return EmailProviderResend
+	}
+	if c.GASWebhookURL != "" && c.GASWebhookSecret != "" {
+		return EmailProviderAppsScript
 	}
 	if c.SMTPUsername != "" && c.SMTPPassword != "" {
 		return EmailProviderSMTP
@@ -242,6 +266,11 @@ func (c Config) ActiveEmailProvider() string {
 // EffectiveFromEmail returns the sender address for the active email provider.
 func (c Config) EffectiveFromEmail() string {
 	switch c.ActiveEmailProvider() {
+	case EmailProviderAppsScript:
+		if c.GASFromEmail != "" {
+			return c.GASFromEmail
+		}
+		return "CS Grind Year"
 	case EmailProviderSMTP:
 		if c.SMTPFromEmail != "" {
 			return c.SMTPFromEmail
@@ -266,6 +295,16 @@ func (c Config) ReminderCatchUpHourMinute() (hour, minute int) {
 // ValidateWorker checks configuration required only by the reminder worker.
 func (c Config) ValidateWorker() error {
 	switch c.ActiveEmailProvider() {
+	case EmailProviderAppsScript:
+		if strings.TrimSpace(c.GASWebhookURL) == "" || strings.TrimSpace(c.GASWebhookSecret) == "" {
+			return errors.New("GAS_WEBHOOK_URL and GAS_WEBHOOK_SECRET are required for apps_script email")
+		}
+		if c.GASFromEmail != "" {
+			if err := validateEmailAddress(c.GASFromEmail); err != nil {
+				return fmt.Errorf("GAS_FROM_EMAIL must be a valid address: %q", c.GASFromEmail)
+			}
+		}
+		return nil
 	case EmailProviderSMTP:
 		if strings.TrimSpace(c.SMTPHost) == "" {
 			return errors.New("SMTP_HOST is required for SMTP email")
@@ -293,7 +332,7 @@ func (c Config) ValidateWorker() error {
 		}
 		return nil
 	default:
-		return errors.New("email provider is required for the worker (set RESEND_API_KEY/RESEND_FROM_EMAIL or SMTP_USERNAME/SMTP_PASSWORD)")
+		return errors.New("email provider is required for the worker (set RESEND_API_KEY/RESEND_FROM_EMAIL, GAS_WEBHOOK_URL/GAS_WEBHOOK_SECRET, or SMTP_USERNAME/SMTP_PASSWORD)")
 	}
 }
 

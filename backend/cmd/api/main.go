@@ -54,6 +54,10 @@ func run() error {
 	var sender email.Sender
 	fromEmail := cfg.EffectiveFromEmail()
 	switch cfg.ActiveEmailProvider() {
+	case config.EmailProviderAppsScript:
+		if cfg.GASWebhookURL != "" && cfg.GASWebhookSecret != "" {
+			sender = email.NewAppsScriptClient(cfg.GASWebhookURL, cfg.GASWebhookSecret, nil)
+		}
 	case config.EmailProviderSMTP:
 		if fromEmail != "" {
 			sender = email.NewSMTPClient(email.SMTPConfig{
