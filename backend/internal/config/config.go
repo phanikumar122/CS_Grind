@@ -19,10 +19,15 @@ const (
 	EnvTest        = "test"
 	EnvProduction  = "production"
 
+	EmailProviderResend = "resend"
+	EmailProviderSMTP   = "smtp"
+
 	defaultHTTPAddr        = ":8080"
 	defaultAppBaseURL      = "http://localhost:3000"
 	defaultAllowedOrigins  = "http://localhost:3000"
 	defaultSessionTTLHours = 720
+	defaultSMTPHost        = "smtp.gmail.com"
+	defaultSMTPPort        = 587
 )
 
 // Config holds validated runtime configuration for the API process.
@@ -40,8 +45,14 @@ type Config struct {
 	SessionTTL           time.Duration
 	TrustedProxyCIDRs    []string
 	LogLevel             slog.Level
+	EmailProvider        string
 	ResendAPIKey         string
 	ResendFromEmail      string
+	SMTPHost             string
+	SMTPPort             int
+	SMTPUsername         string
+	SMTPPassword         string
+	SMTPFromEmail        string
 	ReminderCatchUpUntil string
 }
 
@@ -76,8 +87,14 @@ func LoadFrom(lookup func(string) (string, bool)) (Config, error) {
 		DatabaseURL:          get("DATABASE_URL", ""),
 		AppBaseURL:           get("APP_BASE_URL", defaultAppBaseURL),
 		LogLevel:             slog.LevelInfo,
+		EmailProvider:        strings.ToLower(get("EMAIL_PROVIDER", "")),
 		ResendAPIKey:         get("RESEND_API_KEY", ""),
 		ResendFromEmail:      get("RESEND_FROM_EMAIL", ""),
+		SMTPHost:             get("SMTP_HOST", defaultSMTPHost),
+		SMTPPort:             defaultSMTPPort,
+		SMTPUsername:         get("SMTP_USERNAME", ""),
+		SMTPPassword:         get("SMTP_PASSWORD", ""),
+		SMTPFromEmail:        get("SMTP_FROM_EMAIL", ""),
 		ReminderCatchUpUntil: get("REMINDER_CATCHUP_UNTIL", "22:00"),
 	}
 
@@ -175,7 +192,66 @@ func LoadFrom(lookup func(string) (string, bool)) (Config, error) {
 	if (cfg.GitHubClientID == "") != (cfg.GitHubClientSecret == "") {
 		return Config{}, errors.New("GITHUB_CLIENT_ID and GITHUB_CLIENT_SECRET must be set together")
 	}
+
+	switch cfg.EmailProvider {
+	case "", EmailProviderResend, EmailProviderSMTP:
+	default:
+		return Config{}, fmt.Errorf("EMAIL_PROVIDER must be one of %q, %q, or empty; got %q", EmailProviderResend, EmailProviderSMTP, cfg.EmailProvider)
+	}
+	if cfg.SMTPHost == "" {
+		cfg.SMTPHost = defaultSMTPHost
+	}
+	if raw, ok := lookup("SMTP_PORT"); ok && strings.TrimSpace(raw) != "" {
+		parsed, err := strconv.Atoi(strings.TrimSpace(raw))
+		if err != nil {
+			return Config{}, fmt.Errorf("SMTP_PORT: %w", err)
+		}
+		if parsed < 1 || parsed > 65535 {
+			return Config{}, fmt.Errorf("SMTP_PORT must be between 1 and 65535; got %d", parsed)
+		}
+		cfg.SMTPPort = parsed
+	}
+	if (cfg.SMTPUsername == "") != (cfg.SMTPPassword == "") {
+		return Config{}, errors.New("SMTP_USERNAME and SMTP_PASSWORD must be set together")
+	}
+	if cfg.SMTPFromEmail != "" {
+		if err := validateEmailAddress(cfg.SMTPFromEmail); err != nil {
+			return Config{}, fmt.Errorf("SMTP_FROM_EMAIL: %w", err)
+		}
+	}
 	return cfg, nil
+}
+
+// ActiveEmailProvider returns the selected email provider ("smtp" or "resend"),
+// or "" when no provider is configured. Explicit EMAIL_PROVIDER takes precedence;
+// otherwise Resend is preferred when configured to preserve backward compatibility.
+func (c Config) ActiveEmailProvider() string {
+	switch c.EmailProvider {
+	case EmailProviderResend, EmailProviderSMTP:
+		return c.EmailProvider
+	}
+	if c.ResendAPIKey != "" {
+		return EmailProviderResend
+	}
+	if c.SMTPUsername != "" && c.SMTPPassword != "" {
+		return EmailProviderSMTP
+	}
+	return ""
+}
+
+// EffectiveFromEmail returns the sender address for the active email provider.
+func (c Config) EffectiveFromEmail() string {
+	switch c.ActiveEmailProvider() {
+	case EmailProviderSMTP:
+		if c.SMTPFromEmail != "" {
+			return c.SMTPFromEmail
+		}
+		return c.SMTPUsername
+	case EmailProviderResend:
+		return c.ResendFromEmail
+	default:
+		return ""
+	}
 }
 
 // ReminderCatchUpHourMinute returns the validated catch-up cutoff.
@@ -189,15 +265,42 @@ func (c Config) ReminderCatchUpHourMinute() (hour, minute int) {
 
 // ValidateWorker checks configuration required only by the reminder worker.
 func (c Config) ValidateWorker() error {
-	if strings.TrimSpace(c.ResendAPIKey) == "" {
-		return errors.New("RESEND_API_KEY is required for the worker")
+	switch c.ActiveEmailProvider() {
+	case EmailProviderSMTP:
+		if strings.TrimSpace(c.SMTPHost) == "" {
+			return errors.New("SMTP_HOST is required for SMTP email")
+		}
+		if c.SMTPPort < 1 || c.SMTPPort > 65535 {
+			return fmt.Errorf("SMTP_PORT must be between 1 and 65535; got %d", c.SMTPPort)
+		}
+		if strings.TrimSpace(c.SMTPUsername) == "" || strings.TrimSpace(c.SMTPPassword) == "" {
+			return errors.New("SMTP_USERNAME and SMTP_PASSWORD are required for SMTP email")
+		}
+		from := c.EffectiveFromEmail()
+		if err := validateEmailAddress(from); err != nil {
+			return fmt.Errorf("SMTP_FROM_EMAIL must be a valid address: %q", from)
+		}
+		return nil
+	case EmailProviderResend:
+		if strings.TrimSpace(c.ResendAPIKey) == "" {
+			return errors.New("RESEND_API_KEY is required for the worker")
+		}
+		if strings.TrimSpace(c.ResendFromEmail) == "" {
+			return errors.New("RESEND_FROM_EMAIL is required for the worker")
+		}
+		if err := validateEmailAddress(c.ResendFromEmail); err != nil {
+			return fmt.Errorf("RESEND_FROM_EMAIL must be a valid address: %q", c.ResendFromEmail)
+		}
+		return nil
+	default:
+		return errors.New("email provider is required for the worker (set RESEND_API_KEY/RESEND_FROM_EMAIL or SMTP_USERNAME/SMTP_PASSWORD)")
 	}
-	if strings.TrimSpace(c.ResendFromEmail) == "" {
-		return errors.New("RESEND_FROM_EMAIL is required for the worker")
-	}
-	addr, err := mail.ParseAddress(c.ResendFromEmail)
+}
+
+func validateEmailAddress(raw string) error {
+	addr, err := mail.ParseAddress(raw)
 	if err != nil || !strings.Contains(addr.Address, "@") {
-		return fmt.Errorf("RESEND_FROM_EMAIL must be a valid address: %q", c.ResendFromEmail)
+		return fmt.Errorf("must be a valid address: %q", raw)
 	}
 	return nil
 }

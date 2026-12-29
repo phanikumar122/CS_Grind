@@ -52,10 +52,23 @@ func run() error {
 	health := services.NewHealthService(store)
 
 	var sender email.Sender
-	if cfg.ResendAPIKey != "" && cfg.ResendFromEmail != "" {
-		sender = email.NewResendClient(cfg.ResendAPIKey, "", nil)
+	fromEmail := cfg.EffectiveFromEmail()
+	switch cfg.ActiveEmailProvider() {
+	case config.EmailProviderSMTP:
+		if fromEmail != "" {
+			sender = email.NewSMTPClient(email.SMTPConfig{
+				Host:     cfg.SMTPHost,
+				Port:     cfg.SMTPPort,
+				Username: cfg.SMTPUsername,
+				Password: cfg.SMTPPassword,
+			})
+		}
+	case config.EmailProviderResend:
+		if cfg.ResendAPIKey != "" && fromEmail != "" {
+			sender = email.NewResendClient(cfg.ResendAPIKey, "", nil)
+		}
 	}
-	authService := services.NewAuthService(store, cfg.SessionTTL, services.WithAccountEmail(sender, cfg.ResendFromEmail, cfg.AppBaseURL))
+	authService := services.NewAuthService(store, cfg.SessionTTL, services.WithAccountEmail(sender, fromEmail, cfg.AppBaseURL))
 	providers := make(map[string]services.OAuthProvider)
 	if cfg.GoogleClientID != "" {
 		providers["google"] = oauthclient.New("google", cfg.GoogleClientID, cfg.GoogleClientSecret, cfg.AppBaseURL+"/api/v1/auth/oauth/google/callback")

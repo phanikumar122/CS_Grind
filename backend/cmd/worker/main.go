@@ -65,12 +65,29 @@ func run(args []string) error {
 	}
 	defer pool.Close()
 
+	var sender email.Sender
+	provider := cfg.ActiveEmailProvider()
+	fromEmail := cfg.EffectiveFromEmail()
+	switch provider {
+	case config.EmailProviderSMTP:
+		sender = email.NewSMTPClient(email.SMTPConfig{
+			Host:     cfg.SMTPHost,
+			Port:     cfg.SMTPPort,
+			Username: cfg.SMTPUsername,
+			Password: cfg.SMTPPassword,
+		})
+	case config.EmailProviderResend:
+		sender = email.NewResendClient(cfg.ResendAPIKey, "", nil)
+	default:
+		return fmt.Errorf("unsupported email provider: %q", provider)
+	}
+
 	catchUpHour, catchUpMinute := cfg.ReminderCatchUpHourMinute()
 	runner := scheduler.NewRunner(scheduler.Options{
 		Store:         repositories.New(pool),
-		Sender:        email.NewResendClient(cfg.ResendAPIKey, "", nil),
+		Sender:        sender,
 		BaseURL:       cfg.AppBaseURL,
-		FromEmail:     cfg.ResendFromEmail,
+		FromEmail:     fromEmail,
 		CatchUpHour:   catchUpHour,
 		CatchUpMinute: catchUpMinute,
 		Logger:        logger,

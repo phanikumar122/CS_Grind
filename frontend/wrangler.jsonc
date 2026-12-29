@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cs-grind-year",
+  "main": "custom-worker.ts",
+  "compatibility_date": "2026-01-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    // Replace with your published InstaBox HTTPS URL (no trailing slash).
+    "API_INTERNAL_URL": "https://8080-<machine-id>.<instabox-domain>"
+  },
+  "triggers": {
+    // 14:55 and 14:58 UTC == 20:25 and 20:28 IST (wakes InstaBox before the 20:30 IST reminder job).
+    "crons": ["55 14 * * *", "58 14 * * *"]
+  }
+}

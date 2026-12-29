@@ -238,3 +238,95 @@ func TestOAuthCredentialsMustBePaired(t *testing.T) {
 		t.Fatalf("paired config: %+v, %v", cfg, err)
 	}
 }
+
+func TestSMTPEmailConfiguration(t *testing.T) {
+	t.Parallel()
+
+	env := baseEnv()
+	env["SMTP_USERNAME"] = "me@gmail.com"
+	env["SMTP_PASSWORD"] = "abcd1234efgh5678"
+	cfg, err := LoadFrom(lookupFrom(env))
+	if err != nil {
+		t.Fatalf("LoadFrom(smtp) error = %v", err)
+	}
+	if cfg.SMTPHost != "smtp.gmail.com" || cfg.SMTPPort != 587 {
+		t.Errorf("SMTP defaults = %s:%d, want smtp.gmail.com:587", cfg.SMTPHost, cfg.SMTPPort)
+	}
+	if got := cfg.ActiveEmailProvider(); got != EmailProviderSMTP {
+		t.Errorf("ActiveEmailProvider() = %q, want smtp", got)
+	}
+	if got := cfg.EffectiveFromEmail(); got != "me@gmail.com" {
+		t.Errorf("EffectiveFromEmail() = %q, want me@gmail.com", got)
+	}
+	if err := cfg.ValidateWorker(); err != nil {
+		t.Errorf("ValidateWorker() error = %v", err)
+	}
+
+	// Explicit EMAIL_PROVIDER=smtp overrides a configured/placeholder RESEND_API_KEY.
+	both := baseEnv()
+	both["EMAIL_PROVIDER"] = "SMTP"
+	both["RESEND_API_KEY"] = "re_placeholder"
+	both["RESEND_FROM_EMAIL"] = "CS Grind <reminders@example.com>"
+	both["SMTP_USERNAME"] = "me@gmail.com"
+	both["SMTP_PASSWORD"] = "abcd1234efgh5678"
+	both["SMTP_FROM_EMAIL"] = "CS Grind Year <me@gmail.com>"
+	both["SMTP_PORT"] = "465"
+	cfg, err = LoadFrom(lookupFrom(both))
+	if err != nil {
+		t.Fatalf("LoadFrom(both) error = %v", err)
+	}
+	if got := cfg.ActiveEmailProvider(); got != EmailProviderSMTP {
+		t.Errorf("ActiveEmailProvider() = %q, want smtp", got)
+	}
+	if got := cfg.EffectiveFromEmail(); got != "CS Grind Year <me@gmail.com>" || cfg.SMTPPort != 465 {
+		t.Errorf("from=%q port=%d", got, cfg.SMTPPort)
+	}
+	if err := cfg.ValidateWorker(); err != nil {
+		t.Errorf("ValidateWorker(both) error = %v", err)
+	}
+
+	// Explicit EMAIL_PROVIDER=resend preserves Resend even when SMTP credentials exist.
+	both["EMAIL_PROVIDER"] = "resend"
+	cfg, err = LoadFrom(lookupFrom(both))
+	if err != nil {
+		t.Fatalf("LoadFrom(explicit resend) error = %v", err)
+	}
+	if got := cfg.ActiveEmailProvider(); got != EmailProviderResend {
+		t.Errorf("ActiveEmailProvider() = %q, want resend", got)
+	}
+
+	// Invalid cases.
+	for _, mutate := range []struct {
+		name string
+		env  map[string]string
+	}{
+		{"unpaired username", map[string]string{"SMTP_USERNAME": "me@gmail.com"}},
+		{"unpaired password", map[string]string{"SMTP_PASSWORD": "secret"}},
+		{"bad provider", map[string]string{"EMAIL_PROVIDER": "mailgun"}},
+		{"bad port non-numeric", map[string]string{"SMTP_PORT": "smtp"}},
+		{"bad port range", map[string]string{"SMTP_PORT": "70000"}},
+		{"bad from address", map[string]string{"SMTP_FROM_EMAIL": "not-an-email"}},
+	} {
+		t.Run(mutate.name, func(t *testing.T) {
+			t.Parallel()
+			values := baseEnv()
+			for k, v := range mutate.env {
+				values[k] = v
+			}
+			if _, err := LoadFrom(lookupFrom(values)); err == nil {
+				t.Fatalf("expected error for %s", mutate.name)
+			}
+		})
+	}
+
+	// Explicit EMAIL_PROVIDER=smtp without credentials fails ValidateWorker.
+	missingSMTP := baseEnv()
+	missingSMTP["EMAIL_PROVIDER"] = "smtp"
+	cfg, err = LoadFrom(lookupFrom(missingSMTP))
+	if err != nil {
+		t.Fatalf("LoadFrom(missing smtp) error = %v", err)
+	}
+	if err := cfg.ValidateWorker(); err == nil {
+		t.Error("ValidateWorker() accepted missing SMTP credentials")
+	}
+}
