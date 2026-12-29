@@ -1,0 +1,10 @@
+DROP TYPE IF EXISTS reminder_status;
+DROP TYPE IF EXISTS import_row_action;
+DROP TYPE IF EXISTS import_row_status;
+DROP TYPE IF EXISTS import_status;
+DROP TYPE IF EXISTS resource_source;
+DROP TYPE IF EXISTS resource_approval_status;
+DROP TYPE IF EXISTS user_role;
+DROP TYPE IF EXISTS difficulty_level;
+DROP TYPE IF EXISTS study_track;
+DROP EXTENSION IF EXISTS pg_trgm;

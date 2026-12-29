@@ -1,0 +1,6086 @@
+{
+  "version": 1,
+  "resources": [
+    {
+      "key": "actions-secrets",
+      "title": "Using secrets in GitHub Actions",
+      "url": "https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions",
+      "provider": "GitHub Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Using secrets in GitHub Actions",
+      "checked_at": "2026-12-29T15:11:08.425541+00:00",
+      "verification": "http_content",
+      "source_title": "Using secrets in GitHub Actions - GitHub Docs"
+    },
+    {
+      "key": "actions-start",
+      "title": "Understanding GitHub Actions",
+      "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "provider": "GitHub Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Understanding GitHub Actions",
+      "checked_at": "2026-12-29T15:11:08.390782+00:00",
+      "verification": "http_content",
+      "source_title": "Understanding GitHub Actions - GitHub Docs"
+    },
+    {
+      "key": "agent-evals",
+      "title": "Evaluate agent workflows",
+      "url": "https://developers.openai.com/api/docs/guides/agent-evals",
+      "provider": "OpenAI",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Evaluate agent workflows",
+      "checked_at": "2026-12-29T15:19:47.144278+00:00",
+      "verification": "http_content",
+      "source_title": "Evaluate agent workflows | OpenAI API"
+    },
+    {
+      "key": "agents-guard",
+      "title": "Agent guardrails",
+      "url": "https://openai.github.io/openai-agents-python/guardrails/",
+      "provider": "OpenAI Agents SDK",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Agent guardrails",
+      "checked_at": "2026-12-29T15:11:17.734062+00:00",
+      "verification": "http_content",
+      "source_title": "Guardrails - OpenAI Agents SDK"
+    },
+    {
+      "key": "agents-handoff",
+      "title": "Agent handoffs",
+      "url": "https://openai.github.io/openai-agents-python/handoffs/",
+      "provider": "OpenAI Agents SDK",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Agent handoffs",
+      "checked_at": "2026-12-29T15:11:17.145616+00:00",
+      "verification": "http_content",
+      "source_title": "Handoffs - OpenAI Agents SDK"
+    },
+    {
+      "key": "agents-quick",
+      "title": "Agents SDK quickstart",
+      "url": "https://openai.github.io/openai-agents-python/quickstart/",
+      "provider": "OpenAI Agents SDK",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Agents SDK quickstart",
+      "checked_at": "2026-12-29T15:11:16.794038+00:00",
+      "verification": "http_content",
+      "source_title": "Quickstart - OpenAI Agents SDK"
+    },
+    {
+      "key": "agents-sessions",
+      "title": "Agent sessions",
+      "url": "https://openai.github.io/openai-agents-python/sessions/",
+      "provider": "OpenAI Agents SDK",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Agent sessions",
+      "checked_at": "2026-12-29T15:11:17.498722+00:00",
+      "verification": "http_content",
+      "source_title": "Overview - OpenAI Agents SDK"
+    },
+    {
+      "key": "agents-tools",
+      "title": "Agents SDK tools",
+      "url": "https://openai.github.io/openai-agents-python/tools/",
+      "provider": "OpenAI Agents SDK",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Agents SDK tools",
+      "checked_at": "2026-12-29T15:11:16.824517+00:00",
+      "verification": "http_content",
+      "source_title": "Tools - OpenAI Agents SDK"
+    },
+    {
+      "key": "agents-tracing",
+      "title": "Agent tracing",
+      "url": "https://openai.github.io/openai-agents-python/tracing/",
+      "provider": "OpenAI Agents SDK",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Agent tracing",
+      "checked_at": "2026-12-29T15:11:17.699192+00:00",
+      "verification": "http_content",
+      "source_title": "Tracing - OpenAI Agents SDK"
+    },
+    {
+      "key": "anthropic-agents",
+      "title": "Building effective agents",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "provider": "Anthropic",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Building effective agents",
+      "checked_at": "2026-12-29T15:11:15.352354+00:00",
+      "verification": "http_content",
+      "source_title": "Building effective AI agents \\ Anthropic"
+    },
+    {
+      "key": "anthropic-context",
+      "title": "Effective context engineering for agents",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "provider": "Anthropic",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Effective context engineering for agents",
+      "checked_at": "2026-12-29T15:11:15.465347+00:00",
+      "verification": "http_content",
+      "source_title": "Effective context engineering for AI agents \\ Anthropic"
+    },
+    {
+      "key": "anthropic-multi",
+      "title": "Multi-agent research system",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "provider": "Anthropic",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Multi-agent research system",
+      "checked_at": "2026-12-29T15:11:15.675066+00:00",
+      "verification": "http_content",
+      "source_title": "How we built our multi-agent research system \\ Anthropic"
+    },
+    {
+      "key": "anthropic-prompt",
+      "title": "Prompt engineering overview",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "provider": "Anthropic",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Prompt engineering overview",
+      "checked_at": "2026-12-29T15:11:13.367539+00:00",
+      "verification": "http_content",
+      "source_title": "Prompt engineering overview - Claude Platform Docs"
+    },
+    {
+      "key": "anthropic-tools",
+      "title": "Writing tools for agents",
+      "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+      "provider": "Anthropic",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Writing tools for agents",
+      "checked_at": "2026-12-29T15:11:15.661324+00:00",
+      "verification": "http_content",
+      "source_title": "Writing effective tools for AI agents \\ Anthropic"
+    },
+    {
+      "key": "aws-cloud",
+      "title": "Overview of Amazon Web Services",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html",
+      "provider": "AWS",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Overview of Amazon Web Services",
+      "checked_at": "2026-12-29T15:11:08.426824+00:00",
+      "verification": "http_content",
+      "source_title": "Overview of Amazon Web Services - Overview of Amazon Web Services"
+    },
+    {
+      "key": "aws-ec2",
+      "title": "Amazon EC2 concepts",
+      "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html",
+      "provider": "AWS",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Amazon EC2 concepts",
+      "checked_at": "2026-12-29T15:11:08.995212+00:00",
+      "verification": "http_content",
+      "source_title": "What is Amazon EC2? - Amazon Elastic Compute Cloud"
+    },
+    {
+      "key": "aws-iam",
+      "title": "IAM security best practices",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+      "provider": "AWS",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "IAM security best practices",
+      "checked_at": "2026-12-29T15:11:08.449365+00:00",
+      "verification": "http_content",
+      "source_title": "Security best practices in IAM - AWS Identity and Access Management"
+    },
+    {
+      "key": "aws-retries",
+      "title": "Timeouts, retries, and backoff with jitter",
+      "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+      "provider": "AWS Builders Library",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Timeouts, retries, and backoff with jitter",
+      "checked_at": "2026-12-29T15:11:11.784705+00:00",
+      "verification": "http_content",
+      "source_title": "Timeouts, retries, and backoff with jitter | AWS Builder Center"
+    },
+    {
+      "key": "aws-s3",
+      "title": "Amazon S3 user guide",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+      "provider": "AWS",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Amazon S3 user guide",
+      "checked_at": "2026-12-29T15:11:09.019679+00:00",
+      "verification": "http_content",
+      "source_title": "What is Amazon S3? - Amazon Simple Storage Service"
+    },
+    {
+      "key": "aws-vpc",
+      "title": "Amazon VPC",
+      "url": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+      "provider": "AWS",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Amazon VPC",
+      "checked_at": "2026-12-29T15:11:09.050410+00:00",
+      "verification": "http_content",
+      "source_title": "What is Amazon VPC? - Amazon Virtual Private Cloud"
+    },
+    {
+      "key": "cp-bfs",
+      "title": "Breadth-first search",
+      "url": "https://cp-algorithms.com/graph/breadth-first-search.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Breadth-first search",
+      "checked_at": "2026-12-29T15:10:57.479873+00:00",
+      "verification": "http_content",
+      "source_title": "Breadth First Search - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-binary",
+      "title": "Binary search and binary search on an answer",
+      "url": "https://cp-algorithms.com/num_methods/binary_search.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Binary search and binary search on an answer",
+      "checked_at": "2026-12-29T15:10:57.467163+00:00",
+      "verification": "http_content",
+      "source_title": "Binary Search - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-bit",
+      "title": "Bit manipulation",
+      "url": "https://cp-algorithms.com/algebra/bit-manipulation.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "Examples may use C or C++; apply the algorithmic ideas in your study language.",
+      "description": "Bit manipulation",
+      "checked_at": "2026-12-29T15:10:58.978184+00:00",
+      "verification": "http_content",
+      "source_title": "Bit manipulation - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-dfs",
+      "title": "Depth-first search",
+      "url": "https://cp-algorithms.com/graph/depth-first-search.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Depth-first search",
+      "checked_at": "2026-12-29T15:10:57.513074+00:00",
+      "verification": "http_content",
+      "source_title": "Depth First Search - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-dijkstra",
+      "title": "Dijkstra's shortest paths",
+      "url": "https://cp-algorithms.com/graph/dijkstra.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Dijkstra's shortest paths",
+      "checked_at": "2026-12-29T15:10:57.515096+00:00",
+      "verification": "http_content",
+      "source_title": "Dijkstra - finding shortest paths from given vertex - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-dp",
+      "title": "Introduction to dynamic programming",
+      "url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Introduction to dynamic programming",
+      "checked_at": "2026-12-29T15:10:58.253284+00:00",
+      "verification": "http_content",
+      "source_title": "Introduction to Dynamic Programming - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-dsu",
+      "title": "Disjoint set union",
+      "url": "https://cp-algorithms.com/data_structures/disjoint_set_union.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Disjoint set union",
+      "checked_at": "2026-12-29T15:10:57.479137+00:00",
+      "verification": "http_content",
+      "source_title": "Disjoint Set Union - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-knapsack",
+      "title": "Knapsack dynamic programming",
+      "url": "https://cp-algorithms.com/dynamic_programming/knapsack.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Knapsack dynamic programming",
+      "checked_at": "2026-12-29T15:10:58.282845+00:00",
+      "verification": "http_content",
+      "source_title": "Knapsack Problem - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-lca",
+      "title": "Lowest common ancestor",
+      "url": "https://cp-algorithms.com/graph/lca_binary_lifting.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "Examples may use C or C++; apply the algorithmic ideas in your study language.",
+      "description": "Lowest common ancestor",
+      "checked_at": "2026-12-29T15:10:58.763120+00:00",
+      "verification": "http_content",
+      "source_title": "Lowest Common Ancestor - Binary Lifting - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-lis",
+      "title": "Longest increasing subsequence",
+      "url": "https://cp-algorithms.com/sequences/longest_increasing_subsequence.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Longest increasing subsequence",
+      "checked_at": "2026-12-29T15:10:58.322680+00:00",
+      "verification": "http_content",
+      "source_title": "Longest increasing subsequence - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-mst",
+      "title": "Kruskal's minimum spanning tree",
+      "url": "https://cp-algorithms.com/graph/mst_kruskal.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Kruskal's minimum spanning tree",
+      "checked_at": "2026-12-29T15:10:57.623187+00:00",
+      "verification": "http_content",
+      "source_title": "Minimum Spanning Tree - Kruskal - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-segment",
+      "title": "Segment trees",
+      "url": "https://cp-algorithms.com/data_structures/segment_tree.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "Examples may use C or C++; apply the algorithmic ideas in your study language.",
+      "description": "Segment trees",
+      "checked_at": "2026-12-29T15:10:58.348959+00:00",
+      "verification": "http_content",
+      "source_title": "Segment Tree - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-sieve",
+      "title": "Sieve of Eratosthenes",
+      "url": "https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "Examples may use C or C++; apply the algorithmic ideas in your study language.",
+      "description": "Sieve of Eratosthenes",
+      "checked_at": "2026-12-29T15:10:58.956761+00:00",
+      "verification": "http_content",
+      "source_title": "Sieve of Eratosthenes - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-sweep",
+      "title": "Sweep line and segment intersection",
+      "url": "https://cp-algorithms.com/geometry/intersecting_segments.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Sweep line and segment intersection",
+      "checked_at": "2026-12-29T15:10:59.010520+00:00",
+      "verification": "http_content",
+      "source_title": "Search for a pair of intersecting segments - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "cp-topo",
+      "title": "Topological sorting",
+      "url": "https://cp-algorithms.com/graph/topological-sort.html",
+      "provider": "CP-Algorithms",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Topological sorting",
+      "checked_at": "2026-12-29T15:10:58.183813+00:00",
+      "verification": "http_content",
+      "source_title": "Topological Sorting - Algorithms for Competitive Programming"
+    },
+    {
+      "key": "design-patterns",
+      "title": "Design patterns catalogue",
+      "url": "https://refactoring.guru/design-patterns",
+      "provider": "Refactoring.Guru",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "Design patterns catalogue",
+      "checked_at": "2026-12-29T15:11:12.163677+00:00",
+      "verification": "http_content",
+      "source_title": "Design Patterns"
+    },
+    {
+      "key": "docker-build",
+      "title": "Dockerfile concepts",
+      "url": "https://docs.docker.com/build/concepts/dockerfile/",
+      "provider": "Docker",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Dockerfile concepts",
+      "checked_at": "2026-12-29T15:11:08.055578+00:00",
+      "verification": "http_content",
+      "source_title": "Dockerfile overview | Docker Docs"
+    },
+    {
+      "key": "docker-compose",
+      "title": "Docker Compose",
+      "url": "https://docs.docker.com/compose/",
+      "provider": "Docker",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Docker Compose",
+      "checked_at": "2026-12-29T15:11:08.099494+00:00",
+      "verification": "http_content",
+      "source_title": "Docker Compose | Docker Docs"
+    },
+    {
+      "key": "docker-start",
+      "title": "Get started with Docker",
+      "url": "https://docs.docker.com/get-started/",
+      "provider": "Docker",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Get started with Docker",
+      "checked_at": "2026-12-29T15:11:08.015650+00:00",
+      "verification": "http_content",
+      "source_title": "Docker Learn"
+    },
+    {
+      "key": "faiss",
+      "title": "FAISS vector search documentation",
+      "url": "https://github.com/facebookresearch/faiss/wiki",
+      "provider": "GitHub project documentation",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "FAISS vector search documentation",
+      "checked_at": "2026-12-29T15:11:18.694908+00:00",
+      "verification": "http_content",
+      "source_title": "Home · facebookresearch/faiss Wiki · GitHub"
+    },
+    {
+      "key": "gfg-arrays",
+      "title": "Arrays: operations and common patterns",
+      "url": "https://www.geeksforgeeks.org/dsa/array-data-structure-guide/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Arrays: operations and common patterns",
+      "checked_at": "2026-12-29T15:10:49.471378+00:00",
+      "verification": "http_content",
+      "source_title": "Array Data Structure - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-backtrack",
+      "title": "Backtracking",
+      "url": "https://www.geeksforgeeks.org/dsa/backtracking-algorithms/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Backtracking",
+      "checked_at": "2026-12-29T15:10:50.509431+00:00",
+      "verification": "http_content",
+      "source_title": "Backtracking Algorithm - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-bst",
+      "title": "Binary search trees",
+      "url": "https://www.geeksforgeeks.org/dsa/binary-search-tree-data-structure/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Binary search trees",
+      "checked_at": "2026-12-29T15:10:50.361745+00:00",
+      "verification": "http_content",
+      "source_title": "Binary Search Tree - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-complexity",
+      "title": "Big-O analysis",
+      "url": "https://www.geeksforgeeks.org/dsa/analysis-algorithms-big-o-analysis/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Big-O analysis",
+      "checked_at": "2026-12-29T15:13:58.398166+00:00",
+      "verification": "http_content",
+      "source_title": "Big O Notation - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-dp",
+      "title": "Dynamic programming",
+      "url": "https://www.geeksforgeeks.org/dsa/dynamic-programming/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Dynamic programming",
+      "checked_at": "2026-12-29T15:10:51.925703+00:00",
+      "verification": "http_content",
+      "source_title": "Dynamic Programming or DP - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-graph",
+      "title": "Graph algorithms",
+      "url": "https://www.geeksforgeeks.org/dsa/graph-data-structure-and-algorithms/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Graph algorithms",
+      "checked_at": "2026-12-29T15:10:51.660755+00:00",
+      "verification": "http_content",
+      "source_title": "Graph Algorithms - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-greedy",
+      "title": "Greedy algorithms",
+      "url": "https://www.geeksforgeeks.org/dsa/greedy-algorithms/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Greedy algorithms",
+      "checked_at": "2026-12-29T15:10:51.460199+00:00",
+      "verification": "http_content",
+      "source_title": "Greedy Algorithms Tutorial - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-hash",
+      "title": "Hashing",
+      "url": "https://www.geeksforgeeks.org/dsa/hashing-data-structure/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Hashing",
+      "checked_at": "2026-12-29T15:10:49.915522+00:00",
+      "verification": "http_content",
+      "source_title": "Hashing in Data Structure - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-heap",
+      "title": "Heaps and priority queues",
+      "url": "https://www.geeksforgeeks.org/dsa/heap-data-structure/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Heaps and priority queues",
+      "checked_at": "2026-12-29T15:10:50.405038+00:00",
+      "verification": "http_content",
+      "source_title": "Heap Data Structure - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-list",
+      "title": "Linked lists",
+      "url": "https://www.geeksforgeeks.org/dsa/linked-list-data-structure/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Linked lists",
+      "checked_at": "2026-12-29T15:10:50.106557+00:00",
+      "verification": "http_content",
+      "source_title": "Linked List Data Structure - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-prefix",
+      "title": "Prefix sums",
+      "url": "https://www.geeksforgeeks.org/dsa/prefix-sum-array-implementation-applications-competitive-programming/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Prefix sums",
+      "checked_at": "2026-12-29T15:10:50.069860+00:00",
+      "verification": "http_content",
+      "source_title": "Prefix Sum Array - Implementation - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-queue",
+      "title": "Queues",
+      "url": "https://www.geeksforgeeks.org/dsa/queue-data-structure/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Queues",
+      "checked_at": "2026-12-29T15:10:50.301830+00:00",
+      "verification": "http_content",
+      "source_title": "Queue Data Structure - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-recursion",
+      "title": "Recursion",
+      "url": "https://www.geeksforgeeks.org/dsa/introduction-to-recursion-2/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Recursion",
+      "checked_at": "2026-12-29T15:10:49.475832+00:00",
+      "verification": "http_content",
+      "source_title": "Introduction to Recursion - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-search",
+      "title": "Binary search",
+      "url": "https://www.geeksforgeeks.org/dsa/binary-search/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Binary search",
+      "checked_at": "2026-12-29T15:10:49.473797+00:00",
+      "verification": "http_content",
+      "source_title": "Binary Search - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-sort",
+      "title": "Sorting algorithms",
+      "url": "https://www.geeksforgeeks.org/dsa/sorting-algorithms/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Sorting algorithms",
+      "checked_at": "2026-12-29T15:10:49.475065+00:00",
+      "verification": "http_content",
+      "source_title": "Sorting Algorithms - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-stack",
+      "title": "Stacks",
+      "url": "https://www.geeksforgeeks.org/dsa/stack-data-structure/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Stacks",
+      "checked_at": "2026-12-29T15:10:50.112713+00:00",
+      "verification": "http_content",
+      "source_title": "Stack Data Structure - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-strings",
+      "title": "String data structures and algorithms",
+      "url": "https://www.geeksforgeeks.org/dsa/string-data-structure/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "String data structures and algorithms",
+      "checked_at": "2026-12-29T15:10:49.473004+00:00",
+      "verification": "http_content",
+      "source_title": "String in Data Structure - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-tree",
+      "title": "Binary trees",
+      "url": "https://www.geeksforgeeks.org/dsa/binary-tree-data-structure/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Binary trees",
+      "checked_at": "2026-12-29T15:10:50.345191+00:00",
+      "verification": "http_content",
+      "source_title": "Binary Tree Data Structure - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-trie",
+      "title": "Tries",
+      "url": "https://www.geeksforgeeks.org/dsa/trie-insert-and-search/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Tries",
+      "checked_at": "2026-12-29T15:10:51.989198+00:00",
+      "verification": "http_content",
+      "source_title": "Trie Data Structure - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-two-pointers",
+      "title": "Two pointers",
+      "url": "https://www.geeksforgeeks.org/dsa/two-pointers-technique/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Two pointers",
+      "checked_at": "2026-12-29T15:10:49.890377+00:00",
+      "verification": "http_content",
+      "source_title": "Two Pointers Technique - GeeksforGeeks"
+    },
+    {
+      "key": "gfg-window",
+      "title": "Sliding window",
+      "url": "https://www.geeksforgeeks.org/dsa/window-sliding-technique/",
+      "provider": "GeeksforGeeks",
+      "kind": "article",
+      "author": "",
+      "note": "",
+      "description": "Sliding window",
+      "checked_at": "2026-12-29T15:10:50.046068+00:00",
+      "verification": "http_content",
+      "source_title": "Sliding Window Technique - GeeksforGeeks"
+    },
+    {
+      "key": "gh-project",
+      "title": "Planning projects on GitHub",
+      "url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects",
+      "provider": "GitHub Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Planning projects on GitHub",
+      "checked_at": "2026-12-29T15:11:12.639211+00:00",
+      "verification": "http_content",
+      "source_title": "About Projects - GitHub Docs"
+    },
+    {
+      "key": "gh-readme",
+      "title": "Writing project READMEs",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+      "provider": "GitHub Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Writing project READMEs",
+      "checked_at": "2026-12-29T15:11:12.604524+00:00",
+      "verification": "http_content",
+      "source_title": "About the repository README file - GitHub Docs"
+    },
+    {
+      "key": "git-branch",
+      "title": "Git branches",
+      "url": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+      "provider": "Git",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Git branches",
+      "checked_at": "2026-12-29T15:11:01.249101+00:00",
+      "verification": "http_content",
+      "source_title": "Git - Branches in a Nutshell"
+    },
+    {
+      "key": "git-start",
+      "title": "About version control",
+      "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+      "provider": "Git",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "About version control",
+      "checked_at": "2026-12-29T15:11:01.180064+00:00",
+      "verification": "http_content",
+      "source_title": "Git - About Version Control"
+    },
+    {
+      "key": "hf-agents",
+      "title": "Introduction to agents",
+      "url": "https://huggingface.co/learn/agents-course/unit1/introduction",
+      "provider": "Hugging Face",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Introduction to agents",
+      "checked_at": "2026-12-29T15:19:47.142541+00:00",
+      "verification": "http_content",
+      "source_title": "Introduction to Agents · Hugging Face"
+    },
+    {
+      "key": "hf-generation",
+      "title": "Text generation strategies",
+      "url": "https://huggingface.co/docs/transformers/main/en/generation_strategies",
+      "provider": "Hugging Face",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Text generation strategies",
+      "checked_at": "2026-12-29T15:11:13.233748+00:00",
+      "verification": "http_content",
+      "source_title": "Generation strategies · Hugging Face"
+    },
+    {
+      "key": "hf-langgraph",
+      "title": "Introduction to LangGraph",
+      "url": "https://huggingface.co/learn/agents-course/unit2/langgraph/introduction",
+      "provider": "Hugging Face",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Introduction to LangGraph",
+      "checked_at": "2026-12-29T15:19:47.143556+00:00",
+      "verification": "http_content",
+      "source_title": "Introduction to LangGraph · Hugging Face"
+    },
+    {
+      "key": "hf-llm",
+      "title": "Hugging Face LLM course",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "provider": "Hugging Face",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Hugging Face LLM course",
+      "checked_at": "2026-12-29T15:11:12.690233+00:00",
+      "verification": "http_content",
+      "source_title": "Introduction · Hugging Face"
+    },
+    {
+      "key": "hf-token",
+      "title": "Tokenizers",
+      "url": "https://huggingface.co/learn/llm-course/chapter2/4",
+      "provider": "Hugging Face",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Tokenizers",
+      "checked_at": "2026-12-29T15:11:13.222170+00:00",
+      "verification": "http_content",
+      "source_title": "Tokenizers · Hugging Face"
+    },
+    {
+      "key": "java-arrays",
+      "title": "Arrays",
+      "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Arrays",
+      "checked_at": "2026-12-29T15:10:59.989256+00:00",
+      "verification": "http_content",
+      "source_title": "Arrays (The Java™ Tutorials > Learning the Java Language > Language Basics)"
+    },
+    {
+      "key": "java-basics",
+      "title": "Java language basics (JDK 8 tutorial)",
+      "url": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/index.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Java language basics (JDK 8 tutorial)",
+      "checked_at": "2026-12-29T15:10:59.672997+00:00",
+      "verification": "http_content",
+      "source_title": "Lesson: Language Basics (The Java™ Tutorials > Learning the Java Language)"
+    },
+    {
+      "key": "java-classes",
+      "title": "Classes and objects",
+      "url": "https://docs.oracle.com/javase/tutorial/java/javaOO/classes.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Classes and objects",
+      "checked_at": "2026-12-29T15:11:00.028735+00:00",
+      "verification": "http_content",
+      "source_title": "Classes (The Java™ Tutorials > Learning the Java Language > Classes and Objects)"
+    },
+    {
+      "key": "java-collections",
+      "title": "Collections framework",
+      "url": "https://docs.oracle.com/javase/tutorial/collections/index.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Collections framework",
+      "checked_at": "2026-12-29T15:11:00.367204+00:00",
+      "verification": "http_content",
+      "source_title": "Trail: Collections (The Java™ Tutorials)"
+    },
+    {
+      "key": "java-collections-current",
+      "title": "Java collections and streams",
+      "url": "https://dev.java/learn/api/collections-and-streams/",
+      "provider": "dev.java",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Java collections and streams",
+      "checked_at": "2026-12-29T15:19:47.142008+00:00",
+      "verification": "http_content",
+      "source_title": "Collections and Streams - Dev.java"
+    },
+    {
+      "key": "java-concurrency",
+      "title": "Concurrency",
+      "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Concurrency",
+      "checked_at": "2026-12-29T15:11:00.495975+00:00",
+      "verification": "http_content",
+      "source_title": "Lesson: Concurrency (The Java™ Tutorials > Essential Java Classes)"
+    },
+    {
+      "key": "java-current",
+      "title": "Modern Java language basics",
+      "url": "https://dev.java/learn/language/constructs/",
+      "provider": "dev.java",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Modern Java language basics",
+      "checked_at": "2026-12-29T15:19:47.140272+00:00",
+      "verification": "http_content",
+      "source_title": "Language Basics - Dev.java"
+    },
+    {
+      "key": "java-exceptions",
+      "title": "Exceptions and resource handling",
+      "url": "https://docs.oracle.com/javase/tutorial/essential/exceptions/index.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Exceptions and resource handling",
+      "checked_at": "2026-12-29T15:11:00.193118+00:00",
+      "verification": "http_content",
+      "source_title": "Lesson: Exceptions (The Java™ Tutorials > Essential Java Classes)"
+    },
+    {
+      "key": "java-files",
+      "title": "File I/O",
+      "url": "https://docs.oracle.com/javase/tutorial/essential/io/fileio.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "File I/O",
+      "checked_at": "2026-12-29T15:11:00.518323+00:00",
+      "verification": "http_content",
+      "source_title": "File I/O (Featuring NIO.2) (The Java™ Tutorials > Essential Java Classes > Basic I/O)"
+    },
+    {
+      "key": "java-fp-current",
+      "title": "Java generics, lambdas, and pattern matching",
+      "url": "https://dev.java/learn/language/fp/",
+      "provider": "dev.java",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Java generics, lambdas, and pattern matching",
+      "checked_at": "2026-12-29T15:19:47.141423+00:00",
+      "verification": "http_content",
+      "source_title": "Generics, Lambda, and Pattern Matching - Dev.java"
+    },
+    {
+      "key": "java-generics",
+      "title": "Generics",
+      "url": "https://docs.oracle.com/javase/tutorial/java/generics/index.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Generics",
+      "checked_at": "2026-12-29T15:11:00.441657+00:00",
+      "verification": "http_content",
+      "source_title": "Lesson: Generics (Updated) (The Java™ Tutorials > Learning the Java Language)"
+    },
+    {
+      "key": "java-inheritance",
+      "title": "Inheritance",
+      "url": "https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Inheritance",
+      "checked_at": "2026-12-29T15:11:00.030206+00:00",
+      "verification": "http_content",
+      "source_title": "Inheritance (The Java™ Tutorials > Learning the Java Language > Interfaces and Inheritance)"
+    },
+    {
+      "key": "java-interfaces",
+      "title": "Interfaces",
+      "url": "https://docs.oracle.com/javase/tutorial/java/IandI/createinterface.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Interfaces",
+      "checked_at": "2026-12-29T15:11:00.049925+00:00",
+      "verification": "http_content",
+      "source_title": "Interfaces (The Java™ Tutorials > Learning the Java Language > Interfaces and Inheritance)"
+    },
+    {
+      "key": "java-jdbc",
+      "title": "JDBC database access",
+      "url": "https://docs.oracle.com/javase/tutorial/jdbc/basics/index.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "JDBC database access",
+      "checked_at": "2026-12-29T15:11:00.587256+00:00",
+      "verification": "http_content",
+      "source_title": "Lesson: JDBC Basics (The Java™ Tutorials > JDBC Database Access)"
+    },
+    {
+      "key": "java-methods",
+      "title": "Defining methods",
+      "url": "https://docs.oracle.com/javase/tutorial/java/javaOO/methods.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Defining methods",
+      "checked_at": "2026-12-29T15:10:59.801731+00:00",
+      "verification": "http_content",
+      "source_title": "Defining Methods (The Java™ Tutorials > Learning the Java Language > Classes and Objects)"
+    },
+    {
+      "key": "java-streams",
+      "title": "Stream operations",
+      "url": "https://docs.oracle.com/javase/tutorial/collections/streams/index.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Stream operations",
+      "checked_at": "2026-12-29T15:11:00.472019+00:00",
+      "verification": "http_content",
+      "source_title": "Lesson: Aggregate Operations (The Java™ Tutorials > Collections)"
+    },
+    {
+      "key": "java-strings",
+      "title": "Strings",
+      "url": "https://docs.oracle.com/javase/tutorial/java/data/strings.html",
+      "provider": "Oracle Java",
+      "kind": "official",
+      "author": "",
+      "note": "Oracle JDK 8 tutorial: language foundations; consult current Java documentation for newer features.",
+      "description": "Strings",
+      "checked_at": "2026-12-29T15:11:00.004729+00:00",
+      "verification": "http_content",
+      "source_title": "Strings (The Java™ Tutorials > Learning the Java Language > Numbers and Strings)"
+    },
+    {
+      "key": "junit",
+      "title": "JUnit user guide",
+      "url": "https://docs.junit.org/current/user-guide/",
+      "provider": "JUnit",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "JUnit user guide",
+      "checked_at": "2026-12-29T15:11:10.461609+00:00",
+      "verification": "http_content",
+      "source_title": "Overview :: JUnit User Guide"
+    },
+    {
+      "key": "kafka",
+      "title": "Apache Kafka introduction",
+      "url": "https://kafka.apache.org/intro",
+      "provider": "Apache Kafka",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Apache Kafka introduction",
+      "checked_at": "2026-12-29T15:11:09.458547+00:00",
+      "verification": "http_content",
+      "source_title": "Introduction | Apache Kafka"
+    },
+    {
+      "key": "kube-deploy",
+      "title": "Kubernetes deployments and rollouts",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "provider": "Kubernetes",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Kubernetes deployments and rollouts",
+      "checked_at": "2026-12-29T15:11:09.848586+00:00",
+      "verification": "http_content",
+      "source_title": "Deployments | Kubernetes"
+    },
+    {
+      "key": "kube-probes",
+      "title": "Kubernetes health probes",
+      "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+      "provider": "Kubernetes",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Kubernetes health probes",
+      "checked_at": "2026-12-29T15:11:09.787372+00:00",
+      "verification": "http_content",
+      "source_title": "Configure Liveness, Readiness and Startup Probes | Kubernetes"
+    },
+    {
+      "key": "kubernetes",
+      "title": "Learn Kubernetes basics",
+      "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+      "provider": "Kubernetes",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Learn Kubernetes basics",
+      "checked_at": "2026-12-29T15:11:09.535924+00:00",
+      "verification": "http_content",
+      "source_title": "Learn Kubernetes Basics | Kubernetes"
+    },
+    {
+      "key": "lang-hitl",
+      "title": "Human-in-the-loop interrupts",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "provider": "LangChain",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Human-in-the-loop interrupts",
+      "checked_at": "2026-12-29T15:11:18.067134+00:00",
+      "verification": "http_content",
+      "source_title": "Interrupts - Docs by LangChain"
+    },
+    {
+      "key": "lang-memory",
+      "title": "Agent memory and persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/memory",
+      "provider": "LangChain",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Agent memory and persistence",
+      "checked_at": "2026-12-29T15:11:18.052608+00:00",
+      "verification": "http_content",
+      "source_title": "Memory overview - Docs by LangChain"
+    },
+    {
+      "key": "lang-rag",
+      "title": "Build a RAG agent",
+      "url": "https://docs.langchain.com/oss/python/langchain/rag",
+      "provider": "LangChain",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Build a RAG agent",
+      "checked_at": "2026-12-29T15:11:18.175798+00:00",
+      "verification": "http_content",
+      "source_title": "Retrieval Augmented Generation (RAG) with Deep Agents - Docs by LangChain"
+    },
+    {
+      "key": "lang-retrieval",
+      "title": "Retrieval and RAG architectures",
+      "url": "https://docs.langchain.com/oss/python/langchain/retrieval",
+      "provider": "LangChain",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Retrieval and RAG architectures",
+      "checked_at": "2026-12-29T15:11:18.224724+00:00",
+      "verification": "http_content",
+      "source_title": "Retrieval - Docs by LangChain"
+    },
+    {
+      "key": "langgraph",
+      "title": "LangGraph overview",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "provider": "LangChain",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "LangGraph overview",
+      "checked_at": "2026-12-29T15:11:17.915773+00:00",
+      "verification": "http_content",
+      "source_title": "LangGraph overview - Docs by LangChain"
+    },
+    {
+      "key": "linux",
+      "title": "Linux command line for beginners",
+      "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+      "provider": "Ubuntu",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Linux command line for beginners",
+      "checked_at": "2026-12-29T15:11:12.242609+00:00",
+      "verification": "http_content",
+      "source_title": "The Linux command line for beginners | Ubuntu"
+    },
+    {
+      "key": "maven",
+      "title": "Maven getting started",
+      "url": "https://maven.apache.org/guides/getting-started/",
+      "provider": "Apache Maven",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Maven getting started",
+      "checked_at": "2026-12-29T15:11:10.656912+00:00",
+      "verification": "http_content",
+      "source_title": "Maven Getting Started Guide – Maven"
+    },
+    {
+      "key": "mcp-architecture",
+      "title": "MCP architecture",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "provider": "Model Context Protocol",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "MCP architecture",
+      "checked_at": "2026-12-29T15:11:16.484625+00:00",
+      "verification": "http_content",
+      "source_title": "Architecture overview - Model Context Protocol"
+    },
+    {
+      "key": "mcp-intro",
+      "title": "Introduction to Model Context Protocol",
+      "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+      "provider": "Model Context Protocol",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Introduction to Model Context Protocol",
+      "checked_at": "2026-12-29T15:11:15.917891+00:00",
+      "verification": "http_content",
+      "source_title": "What is the Model Context Protocol (MCP)? - Model Context Protocol"
+    },
+    {
+      "key": "mcp-security",
+      "title": "MCP security best practices",
+      "url": "https://modelcontextprotocol.io/specification/latest/basic/security_best_practices",
+      "provider": "Model Context Protocol",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "MCP security best practices",
+      "checked_at": "2026-12-29T15:11:16.722841+00:00",
+      "verification": "http_content",
+      "source_title": "Security Best Practices - Model Context Protocol"
+    },
+    {
+      "key": "mcp-server",
+      "title": "Build an MCP server",
+      "url": "https://modelcontextprotocol.io/docs/develop/build-server",
+      "provider": "Model Context Protocol",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Build an MCP server",
+      "checked_at": "2026-12-29T15:11:16.528921+00:00",
+      "verification": "http_content",
+      "source_title": "Build an MCP server - Model Context Protocol"
+    },
+    {
+      "key": "mdn-arrays",
+      "title": "JavaScript arrays",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "JavaScript arrays",
+      "checked_at": "2026-12-29T15:11:04.482314+00:00",
+      "verification": "http_content",
+      "source_title": "Array - JavaScript | MDN"
+    },
+    {
+      "key": "mdn-async",
+      "title": "Async functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Async functions",
+      "checked_at": "2026-12-29T15:11:04.748483+00:00",
+      "verification": "http_content",
+      "source_title": "async function - JavaScript | MDN"
+    },
+    {
+      "key": "mdn-closures",
+      "title": "Closures",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Closures",
+      "checked_at": "2026-12-29T15:11:04.400389+00:00",
+      "verification": "http_content",
+      "source_title": "Closures - JavaScript | MDN"
+    },
+    {
+      "key": "mdn-cookies",
+      "title": "HTTP cookies",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "HTTP cookies",
+      "checked_at": "2026-12-29T15:11:03.286663+00:00",
+      "verification": "http_content",
+      "source_title": "Using HTTP cookies - HTTP | MDN"
+    },
+    {
+      "key": "mdn-css",
+      "title": "CSS styling basics",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "CSS styling basics",
+      "checked_at": "2026-12-29T15:11:03.760680+00:00",
+      "verification": "http_content",
+      "source_title": "CSS styling basics - Learn web development | MDN"
+    },
+    {
+      "key": "mdn-dom",
+      "title": "Introduction to the DOM",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Introduction to the DOM",
+      "checked_at": "2026-12-29T15:11:04.829473+00:00",
+      "verification": "http_content",
+      "source_title": "Document Object Model (DOM) - Web APIs | MDN"
+    },
+    {
+      "key": "mdn-events",
+      "title": "Events",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Events",
+      "checked_at": "2026-12-29T15:11:05.102365+00:00",
+      "verification": "http_content",
+      "source_title": "Introduction to events - Learn web development | MDN"
+    },
+    {
+      "key": "mdn-fetch",
+      "title": "Using Fetch",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Using Fetch",
+      "checked_at": "2026-12-29T15:11:05.261048+00:00",
+      "verification": "http_content",
+      "source_title": "Using the Fetch API - Web APIs | MDN"
+    },
+    {
+      "key": "mdn-flex",
+      "title": "Basic concepts of Flexbox",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Basic_concepts_of_flexbox",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Basic concepts of Flexbox",
+      "checked_at": "2026-12-29T15:11:03.882667+00:00",
+      "verification": "http_content",
+      "source_title": "Basic concepts of flexbox - CSS | MDN"
+    },
+    {
+      "key": "mdn-forms",
+      "title": "Web forms",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Web forms",
+      "checked_at": "2026-12-29T15:11:03.746795+00:00",
+      "verification": "http_content",
+      "source_title": "Web forms - Learn web development | MDN"
+    },
+    {
+      "key": "mdn-grid",
+      "title": "Basic concepts of grid layout",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Basic_concepts_of_grid_layout",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Basic concepts of grid layout",
+      "checked_at": "2026-12-29T15:11:03.927787+00:00",
+      "verification": "http_content",
+      "source_title": "Basic concepts of grid layout - CSS | MDN"
+    },
+    {
+      "key": "mdn-html",
+      "title": "Structuring content with HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Structuring content with HTML",
+      "checked_at": "2026-12-29T15:11:03.501156+00:00",
+      "verification": "http_content",
+      "source_title": "Structuring content with HTML - Learn web development | MDN"
+    },
+    {
+      "key": "mdn-http",
+      "title": "Overview of HTTP",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Overview of HTTP",
+      "checked_at": "2026-12-29T15:11:02.680936+00:00",
+      "verification": "http_content",
+      "source_title": "Overview of HTTP - HTTP | MDN"
+    },
+    {
+      "key": "mdn-js",
+      "title": "JavaScript guide",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "JavaScript guide",
+      "checked_at": "2026-12-29T15:11:04.024491+00:00",
+      "verification": "http_content",
+      "source_title": "JavaScript Guide - JavaScript | MDN"
+    },
+    {
+      "key": "mdn-loop",
+      "title": "JavaScript execution model",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "JavaScript execution model",
+      "checked_at": "2026-12-29T15:11:05.287595+00:00",
+      "verification": "http_content",
+      "source_title": "JavaScript execution model - JavaScript | MDN"
+    },
+    {
+      "key": "mdn-methods",
+      "title": "HTTP request methods",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "HTTP request methods",
+      "checked_at": "2026-12-29T15:11:02.784049+00:00",
+      "verification": "http_content",
+      "source_title": "HTTP request methods - HTTP | MDN"
+    },
+    {
+      "key": "mdn-modules",
+      "title": "JavaScript modules",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "JavaScript modules",
+      "checked_at": "2026-12-29T15:11:04.494218+00:00",
+      "verification": "http_content",
+      "source_title": "JavaScript modules - JavaScript | MDN"
+    },
+    {
+      "key": "mdn-promises",
+      "title": "Using promises",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Using promises",
+      "checked_at": "2026-12-29T15:11:04.695447+00:00",
+      "verification": "http_content",
+      "source_title": "Using promises - JavaScript | MDN"
+    },
+    {
+      "key": "mdn-responsive",
+      "title": "Responsive design",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "provider": "MDN Web Docs",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Responsive design",
+      "checked_at": "2026-12-29T15:11:03.987145+00:00",
+      "verification": "http_content",
+      "source_title": "Responsive web design - Learn web development | MDN"
+    },
+    {
+      "key": "next-actions",
+      "title": "Server Actions and updating data",
+      "url": "https://nextjs.org/docs/app/getting-started/mutating-data",
+      "provider": "Next.js",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Server Actions and updating data",
+      "checked_at": "2026-12-29T15:13:58.401252+00:00",
+      "verification": "http_content",
+      "source_title": "Mutating Data"
+    },
+    {
+      "key": "next-app",
+      "title": "Next.js App Router documentation",
+      "url": "https://nextjs.org/docs/app",
+      "provider": "Next.js",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Next.js App Router documentation",
+      "checked_at": "2026-12-29T15:11:07.423917+00:00",
+      "verification": "http_content",
+      "source_title": "App Router"
+    },
+    {
+      "key": "next-data",
+      "title": "Next.js data fetching",
+      "url": "https://nextjs.org/docs/app/getting-started/fetching-data",
+      "provider": "Next.js",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Next.js data fetching",
+      "checked_at": "2026-12-29T15:11:07.511543+00:00",
+      "verification": "http_content",
+      "source_title": "Fetching Data"
+    },
+    {
+      "key": "next-learn",
+      "title": "Next.js official course",
+      "url": "https://nextjs.org/learn",
+      "provider": "Next.js",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Next.js official course",
+      "checked_at": "2026-12-29T15:11:07.349484+00:00",
+      "verification": "http_content",
+      "source_title": "Learn Next.js | Next.js by Vercel - The React Framework"
+    },
+    {
+      "key": "next-server",
+      "title": "Server and Client Components",
+      "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+      "provider": "Next.js",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Server and Client Components",
+      "checked_at": "2026-12-29T15:11:07.550190+00:00",
+      "verification": "http_content",
+      "source_title": "Server and Client Components"
+    },
+    {
+      "key": "nginx",
+      "title": "Nginx reverse proxy",
+      "url": "https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/",
+      "provider": "NGINX",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Nginx reverse proxy",
+      "checked_at": "2026-12-29T15:11:09.153106+00:00",
+      "verification": "http_content",
+      "source_title": "NGINX Reverse Proxy | F5 Documentation"
+    },
+    {
+      "key": "openai-embedding",
+      "title": "Embeddings guide",
+      "url": "https://platform.openai.com/docs/guides/embeddings",
+      "provider": "OpenAI",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Embeddings guide",
+      "checked_at": "2026-12-29T15:11:14.020624+00:00",
+      "verification": "http_content",
+      "source_title": "Vector embeddings | OpenAI API"
+    },
+    {
+      "key": "openai-prod",
+      "title": "Production best practices",
+      "url": "https://platform.openai.com/docs/guides/production-best-practices",
+      "provider": "OpenAI",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Production best practices",
+      "checked_at": "2026-12-29T15:11:14.623260+00:00",
+      "verification": "http_content",
+      "source_title": "Production best practices | OpenAI API"
+    },
+    {
+      "key": "openai-retrieval",
+      "title": "Retrieval guide",
+      "url": "https://platform.openai.com/docs/guides/retrieval",
+      "provider": "OpenAI",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Retrieval guide",
+      "checked_at": "2026-12-29T15:11:14.131558+00:00",
+      "verification": "http_content",
+      "source_title": "Retrieval | OpenAI API"
+    },
+    {
+      "key": "openai-safety",
+      "title": "Safety best practices",
+      "url": "https://platform.openai.com/docs/guides/safety-best-practices",
+      "provider": "OpenAI",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Safety best practices",
+      "checked_at": "2026-12-29T15:11:14.638330+00:00",
+      "verification": "http_content",
+      "source_title": "Safety best practices | OpenAI API"
+    },
+    {
+      "key": "openai-structured",
+      "title": "Structured outputs",
+      "url": "https://platform.openai.com/docs/guides/structured-outputs",
+      "provider": "OpenAI",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Structured outputs",
+      "checked_at": "2026-12-29T15:11:13.919275+00:00",
+      "verification": "http_content",
+      "source_title": "Structured model outputs | OpenAI API"
+    },
+    {
+      "key": "openai-tools",
+      "title": "Function calling",
+      "url": "https://platform.openai.com/docs/guides/function-calling",
+      "provider": "OpenAI",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Function calling",
+      "checked_at": "2026-12-29T15:11:13.958533+00:00",
+      "verification": "http_content",
+      "source_title": "Function calling | OpenAI API"
+    },
+    {
+      "key": "openapi",
+      "title": "OpenAPI specification",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "provider": "OpenAPI Initiative",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "OpenAPI specification",
+      "checked_at": "2026-12-29T15:11:10.881360+00:00",
+      "verification": "http_content",
+      "source_title": "OpenAPI Specification v3.2.1"
+    },
+    {
+      "key": "opentelemetry",
+      "title": "Observability primer",
+      "url": "https://opentelemetry.io/docs/concepts/observability-primer/",
+      "provider": "OpenTelemetry",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Observability primer",
+      "checked_at": "2026-12-29T15:11:10.170765+00:00",
+      "verification": "http_content",
+      "source_title": "Observability primer | OpenTelemetry"
+    },
+    {
+      "key": "owasp",
+      "title": "OWASP Top 10",
+      "url": "https://owasp.org/www-project-top-ten/",
+      "provider": "OWASP",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "OWASP Top 10",
+      "checked_at": "2026-12-29T15:11:10.911508+00:00",
+      "verification": "http_content",
+      "source_title": "OWASP Top 10 | OWASP Foundation"
+    },
+    {
+      "key": "owasp-cheats",
+      "title": "OWASP defensive cheat sheets",
+      "url": "https://cheatsheetseries.owasp.org/",
+      "provider": "OWASP",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "OWASP defensive cheat sheets",
+      "checked_at": "2026-12-29T15:11:11.377915+00:00",
+      "verification": "http_content",
+      "source_title": "Introduction - OWASP Cheat Sheet Series"
+    },
+    {
+      "key": "owasp-llm",
+      "title": "OWASP risks for LLM applications",
+      "url": "https://genai.owasp.org/llm-top-10/",
+      "provider": "OWASP GenAI",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "OWASP risks for LLM applications",
+      "checked_at": "2026-12-29T15:11:19.262284+00:00",
+      "verification": "http_content",
+      "source_title": "LLMRisks Archive - OWASP Gen AI Security Project"
+    },
+    {
+      "key": "patterns",
+      "title": "Microservices patterns",
+      "url": "https://microservices.io/patterns/",
+      "provider": "Microservices.io",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Microservices patterns",
+      "checked_at": "2026-12-29T15:11:11.703527+00:00",
+      "verification": "http_content",
+      "source_title": "A pattern language for microservices"
+    },
+    {
+      "key": "pg-cte",
+      "title": "WITH queries and CTEs",
+      "url": "https://www.postgresql.org/docs/current/queries-with.html",
+      "provider": "PostgreSQL",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "WITH queries and CTEs",
+      "checked_at": "2026-12-29T15:11:02.670262+00:00",
+      "verification": "http_content",
+      "source_title": "PostgreSQL: Documentation: 19: 7.8. WITH Queries (Common Table Expressions)"
+    },
+    {
+      "key": "pg-ddl",
+      "title": "Data definition and constraints",
+      "url": "https://www.postgresql.org/docs/current/ddl.html",
+      "provider": "PostgreSQL",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Data definition and constraints",
+      "checked_at": "2026-12-29T15:11:01.347423+00:00",
+      "verification": "http_content",
+      "source_title": "PostgreSQL: Documentation: 19: Chapter 5. Data Definition"
+    },
+    {
+      "key": "pg-explain",
+      "title": "Using EXPLAIN",
+      "url": "https://www.postgresql.org/docs/current/using-explain.html",
+      "provider": "PostgreSQL",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Using EXPLAIN",
+      "checked_at": "2026-12-29T15:11:02.487905+00:00",
+      "verification": "http_content",
+      "source_title": "PostgreSQL: Documentation: 19: 14.1. Using EXPLAIN"
+    },
+    {
+      "key": "pg-index",
+      "title": "Indexes",
+      "url": "https://www.postgresql.org/docs/current/indexes.html",
+      "provider": "PostgreSQL",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Indexes",
+      "checked_at": "2026-12-29T15:11:02.293530+00:00",
+      "verification": "http_content",
+      "source_title": "PostgreSQL: Documentation: 19: Chapter 11. Indexes"
+    },
+    {
+      "key": "pg-query",
+      "title": "Queries and joins",
+      "url": "https://www.postgresql.org/docs/current/queries.html",
+      "provider": "PostgreSQL",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Queries and joins",
+      "checked_at": "2026-12-29T15:11:01.361249+00:00",
+      "verification": "http_content",
+      "source_title": "PostgreSQL: Documentation: 19: Chapter 7. Queries"
+    },
+    {
+      "key": "pg-transaction",
+      "title": "Transaction isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "provider": "PostgreSQL",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Transaction isolation",
+      "checked_at": "2026-12-29T15:11:02.637217+00:00",
+      "verification": "http_content",
+      "source_title": "PostgreSQL: Documentation: 19: 13.2. Transaction Isolation"
+    },
+    {
+      "key": "pg-tutorial",
+      "title": "PostgreSQL tutorial",
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "provider": "PostgreSQL",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "PostgreSQL tutorial",
+      "checked_at": "2026-12-29T15:11:01.277782+00:00",
+      "verification": "http_content",
+      "source_title": "PostgreSQL: Documentation: 19: Part I. Tutorial"
+    },
+    {
+      "key": "pg-window",
+      "title": "Window functions",
+      "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+      "provider": "PostgreSQL",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Window functions",
+      "checked_at": "2026-12-29T15:11:01.473011+00:00",
+      "verification": "http_content",
+      "source_title": "PostgreSQL: Documentation: 19: 3.5. Window Functions"
+    },
+    {
+      "key": "qdrant",
+      "title": "Vector similarity search",
+      "url": "https://qdrant.tech/documentation/concepts/search/",
+      "provider": "Qdrant",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Vector similarity search",
+      "checked_at": "2026-12-29T15:11:18.339814+00:00",
+      "verification": "http_content",
+      "source_title": "Search - Qdrant"
+    },
+    {
+      "key": "rabbitmq",
+      "title": "RabbitMQ tutorials",
+      "url": "https://www.rabbitmq.com/tutorials",
+      "provider": "RabbitMQ",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "RabbitMQ tutorials",
+      "checked_at": "2026-12-29T15:11:09.473114+00:00",
+      "verification": "http_content",
+      "source_title": "RabbitMQ Tutorials | RabbitMQ"
+    },
+    {
+      "key": "rag-eval",
+      "title": "RAG evaluation metrics",
+      "url": "https://docs.ragas.io/en/stable/concepts/metrics/",
+      "provider": "Ragas",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "RAG evaluation metrics",
+      "checked_at": "2026-12-29T15:11:18.879941+00:00",
+      "verification": "http_content",
+      "source_title": "Metrics - Ragas"
+    },
+    {
+      "key": "react-effect",
+      "title": "Synchronizing with effects",
+      "url": "https://react.dev/learn/synchronizing-with-effects",
+      "provider": "React",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Synchronizing with effects",
+      "checked_at": "2026-12-29T15:11:07.100332+00:00",
+      "verification": "http_content",
+      "source_title": "Synchronizing with Effects – React"
+    },
+    {
+      "key": "react-hooks",
+      "title": "React hooks reference",
+      "url": "https://react.dev/reference/react/hooks",
+      "provider": "React",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "React hooks reference",
+      "checked_at": "2026-12-29T15:11:07.237350+00:00",
+      "verification": "http_content",
+      "source_title": "Built-in React Hooks – React"
+    },
+    {
+      "key": "react-learn",
+      "title": "React quick start and concepts",
+      "url": "https://react.dev/learn",
+      "provider": "React",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "React quick start and concepts",
+      "checked_at": "2026-12-29T15:11:06.636783+00:00",
+      "verification": "http_content",
+      "source_title": "Quick Start – React"
+    },
+    {
+      "key": "react-router",
+      "title": "React Router declarative mode",
+      "url": "https://reactrouter.com/start/declarative/installation",
+      "provider": "React Router",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "React Router declarative mode",
+      "checked_at": "2026-12-29T15:11:07.291232+00:00",
+      "verification": "http_content",
+      "source_title": "Installation | React Router"
+    },
+    {
+      "key": "react-state",
+      "title": "Managing React state",
+      "url": "https://react.dev/learn/managing-state",
+      "provider": "React",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Managing React state",
+      "checked_at": "2026-12-29T15:11:06.806484+00:00",
+      "verification": "http_content",
+      "source_title": "Managing State – React"
+    },
+    {
+      "key": "react-testing",
+      "title": "React Testing Library",
+      "url": "https://testing-library.com/docs/react-testing-library/intro/",
+      "provider": "Testing Library",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "React Testing Library",
+      "checked_at": "2026-12-29T15:11:07.292595+00:00",
+      "verification": "http_content",
+      "source_title": "React Testing Library | Testing Library"
+    },
+    {
+      "key": "redis",
+      "title": "Develop with Redis",
+      "url": "https://redis.io/docs/latest/develop/",
+      "provider": "Redis",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Develop with Redis",
+      "checked_at": "2026-12-29T15:11:09.319557+00:00",
+      "verification": "http_content",
+      "source_title": "Develop with Redis | Docs"
+    },
+    {
+      "key": "spring-actuator",
+      "title": "Actuator service",
+      "url": "https://spring.io/guides/gs/actuator-service/",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Actuator service",
+      "checked_at": "2026-12-29T15:11:06.509053+00:00",
+      "verification": "http_content",
+      "source_title": "Getting Started | Building a RESTful Web Service with Spring Boot Actuator"
+    },
+    {
+      "key": "spring-async",
+      "title": "Asynchronous methods",
+      "url": "https://spring.io/guides/gs/async-method/",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Asynchronous methods",
+      "checked_at": "2026-12-29T15:11:06.186499+00:00",
+      "verification": "http_content",
+      "source_title": "Getting Started | Creating Asynchronous Methods"
+    },
+    {
+      "key": "spring-boot",
+      "title": "Spring Boot reference",
+      "url": "https://docs.spring.io/spring-boot/reference/",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Spring Boot reference",
+      "checked_at": "2026-12-29T15:11:05.890864+00:00",
+      "verification": "http_content",
+      "source_title": "Reference :: Spring Boot"
+    },
+    {
+      "key": "spring-cache",
+      "title": "Caching data",
+      "url": "https://spring.io/guides/gs/caching/",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Caching data",
+      "checked_at": "2026-12-29T15:11:06.162425+00:00",
+      "verification": "http_content",
+      "source_title": "Getting Started | Caching Data with Spring"
+    },
+    {
+      "key": "spring-data",
+      "title": "Spring Data JPA reference",
+      "url": "https://docs.spring.io/spring-data/jpa/reference/",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Spring Data JPA reference",
+      "checked_at": "2026-12-29T15:11:05.974966+00:00",
+      "verification": "http_content",
+      "source_title": "Spring Data JPA :: Spring Data JPA"
+    },
+    {
+      "key": "spring-di",
+      "title": "IoC container and dependency injection",
+      "url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "IoC container and dependency injection",
+      "checked_at": "2026-12-29T15:11:05.765880+00:00",
+      "verification": "http_content",
+      "source_title": "The IoC Container :: Spring Framework"
+    },
+    {
+      "key": "spring-jpa",
+      "title": "Accessing data with JPA",
+      "url": "https://spring.io/guides/gs/accessing-data-jpa/",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Accessing data with JPA",
+      "checked_at": "2026-12-29T15:11:05.896661+00:00",
+      "verification": "http_content",
+      "source_title": "Getting Started | Accessing Data with JPA"
+    },
+    {
+      "key": "spring-rest",
+      "title": "Building a RESTful web service",
+      "url": "https://spring.io/guides/gs/rest-service/",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Building a RESTful web service",
+      "checked_at": "2026-12-29T15:11:05.501583+00:00",
+      "verification": "http_content",
+      "source_title": "Getting Started | Building a RESTful Web Service"
+    },
+    {
+      "key": "spring-security",
+      "title": "Spring Security reference",
+      "url": "https://docs.spring.io/spring-security/reference/",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Spring Security reference",
+      "checked_at": "2026-12-29T15:11:06.047849+00:00",
+      "verification": "http_content",
+      "source_title": "Spring Security :: Spring Security"
+    },
+    {
+      "key": "spring-test",
+      "title": "Testing the web layer",
+      "url": "https://spring.io/guides/gs/testing-web/",
+      "provider": "Spring",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Testing the web layer",
+      "checked_at": "2026-12-29T15:11:06.100519+00:00",
+      "verification": "http_content",
+      "source_title": "Getting Started | Testing the Web Layer"
+    },
+    {
+      "key": "sre",
+      "title": "Google Site Reliability Engineering book",
+      "url": "https://sre.google/sre-book/table-of-contents/",
+      "provider": "Google SRE",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Google Site Reliability Engineering book",
+      "checked_at": "2026-12-29T15:11:10.281952+00:00",
+      "verification": "http_content",
+      "source_title": "Google SRE - Site reliability engineering book Google index"
+    },
+    {
+      "key": "sre-incident",
+      "title": "Managing incidents",
+      "url": "https://sre.google/sre-book/managing-incidents/",
+      "provider": "Google SRE",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Managing incidents",
+      "checked_at": "2026-12-29T15:11:10.391253+00:00",
+      "verification": "http_content",
+      "source_title": "Google SRE - Incident Management: Key to Restore Operations"
+    },
+    {
+      "key": "system-primer",
+      "title": "System Design Primer",
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "provider": "GitHub project documentation",
+      "kind": "reference",
+      "author": "",
+      "note": "",
+      "description": "System Design Primer",
+      "checked_at": "2026-12-29T15:11:11.562307+00:00",
+      "verification": "http_content",
+      "source_title": "GitHub - donnemartin/system-design-primer: Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. · GitHub"
+    },
+    {
+      "key": "terraform",
+      "title": "Terraform tutorials",
+      "url": "https://developer.hashicorp.com/terraform/tutorials",
+      "provider": "HashiCorp",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "Terraform tutorials",
+      "checked_at": "2026-12-29T15:11:09.981009+00:00",
+      "verification": "http_content",
+      "source_title": "Tutorials | Terraform | HashiCorp Developer"
+    },
+    {
+      "key": "tp-arrays",
+      "title": "Array data structure",
+      "url": "https://www.tutorialspoint.com/data_structures_algorithms/array_data_structure.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Array data structure",
+      "checked_at": "2026-12-29T15:10:55.236839+00:00",
+      "verification": "http_content",
+      "source_title": "Array Data Structure"
+    },
+    {
+      "key": "tp-collections",
+      "title": "Java collections",
+      "url": "https://www.tutorialspoint.com/java/java_collections.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java collections",
+      "checked_at": "2026-12-29T15:10:56.312551+00:00",
+      "verification": "http_content",
+      "source_title": "Java - Collections Framework"
+    },
+    {
+      "key": "tp-design",
+      "title": "Design patterns tutorial",
+      "url": "https://www.tutorialspoint.com/design_pattern/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Design patterns tutorial",
+      "checked_at": "2026-12-29T15:10:57.295875+00:00",
+      "verification": "http_content",
+      "source_title": "Design Patterns in Java Tutorial"
+    },
+    {
+      "key": "tp-docker",
+      "title": "Docker tutorial",
+      "url": "https://www.tutorialspoint.com/docker/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Docker tutorial",
+      "checked_at": "2026-12-29T15:10:57.119513+00:00",
+      "verification": "http_content",
+      "source_title": "Docker Tutorial"
+    },
+    {
+      "key": "tp-dp",
+      "title": "Dynamic programming",
+      "url": "https://www.tutorialspoint.com/data_structures_algorithms/dynamic_programming.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Dynamic programming",
+      "checked_at": "2026-12-29T15:10:55.888960+00:00",
+      "verification": "http_content",
+      "source_title": "Dynamic Programming"
+    },
+    {
+      "key": "tp-dsa",
+      "title": "Data structures and algorithms tutorial",
+      "url": "https://www.tutorialspoint.com/data_structures_algorithms/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Data structures and algorithms tutorial",
+      "checked_at": "2026-12-29T15:10:55.029664+00:00",
+      "verification": "http_content",
+      "source_title": "Data Structures and Algorithms (DSA) Tutorial"
+    },
+    {
+      "key": "tp-exceptions",
+      "title": "Java exception handling",
+      "url": "https://www.tutorialspoint.com/java/java_exceptions.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java exception handling",
+      "checked_at": "2026-12-29T15:10:56.190734+00:00",
+      "verification": "http_content",
+      "source_title": "Java - Exceptions"
+    },
+    {
+      "key": "tp-html",
+      "title": "HTML tutorial",
+      "url": "https://www.tutorialspoint.com/html/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "HTML tutorial",
+      "checked_at": "2026-12-29T15:10:56.846944+00:00",
+      "verification": "http_content",
+      "source_title": "Learn HTML: Completely Free Tutorial for Beginners and Developers"
+    },
+    {
+      "key": "tp-java",
+      "title": "Java tutorial",
+      "url": "https://www.tutorialspoint.com/java/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java tutorial",
+      "checked_at": "2026-12-29T15:10:56.116014+00:00",
+      "verification": "http_content",
+      "source_title": "Java Tutorial"
+    },
+    {
+      "key": "tp-jpa",
+      "title": "JPA tutorial",
+      "url": "https://www.tutorialspoint.com/jpa/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "JPA tutorial",
+      "checked_at": "2026-12-29T15:10:56.772369+00:00",
+      "verification": "http_content",
+      "source_title": "JPA Tutorial"
+    },
+    {
+      "key": "tp-js",
+      "title": "JavaScript tutorial",
+      "url": "https://www.tutorialspoint.com/javascript/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "JavaScript tutorial",
+      "checked_at": "2026-12-29T15:10:56.907898+00:00",
+      "verification": "http_content",
+      "source_title": "JavaScript Tutorial"
+    },
+    {
+      "key": "tp-linked",
+      "title": "Linked lists",
+      "url": "https://www.tutorialspoint.com/data_structures_algorithms/linked_list_algorithms.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Linked lists",
+      "checked_at": "2026-12-29T15:10:55.306276+00:00",
+      "verification": "http_content",
+      "source_title": "Linked List Data Structure"
+    },
+    {
+      "key": "tp-network",
+      "title": "Computer networking tutorial",
+      "url": "https://www.tutorialspoint.com/data_communication_computer_network/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Computer networking tutorial",
+      "checked_at": "2026-12-29T15:13:58.399601+00:00",
+      "verification": "http_content",
+      "source_title": "Data Communication & Computer Network"
+    },
+    {
+      "key": "tp-oop",
+      "title": "Java objects and classes",
+      "url": "https://www.tutorialspoint.com/java/java_object_classes.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java objects and classes",
+      "checked_at": "2026-12-29T15:10:56.124453+00:00",
+      "verification": "http_content",
+      "source_title": "Java - Classes and Objects"
+    },
+    {
+      "key": "tp-queue",
+      "title": "Queue algorithms",
+      "url": "https://www.tutorialspoint.com/data_structures_algorithms/dsa_queue.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Queue algorithms",
+      "checked_at": "2026-12-29T15:13:58.398832+00:00",
+      "verification": "http_content",
+      "source_title": "Queue Data Structure"
+    },
+    {
+      "key": "tp-react",
+      "title": "React tutorial",
+      "url": "https://www.tutorialspoint.com/reactjs/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "React tutorial",
+      "checked_at": "2026-12-29T15:10:57.062501+00:00",
+      "verification": "http_content",
+      "source_title": "React Tutorial"
+    },
+    {
+      "key": "tp-sort",
+      "title": "Sorting algorithms",
+      "url": "https://www.tutorialspoint.com/data_structures_algorithms/sorting_algorithms.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Sorting algorithms",
+      "checked_at": "2026-12-29T15:10:55.825665+00:00",
+      "verification": "http_content",
+      "source_title": "Data Structures - Sorting Techniques"
+    },
+    {
+      "key": "tp-spring",
+      "title": "Spring Boot tutorial",
+      "url": "https://www.tutorialspoint.com/spring_boot/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Spring Boot tutorial",
+      "checked_at": "2026-12-29T15:10:56.732288+00:00",
+      "verification": "http_content",
+      "source_title": "Spring Boot Tutorial"
+    },
+    {
+      "key": "tp-sql",
+      "title": "SQL tutorial",
+      "url": "https://www.tutorialspoint.com/sql/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "SQL tutorial",
+      "checked_at": "2026-12-29T15:10:56.497370+00:00",
+      "verification": "http_content",
+      "source_title": "SQL Tutorial"
+    },
+    {
+      "key": "tp-stack",
+      "title": "Stack algorithms",
+      "url": "https://www.tutorialspoint.com/data_structures_algorithms/stack_algorithm.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Stack algorithms",
+      "checked_at": "2026-12-29T15:10:55.330597+00:00",
+      "verification": "http_content",
+      "source_title": "Stack Data Structure"
+    },
+    {
+      "key": "tp-tree",
+      "title": "Tree data structures",
+      "url": "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Tree data structures",
+      "checked_at": "2026-12-29T15:10:55.596221+00:00",
+      "verification": "http_content",
+      "source_title": "Tree Data Structure"
+    },
+    {
+      "key": "tp-ts",
+      "title": "TypeScript tutorial",
+      "url": "https://www.tutorialspoint.com/typescript/index.htm",
+      "provider": "TutorialsPoint",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "TypeScript tutorial",
+      "checked_at": "2026-12-29T15:10:56.971909+00:00",
+      "verification": "http_content",
+      "source_title": "TypeScript Tutorial"
+    },
+    {
+      "key": "ts-generics",
+      "title": "TypeScript generics",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/generics.html",
+      "provider": "TypeScript",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "TypeScript generics",
+      "checked_at": "2026-12-29T15:11:06.565303+00:00",
+      "verification": "http_content",
+      "source_title": "TypeScript: Documentation - Generics"
+    },
+    {
+      "key": "ts-handbook",
+      "title": "TypeScript handbook",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "provider": "TypeScript",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "TypeScript handbook",
+      "checked_at": "2026-12-29T15:11:06.510950+00:00",
+      "verification": "http_content",
+      "source_title": "TypeScript: Handbook - The TypeScript Handbook"
+    },
+    {
+      "key": "ts-narrow",
+      "title": "TypeScript narrowing",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+      "provider": "TypeScript",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "TypeScript narrowing",
+      "checked_at": "2026-12-29T15:11:06.521599+00:00",
+      "verification": "http_content",
+      "source_title": "TypeScript: Documentation - Narrowing"
+    },
+    {
+      "key": "ts-utility",
+      "title": "TypeScript utility types",
+      "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html",
+      "provider": "TypeScript",
+      "kind": "official",
+      "author": "",
+      "note": "",
+      "description": "TypeScript utility types",
+      "checked_at": "2026-12-29T15:11:06.609789+00:00",
+      "verification": "http_content",
+      "source_title": "TypeScript: Documentation - Utility Types"
+    },
+    {
+      "key": "video-agents",
+      "title": "Hugging Face Agents Course | Introduction to Agents 🧠🤖",
+      "url": "https://www.youtube.com/watch?v=aS-Sp8q8F_Y",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "codeManS",
+      "note": "",
+      "description": "Introduction to agents",
+      "checked_at": "2026-12-29T15:19:47.580897+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Hugging Face Agents Course | Introduction to Agents 🧠🤖"
+    },
+    {
+      "key": "video-api",
+      "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
+      "url": "https://www.youtube.com/watch?v=WXsD0ZgxjRw",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "API course",
+      "checked_at": "2026-12-29T15:11:21.440458+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "APIs for Beginners - How to use an API (Full Course / Tutorial)"
+    },
+    {
+      "key": "video-aws",
+      "title": "AWS Certified Cloud Practitioner Training 2020 - Full Course",
+      "url": "https://www.youtube.com/watch?v=3hLmDS179YE",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "Older/versioned course: use current documentation alongside it; framework or cloud-console details may differ.",
+      "description": "AWS cloud course",
+      "checked_at": "2026-12-29T15:11:20.770953+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "AWS Certified Cloud Practitioner Training 2020 - Full Course"
+    },
+    {
+      "key": "video-css",
+      "title": "CSS Tutorial - Zero to Hero (Complete Course)",
+      "url": "https://www.youtube.com/watch?v=1Rs2ND1ryYc",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "CSS course",
+      "checked_at": "2026-12-29T15:11:20.139399+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "CSS Tutorial - Zero to Hero (Complete Course)"
+    },
+    {
+      "key": "video-docker",
+      "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
+      "url": "https://www.youtube.com/watch?v=3c-iBn73dDE",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "TechWorld with Nana",
+      "note": "",
+      "description": "Docker course",
+      "checked_at": "2026-12-29T15:11:20.437319+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]"
+    },
+    {
+      "key": "video-dp",
+      "title": "Dynamic Programming - Learn to Solve Algorithmic Problems & Coding Challenges",
+      "url": "https://www.youtube.com/watch?v=oBt53YbR9Kk",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "Dynamic programming course",
+      "checked_at": "2026-12-29T15:11:21.057988+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Dynamic Programming - Learn to Solve Algorithmic Problems & Coding Challenges"
+    },
+    {
+      "key": "video-dsa",
+      "title": "Algorithms and Data Structures Tutorial - Full Course for Beginners",
+      "url": "https://www.youtube.com/watch?v=8hly31xKli0",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "Algorithms and data structures course",
+      "checked_at": "2026-12-29T15:11:19.565024+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Algorithms and Data Structures Tutorial - Full Course for Beginners"
+    },
+    {
+      "key": "video-dsa-deep",
+      "title": "Data Structures Easy to Advanced Course - Full Tutorial from a Google Engineer",
+      "url": "https://www.youtube.com/watch?v=RBSGKlAvoiM",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "Data structures course",
+      "checked_at": "2026-12-29T15:11:19.661316+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Data Structures Easy to Advanced Course - Full Tutorial from a Google Engineer"
+    },
+    {
+      "key": "video-git",
+      "title": "Git and GitHub for Beginners - Crash Course",
+      "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "Git and GitHub course",
+      "checked_at": "2026-12-29T15:11:20.346760+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Git and GitHub for Beginners - Crash Course"
+    },
+    {
+      "key": "video-graph",
+      "title": "Graph Algorithms for Technical Interviews - Full Course",
+      "url": "https://www.youtube.com/watch?v=tWVWeAqZ0WU",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "Graph algorithms course",
+      "checked_at": "2026-12-29T15:11:21.258395+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Graph Algorithms for Technical Interviews - Full Course"
+    },
+    {
+      "key": "video-html",
+      "title": "HTML Full Course - Build a Website Tutorial",
+      "url": "https://www.youtube.com/watch?v=pQN-pnXPaVg",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "HTML course",
+      "checked_at": "2026-12-29T15:11:20.122816+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "HTML Full Course - Build a Website Tutorial"
+    },
+    {
+      "key": "video-java",
+      "title": "Learn Java 8 - Full Tutorial for Beginners",
+      "url": "https://www.youtube.com/watch?v=grEKMHGYyns",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "Older/versioned course: use current documentation alongside it; framework or cloud-console details may differ.",
+      "description": "Java course",
+      "checked_at": "2026-12-29T15:11:19.815872+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Learn Java 8 - Full Tutorial for Beginners"
+    },
+    {
+      "key": "video-js",
+      "title": "Learn JavaScript - Full Course for Beginners",
+      "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "JavaScript course",
+      "checked_at": "2026-12-29T15:11:19.909658+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Learn JavaScript - Full Course for Beginners"
+    },
+    {
+      "key": "video-kube",
+      "title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+      "url": "https://www.youtube.com/watch?v=X48VuDVv0do",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "TechWorld with Nana",
+      "note": "",
+      "description": "Kubernetes course",
+      "checked_at": "2026-12-29T15:11:20.511553+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]"
+    },
+    {
+      "key": "video-langgraph",
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "LangGraph course",
+      "checked_at": "2026-12-29T15:19:47.696728+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python"
+    },
+    {
+      "key": "video-linux",
+      "title": "Introduction to Linux – Full Course for Beginners",
+      "url": "https://www.youtube.com/watch?v=sWbUDq4S6Y8",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "Linux command line course",
+      "checked_at": "2026-12-29T15:11:20.562348+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Introduction to Linux – Full Course for Beginners"
+    },
+    {
+      "key": "video-llm",
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "Andrej Karpathy",
+      "note": "",
+      "description": "Introduction to large language models",
+      "checked_at": "2026-12-29T15:11:20.594023+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "[1hr Talk] Intro to Large Language Models"
+    },
+    {
+      "key": "video-llm-build",
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "Andrej Karpathy",
+      "note": "",
+      "description": "Building a language model",
+      "checked_at": "2026-12-29T15:11:20.730807+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Let's build GPT: from scratch, in code, spelled out."
+    },
+    {
+      "key": "video-mcp",
+      "title": "Intro to MCP Servers – Model Context Protocol with Python Course",
+      "url": "https://www.youtube.com/watch?v=DosHnyq78xY",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "Intro to MCP servers",
+      "checked_at": "2026-12-29T15:19:47.603804+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Intro to MCP Servers – Model Context Protocol with Python Course"
+    },
+    {
+      "key": "video-mcp-security",
+      "title": "MCP Security Fundamentals Course",
+      "url": "https://www.youtube.com/watch?v=gYXLRMycVMk",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "MCP security fundamentals",
+      "checked_at": "2026-12-29T15:19:47.634663+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "MCP Security Fundamentals Course"
+    },
+    {
+      "key": "video-next",
+      "title": "Next.js Full Course 2024 | Build and Deploy a Full Stack App Using the Official React Framework",
+      "url": "https://www.youtube.com/watch?v=wm5gMKuwSYk",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "JS Mastery",
+      "note": "Older/versioned course: use current documentation alongside it; framework or cloud-console details may differ.",
+      "description": "Next.js course",
+      "checked_at": "2026-12-29T15:11:21.287102+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Next.js Full Course 2024 | Build and Deploy a Full Stack App Using the Official React Framework"
+    },
+    {
+      "key": "video-rag",
+      "title": "RAG & MCP Fundamentals – A Hands-On Crash Course",
+      "url": "https://www.youtube.com/watch?v=I7_WXKhyGms",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "RAG and MCP fundamentals",
+      "checked_at": "2026-12-29T15:19:47.635322+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "RAG & MCP Fundamentals – A Hands-On Crash Course"
+    },
+    {
+      "key": "video-react",
+      "title": "React Course - Beginner's Tutorial for React JavaScript Library [2022]",
+      "url": "https://www.youtube.com/watch?v=bMknfKXIFA8",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "Older/versioned course: use current documentation alongside it; framework or cloud-console details may differ.",
+      "description": "React course",
+      "checked_at": "2026-12-29T15:11:19.963204+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "React Course - Beginner's Tutorial for React JavaScript Library [2022]"
+    },
+    {
+      "key": "video-spring",
+      "title": "Spring Boot Tutorial | Full Course [2023] [NEW]",
+      "url": "https://www.youtube.com/watch?v=9SGDpanrc8U",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "Amigoscode",
+      "note": "Older/versioned course: use current documentation alongside it; framework or cloud-console details may differ.",
+      "description": "Spring Boot course",
+      "checked_at": "2026-12-29T15:11:19.839135+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Spring Boot Tutorial | Full Course [2023] [NEW]"
+    },
+    {
+      "key": "video-sql",
+      "title": "SQL Tutorial - Full Database Course for Beginners",
+      "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "SQL course",
+      "checked_at": "2026-12-29T15:11:20.285955+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "SQL Tutorial - Full Database Course for Beginners"
+    },
+    {
+      "key": "video-system",
+      "title": "System Design Concepts Course and Interview Prep",
+      "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "System design course",
+      "checked_at": "2026-12-29T15:11:21.011812+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "System Design Concepts Course and Interview Prep"
+    },
+    {
+      "key": "video-terraform",
+      "title": "Terraform Course - Automate your AWS cloud infrastructure",
+      "url": "https://www.youtube.com/watch?v=SLB_c_ayRMo",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "Terraform course",
+      "checked_at": "2026-12-29T15:11:20.966958+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Terraform Course - Automate your AWS cloud infrastructure"
+    },
+    {
+      "key": "video-ts",
+      "title": "Learn TypeScript – Full Tutorial",
+      "url": "https://www.youtube.com/watch?v=30LWjhZzg50",
+      "provider": "YouTube",
+      "kind": "video",
+      "author": "freeCodeCamp.org",
+      "note": "",
+      "description": "TypeScript course",
+      "checked_at": "2026-12-29T15:11:19.943040+00:00",
+      "verification": "youtube_oembed",
+      "source_title": "Learn TypeScript – Full Tutorial"
+    },
+    {
+      "key": "visual-graph",
+      "title": "Graph traversal visualizations",
+      "url": "https://visualgo.net/en/dfsbfs",
+      "provider": "VisuAlgo",
+      "kind": "practice",
+      "author": "",
+      "note": "",
+      "description": "Graph traversal visualizations",
+      "checked_at": "2026-12-29T15:10:59.520035+00:00",
+      "verification": "http_content",
+      "source_title": "Graph Traversal (Depth/Breadth First Search) - VisuAlgo"
+    },
+    {
+      "key": "visual-heap",
+      "title": "Heap visualizations",
+      "url": "https://visualgo.net/en/heap",
+      "provider": "VisuAlgo",
+      "kind": "practice",
+      "author": "",
+      "note": "",
+      "description": "Heap visualizations",
+      "checked_at": "2026-12-29T15:10:59.452862+00:00",
+      "verification": "http_content",
+      "source_title": "Binary Heap (Priority Queue) - VisuAlgo"
+    },
+    {
+      "key": "visual-list",
+      "title": "Linked lists, stacks, and queues",
+      "url": "https://visualgo.net/en/list",
+      "provider": "VisuAlgo",
+      "kind": "practice",
+      "author": "",
+      "note": "",
+      "description": "Linked lists, stacks, and queues",
+      "checked_at": "2026-12-29T15:10:59.243763+00:00",
+      "verification": "http_content",
+      "source_title": "Linked List (Single, Doubly), Stack, Queue, Deque - VisuAlgo"
+    },
+    {
+      "key": "visual-sort",
+      "title": "Sorting visualizations",
+      "url": "https://visualgo.net/en/sorting",
+      "provider": "VisuAlgo",
+      "kind": "practice",
+      "author": "",
+      "note": "",
+      "description": "Sorting visualizations",
+      "checked_at": "2026-12-29T15:10:59.152335+00:00",
+      "verification": "http_content",
+      "source_title": "Sorting (Bubble, Selection, Insertion, Merge, Quick, Counting, Radix) - VisuAlgo"
+    },
+    {
+      "key": "visual-tree",
+      "title": "Binary search tree visualizations",
+      "url": "https://visualgo.net/en/bst",
+      "provider": "VisuAlgo",
+      "kind": "practice",
+      "author": "",
+      "note": "",
+      "description": "Binary search tree visualizations",
+      "checked_at": "2026-12-29T15:10:59.416954+00:00",
+      "verification": "http_content",
+      "source_title": "Binary Search Tree, AVL Tree - VisuAlgo"
+    },
+    {
+      "key": "w3-css",
+      "title": "CSS tutorial",
+      "url": "https://www.w3schools.com/css/default.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "CSS tutorial",
+      "checked_at": "2026-12-29T15:10:54.291424+00:00",
+      "verification": "http_content",
+      "source_title": "CSS Tutorial"
+    },
+    {
+      "key": "w3-dsa",
+      "title": "Data structures and algorithms tutorial",
+      "url": "https://www.w3schools.com/dsa/index.php",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Data structures and algorithms tutorial",
+      "checked_at": "2026-12-29T15:10:52.035748+00:00",
+      "verification": "http_content",
+      "source_title": "DSA Tutorial"
+    },
+    {
+      "key": "w3-flex",
+      "title": "CSS Flexbox",
+      "url": "https://www.w3schools.com/css/css3_flexbox.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "CSS Flexbox",
+      "checked_at": "2026-12-29T15:10:54.329075+00:00",
+      "verification": "http_content",
+      "source_title": "CSS Flexbox (Flexible Box Layout)"
+    },
+    {
+      "key": "w3-forms",
+      "title": "HTML forms",
+      "url": "https://www.w3schools.com/html/html_forms.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "HTML forms",
+      "checked_at": "2026-12-29T15:10:54.105048+00:00",
+      "verification": "http_content",
+      "source_title": "HTML Forms"
+    },
+    {
+      "key": "w3-git",
+      "title": "Git tutorial",
+      "url": "https://www.w3schools.com/git/default.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Git tutorial",
+      "checked_at": "2026-12-29T15:10:53.695474+00:00",
+      "verification": "http_content",
+      "source_title": "Git Tutorial"
+    },
+    {
+      "key": "w3-grid",
+      "title": "CSS Grid",
+      "url": "https://www.w3schools.com/css/css_grid.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "CSS Grid",
+      "checked_at": "2026-12-29T15:10:54.349027+00:00",
+      "verification": "http_content",
+      "source_title": "CSS Grid Layout"
+    },
+    {
+      "key": "w3-html",
+      "title": "HTML tutorial",
+      "url": "https://www.w3schools.com/html/default.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "HTML tutorial",
+      "checked_at": "2026-12-29T15:10:54.041441+00:00",
+      "verification": "http_content",
+      "source_title": "HTML Tutorial"
+    },
+    {
+      "key": "w3-java",
+      "title": "Java tutorial",
+      "url": "https://www.w3schools.com/java/default.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java tutorial",
+      "checked_at": "2026-12-29T15:10:52.130030+00:00",
+      "verification": "http_content",
+      "source_title": "Java Tutorial"
+    },
+    {
+      "key": "w3-java-arrays",
+      "title": "Java arrays",
+      "url": "https://www.w3schools.com/java/java_arrays.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java arrays",
+      "checked_at": "2026-12-29T15:10:52.830412+00:00",
+      "verification": "http_content",
+      "source_title": "Java Arrays"
+    },
+    {
+      "key": "w3-java-classes",
+      "title": "Java classes and objects",
+      "url": "https://www.w3schools.com/java/java_classes.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java classes and objects",
+      "checked_at": "2026-12-29T15:10:53.022595+00:00",
+      "verification": "http_content",
+      "source_title": "Java Classes and Objects"
+    },
+    {
+      "key": "w3-java-exceptions",
+      "title": "Java exceptions",
+      "url": "https://www.w3schools.com/java/java_try_catch.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java exceptions",
+      "checked_at": "2026-12-29T15:10:53.307868+00:00",
+      "verification": "http_content",
+      "source_title": "Java Exception Handling (Try...Catch)"
+    },
+    {
+      "key": "w3-java-if",
+      "title": "Java conditions",
+      "url": "https://www.w3schools.com/java/java_conditions.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java conditions",
+      "checked_at": "2026-12-29T15:10:52.579308+00:00",
+      "verification": "http_content",
+      "source_title": "Java If ... Else"
+    },
+    {
+      "key": "w3-java-inherit",
+      "title": "Java inheritance",
+      "url": "https://www.w3schools.com/java/java_inheritance.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java inheritance",
+      "checked_at": "2026-12-29T15:10:53.084567+00:00",
+      "verification": "http_content",
+      "source_title": "Java Inheritance (Subclass and Superclass)"
+    },
+    {
+      "key": "w3-java-input",
+      "title": "Java user input",
+      "url": "https://www.w3schools.com/java/java_user_input.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java user input",
+      "checked_at": "2026-12-29T15:10:52.502347+00:00",
+      "verification": "http_content",
+      "source_title": "Java User Input (Scanner class)"
+    },
+    {
+      "key": "w3-java-interface",
+      "title": "Java interfaces",
+      "url": "https://www.w3schools.com/java/java_interface.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java interfaces",
+      "checked_at": "2026-12-29T15:10:53.231463+00:00",
+      "verification": "http_content",
+      "source_title": "Java Interface"
+    },
+    {
+      "key": "w3-java-lambda",
+      "title": "Java lambdas",
+      "url": "https://www.w3schools.com/java/java_lambda.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java lambdas",
+      "checked_at": "2026-12-29T15:10:53.615786+00:00",
+      "verification": "http_content",
+      "source_title": "Java Lambda Expressions"
+    },
+    {
+      "key": "w3-java-list",
+      "title": "Java ArrayList",
+      "url": "https://www.w3schools.com/java/java_arraylist.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java ArrayList",
+      "checked_at": "2026-12-29T15:10:53.345574+00:00",
+      "verification": "http_content",
+      "source_title": "Java ArrayList"
+    },
+    {
+      "key": "w3-java-loops",
+      "title": "Java loops",
+      "url": "https://www.w3schools.com/java/java_while_loop.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java loops",
+      "checked_at": "2026-12-29T15:10:52.674360+00:00",
+      "verification": "http_content",
+      "source_title": "Java While Loop"
+    },
+    {
+      "key": "w3-java-map",
+      "title": "Java HashMap",
+      "url": "https://www.w3schools.com/java/java_hashmap.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java HashMap",
+      "checked_at": "2026-12-29T15:10:53.526953+00:00",
+      "verification": "http_content",
+      "source_title": "Java HashMap"
+    },
+    {
+      "key": "w3-java-methods",
+      "title": "Java methods",
+      "url": "https://www.w3schools.com/java/java_methods.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java methods",
+      "checked_at": "2026-12-29T15:10:52.737246+00:00",
+      "verification": "http_content",
+      "source_title": "Java Methods"
+    },
+    {
+      "key": "w3-java-oop",
+      "title": "Java object-oriented programming",
+      "url": "https://www.w3schools.com/java/java_oop.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java object-oriented programming",
+      "checked_at": "2026-12-29T15:10:52.980739+00:00",
+      "verification": "http_content",
+      "source_title": "Java OOP (Object-Oriented Programming)"
+    },
+    {
+      "key": "w3-java-operators",
+      "title": "Java operators",
+      "url": "https://www.w3schools.com/java/java_operators.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java operators",
+      "checked_at": "2026-12-29T15:10:52.326963+00:00",
+      "verification": "http_content",
+      "source_title": "Java Operators"
+    },
+    {
+      "key": "w3-java-strings",
+      "title": "Java strings",
+      "url": "https://www.w3schools.com/java/java_strings.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java strings",
+      "checked_at": "2026-12-29T15:10:52.951616+00:00",
+      "verification": "http_content",
+      "source_title": "Java Strings"
+    },
+    {
+      "key": "w3-java-threads",
+      "title": "Java threads",
+      "url": "https://www.w3schools.com/java/java_threads.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java threads",
+      "checked_at": "2026-12-29T15:10:53.580950+00:00",
+      "verification": "http_content",
+      "source_title": "Java Threads"
+    },
+    {
+      "key": "w3-java-vars",
+      "title": "Java variables",
+      "url": "https://www.w3schools.com/java/java_variables.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "Java variables",
+      "checked_at": "2026-12-29T15:10:52.135259+00:00",
+      "verification": "http_content",
+      "source_title": "Java Variables"
+    },
+    {
+      "key": "w3-js",
+      "title": "JavaScript tutorial",
+      "url": "https://www.w3schools.com/js/default.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "JavaScript tutorial",
+      "checked_at": "2026-12-29T15:10:54.525987+00:00",
+      "verification": "http_content",
+      "source_title": "JavaScript Tutorial"
+    },
+    {
+      "key": "w3-js-async",
+      "title": "JavaScript async/await",
+      "url": "https://www.w3schools.com/js/js_async.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "JavaScript async/await",
+      "checked_at": "2026-12-29T15:10:54.681485+00:00",
+      "verification": "http_content",
+      "source_title": "JavaScript Asynchronous Programming"
+    },
+    {
+      "key": "w3-js-promises",
+      "title": "JavaScript promises",
+      "url": "https://www.w3schools.com/js/js_promise.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "JavaScript promises",
+      "checked_at": "2026-12-29T15:10:54.560744+00:00",
+      "verification": "http_content",
+      "source_title": "JavaScript Asynchronous Promises"
+    },
+    {
+      "key": "w3-react",
+      "title": "React tutorial",
+      "url": "https://www.w3schools.com/react/default.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "React tutorial",
+      "checked_at": "2026-12-29T15:10:54.920557+00:00",
+      "verification": "http_content",
+      "source_title": "React Tutorial"
+    },
+    {
+      "key": "w3-sql",
+      "title": "SQL tutorial",
+      "url": "https://www.w3schools.com/sql/default.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "SQL tutorial",
+      "checked_at": "2026-12-29T15:10:53.738245+00:00",
+      "verification": "http_content",
+      "source_title": "SQL Tutorial"
+    },
+    {
+      "key": "w3-sql-group",
+      "title": "SQL grouping",
+      "url": "https://www.w3schools.com/sql/sql_groupby.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "SQL grouping",
+      "checked_at": "2026-12-29T15:10:53.938309+00:00",
+      "verification": "http_content",
+      "source_title": "SQL GROUP BY Statement"
+    },
+    {
+      "key": "w3-sql-joins",
+      "title": "SQL joins",
+      "url": "https://www.w3schools.com/sql/sql_join.asp",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "SQL joins",
+      "checked_at": "2026-12-29T15:10:53.901295+00:00",
+      "verification": "http_content",
+      "source_title": "SQL Joins"
+    },
+    {
+      "key": "w3-ts",
+      "title": "TypeScript tutorial",
+      "url": "https://www.w3schools.com/typescript/index.php",
+      "provider": "W3Schools",
+      "kind": "tutorial",
+      "author": "",
+      "note": "",
+      "description": "TypeScript tutorial",
+      "checked_at": "2026-12-29T15:10:54.727390+00:00",
+      "verification": "http_content",
+      "source_title": "TypeScript Tutorial"
+    }
+  ],
+  "bindings": [
+    {
+      "subject": "DSA",
+      "topic": "algorithm-foundations",
+      "resources": [
+        "gfg-complexity",
+        "w3-dsa",
+        "tp-dsa",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "complexity-arrays-strings",
+      "resources": [
+        "gfg-arrays",
+        "gfg-strings",
+        "gfg-complexity",
+        "tp-arrays",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "searching-sorting-prefix",
+      "resources": [
+        "gfg-search",
+        "gfg-sort",
+        "gfg-prefix",
+        "cp-binary",
+        "visual-sort",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "recursion-sorting-pointers",
+      "resources": [
+        "gfg-recursion",
+        "gfg-two-pointers",
+        "gfg-sort",
+        "tp-sort",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "hashing-sliding-window",
+      "resources": [
+        "gfg-hash",
+        "gfg-window",
+        "gfg-two-pointers",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "arrays-hashing-mixed",
+      "resources": [
+        "gfg-arrays",
+        "gfg-hash",
+        "gfg-prefix",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "linked-lists",
+      "resources": [
+        "gfg-list",
+        "tp-linked",
+        "visual-list",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "stacks-and-queues",
+      "resources": [
+        "gfg-stack",
+        "gfg-queue",
+        "tp-stack",
+        "tp-queue",
+        "visual-list",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-search-intervals",
+      "resources": [
+        "cp-binary",
+        "gfg-search",
+        "gfg-sort",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-trees",
+      "resources": [
+        "gfg-tree",
+        "tp-tree",
+        "visual-tree",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-search-trees",
+      "resources": [
+        "gfg-bst",
+        "visual-tree",
+        "tp-tree",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "heaps-priority-queues",
+      "resources": [
+        "gfg-heap",
+        "visual-heap",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "backtracking",
+      "resources": [
+        "gfg-backtrack",
+        "gfg-recursion",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "greedy",
+      "resources": [
+        "gfg-greedy",
+        "gfg-sort",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-traversal",
+      "resources": [
+        "gfg-graph",
+        "cp-bfs",
+        "cp-dfs",
+        "visual-graph",
+        "video-graph"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-advanced",
+      "resources": [
+        "cp-topo",
+        "cp-dsu",
+        "cp-dijkstra",
+        "gfg-graph",
+        "video-graph"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "dp-1d",
+      "resources": [
+        "cp-dp",
+        "gfg-dp",
+        "tp-dp",
+        "video-dp"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "dp-knapsack-grid",
+      "resources": [
+        "cp-knapsack",
+        "gfg-dp",
+        "video-dp"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "dp-strings-subsequences",
+      "resources": [
+        "cp-lis",
+        "gfg-dp",
+        "video-dp"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "tries-bits-math",
+      "resources": [
+        "gfg-trie",
+        "cp-bit",
+        "cp-sieve",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "advanced-array-string",
+      "resources": [
+        "gfg-arrays",
+        "gfg-strings",
+        "gfg-two-pointers",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "advanced-window-hashing",
+      "resources": [
+        "gfg-window",
+        "gfg-hash",
+        "gfg-prefix",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "window-mastery",
+      "resources": [
+        "gfg-window",
+        "gfg-strings",
+        "gfg-two-pointers",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "search-on-answer",
+      "resources": [
+        "cp-binary",
+        "gfg-search",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "advanced-trees",
+      "resources": [
+        "cp-lca",
+        "cp-segment",
+        "gfg-tree",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "heaps-streams-design",
+      "resources": [
+        "gfg-heap",
+        "visual-heap",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "constraint-backtracking",
+      "resources": [
+        "gfg-backtrack",
+        "gfg-recursion",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-connectivity",
+      "resources": [
+        "cp-dsu",
+        "cp-bfs",
+        "cp-dfs",
+        "video-graph"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-weighted",
+      "resources": [
+        "cp-dijkstra",
+        "cp-mst",
+        "gfg-graph",
+        "video-graph"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "dp-intervals-stocks",
+      "resources": [
+        "cp-dp",
+        "gfg-dp",
+        "video-dp"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "dp-strings-hard",
+      "resources": [
+        "cp-lis",
+        "gfg-dp",
+        "video-dp"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "dp-advanced",
+      "resources": [
+        "cp-dp",
+        "cp-knapsack",
+        "cp-lis",
+        "video-dp"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "design-ds",
+      "resources": [
+        "gfg-hash",
+        "gfg-heap",
+        "gfg-trie",
+        "java-collections",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "trie-bit-patterns",
+      "resources": [
+        "gfg-trie",
+        "cp-bit",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "greedy-scheduling",
+      "resources": [
+        "gfg-greedy",
+        "gfg-sort",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "interval-sweep",
+      "resources": [
+        "cp-sweep",
+        "gfg-sort",
+        "gfg-two-pointers",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "revision-linear",
+      "resources": [
+        "gfg-arrays",
+        "gfg-list",
+        "gfg-stack",
+        "cp-binary",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "revision-linear-final",
+      "resources": [
+        "gfg-arrays",
+        "gfg-list",
+        "gfg-stack",
+        "cp-binary",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "revision-trees",
+      "resources": [
+        "gfg-tree",
+        "gfg-heap",
+        "gfg-graph",
+        "gfg-dp",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "revision-trees-graphs-dp",
+      "resources": [
+        "gfg-tree",
+        "gfg-heap",
+        "gfg-graph",
+        "gfg-dp",
+        "video-dsa-deep"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "revision-graphs-dp",
+      "resources": [
+        "gfg-graph",
+        "cp-dsu",
+        "gfg-dp",
+        "video-graph",
+        "video-dp"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "weak-area-repair",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "mock-block-1",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "mock-block-2",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "timed-mock-1",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "weak-area-drill-1",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "timed-mock-2",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "timed-mock-3",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "pattern-integration",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "timed-mock-4",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "full-mock-loops",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "final-pattern-review",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "program-finale",
+      "resources": [
+        "w3-dsa",
+        "tp-dsa",
+        "gfg-arrays",
+        "gfg-graph",
+        "video-dsa"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "java-basics",
+      "resources": [
+        "java-current",
+        "java-basics",
+        "w3-java",
+        "tp-java",
+        "video-java"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "methods-arrays-strings",
+      "resources": [
+        "java-current",
+        "java-methods",
+        "java-arrays",
+        "java-strings",
+        "w3-java-methods",
+        "video-java"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "oop-foundations",
+      "resources": [
+        "java-current",
+        "java-classes",
+        "w3-java-oop",
+        "tp-oop",
+        "video-java"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "oop-depth-and-exceptions",
+      "resources": [
+        "java-inheritance",
+        "java-interfaces",
+        "java-exceptions",
+        "java-classes",
+        "w3-java-exceptions",
+        "video-java"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "collections-and-generics",
+      "resources": [
+        "java-collections-current",
+        "java-collections",
+        "java-generics",
+        "w3-java-list",
+        "w3-java-map",
+        "tp-collections",
+        "video-java"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "modern-java-and-tooling",
+      "resources": [
+        "java-fp-current",
+        "java-streams",
+        "java-concurrency",
+        "maven",
+        "junit",
+        "video-java"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "git-and-linux",
+      "resources": [
+        "git-start",
+        "git-branch",
+        "linux",
+        "w3-git",
+        "video-git",
+        "video-linux"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "sql-basics",
+      "resources": [
+        "pg-tutorial",
+        "pg-ddl",
+        "pg-query",
+        "w3-sql",
+        "tp-sql",
+        "video-sql"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "database-depth",
+      "resources": [
+        "pg-window",
+        "pg-index",
+        "pg-explain",
+        "pg-transaction",
+        "pg-cte",
+        "java-jdbc",
+        "video-sql"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "networking-and-http",
+      "resources": [
+        "mdn-http",
+        "mdn-methods",
+        "mdn-cookies",
+        "tp-network",
+        "video-api"
+      ]
+    },
+    {
+      "subject": "BACKEND",
+      "topic": "spring-and-rest",
+      "resources": [
+        "spring-rest",
+        "spring-di",
+        "spring-boot",
+        "tp-spring",
+        "video-spring"
+      ]
+    },
+    {
+      "subject": "BACKEND",
+      "topic": "spring-data-jpa",
+      "resources": [
+        "spring-jpa",
+        "spring-data",
+        "tp-jpa",
+        "video-spring"
+      ]
+    },
+    {
+      "subject": "BACKEND",
+      "topic": "spring-security",
+      "resources": [
+        "spring-security",
+        "owasp",
+        "owasp-cheats",
+        "video-spring"
+      ]
+    },
+    {
+      "subject": "BACKEND",
+      "topic": "backend-quality",
+      "resources": [
+        "spring-test",
+        "spring-cache",
+        "spring-async",
+        "spring-actuator",
+        "junit",
+        "openapi",
+        "video-spring"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "html-and-css",
+      "resources": [
+        "mdn-html",
+        "mdn-css",
+        "mdn-forms",
+        "mdn-flex",
+        "mdn-grid",
+        "w3-html",
+        "w3-css",
+        "tp-html",
+        "video-html",
+        "video-css"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-core",
+      "resources": [
+        "mdn-js",
+        "mdn-closures",
+        "mdn-arrays",
+        "mdn-modules",
+        "w3-js",
+        "tp-js",
+        "video-js"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-async-and-browser",
+      "resources": [
+        "mdn-dom",
+        "mdn-events",
+        "mdn-promises",
+        "mdn-async",
+        "mdn-loop",
+        "mdn-fetch",
+        "w3-js-promises",
+        "video-js"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "typescript",
+      "resources": [
+        "ts-handbook",
+        "ts-narrow",
+        "ts-generics",
+        "ts-utility",
+        "w3-ts",
+        "tp-ts",
+        "video-ts"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "react-basics",
+      "resources": [
+        "react-learn",
+        "react-state",
+        "react-effect",
+        "w3-react",
+        "tp-react",
+        "video-react"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "react-depth",
+      "resources": [
+        "react-hooks",
+        "react-state",
+        "react-router",
+        "react-testing",
+        "video-react"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "next-js",
+      "resources": [
+        "next-learn",
+        "next-app",
+        "next-server",
+        "next-data",
+        "next-actions",
+        "video-next"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "docker",
+      "resources": [
+        "docker-start",
+        "docker-build",
+        "docker-compose",
+        "tp-docker",
+        "video-docker"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "ci-cd",
+      "resources": [
+        "actions-start",
+        "actions-secrets",
+        "docker-build",
+        "video-git"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "cloud-and-nginx",
+      "resources": [
+        "aws-cloud",
+        "aws-iam",
+        "aws-ec2",
+        "aws-s3",
+        "aws-vpc",
+        "nginx",
+        "video-aws"
+      ]
+    },
+    {
+      "subject": "ARCHITECTURE",
+      "topic": "system-design",
+      "resources": [
+        "system-primer",
+        "aws-retries",
+        "patterns",
+        "video-system"
+      ]
+    },
+    {
+      "subject": "ARCHITECTURE",
+      "topic": "design-principles-and-final-revision",
+      "resources": [
+        "design-patterns",
+        "tp-design",
+        "patterns",
+        "system-primer",
+        "video-system"
+      ]
+    },
+    {
+      "subject": "ARCHITECTURE",
+      "topic": "distributed-systems-in-practice",
+      "resources": [
+        "patterns",
+        "aws-retries",
+        "sre",
+        "opentelemetry",
+        "video-system"
+      ]
+    },
+    {
+      "subject": "ARCHITECTURE",
+      "topic": "design-walkthroughs",
+      "resources": [
+        "system-primer",
+        "patterns",
+        "video-system"
+      ]
+    },
+    {
+      "subject": "ADV_BACKEND",
+      "topic": "concurrency-performance",
+      "resources": [
+        "java-concurrency",
+        "java-streams",
+        "java-collections",
+        "video-java"
+      ]
+    },
+    {
+      "subject": "ADV_BACKEND",
+      "topic": "reliable-messaging-caching",
+      "resources": [
+        "redis",
+        "kafka",
+        "rabbitmq",
+        "aws-retries"
+      ]
+    },
+    {
+      "subject": "AI_FOUNDATIONS",
+      "topic": "llm-foundations",
+      "resources": [
+        "hf-llm",
+        "hf-token",
+        "hf-generation",
+        "video-llm",
+        "video-llm-build"
+      ]
+    },
+    {
+      "subject": "AI_FOUNDATIONS",
+      "topic": "prompting-structured-output",
+      "resources": [
+        "anthropic-prompt",
+        "openai-structured",
+        "openai-tools",
+        "hf-llm",
+        "video-llm"
+      ]
+    },
+    {
+      "subject": "AI_FOUNDATIONS",
+      "topic": "embeddings-retrieval",
+      "resources": [
+        "openai-embedding",
+        "lang-retrieval",
+        "openai-retrieval",
+        "qdrant",
+        "faiss",
+        "rag-eval",
+        "video-rag"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "agents-101",
+      "resources": [
+        "anthropic-agents",
+        "agents-quick",
+        "agents-tools",
+        "openai-tools",
+        "hf-agents",
+        "video-agents"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "tool-use-model-context-protocol",
+      "resources": [
+        "mcp-intro",
+        "mcp-architecture",
+        "mcp-server",
+        "mcp-security",
+        "anthropic-tools",
+        "video-mcp"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "planning-orchestration",
+      "resources": [
+        "anthropic-agents",
+        "langgraph",
+        "lang-hitl",
+        "agents-quick",
+        "hf-agents",
+        "video-agents",
+        "hf-langgraph",
+        "video-langgraph"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "memory-context-engineering",
+      "resources": [
+        "anthropic-context",
+        "lang-memory",
+        "agents-sessions",
+        "hf-langgraph",
+        "video-langgraph"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "multi-agent-patterns",
+      "resources": [
+        "anthropic-multi",
+        "agents-handoff",
+        "langgraph",
+        "anthropic-agents",
+        "hf-langgraph",
+        "video-langgraph"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "evaluating-agents",
+      "resources": [
+        "agent-evals",
+        "agents-tracing",
+        "rag-eval",
+        "video-langgraph"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "securing-agentic-systems",
+      "resources": [
+        "owasp-llm",
+        "mcp-security",
+        "agents-guard",
+        "openai-safety",
+        "video-mcp-security"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "operating-llm-apps",
+      "resources": [
+        "openai-prod",
+        "agents-tracing",
+        "opentelemetry",
+        "sre-incident"
+      ]
+    },
+    {
+      "subject": "AI_PROJECTS",
+      "topic": "project-1-rag-study-assistant",
+      "resources": [
+        "lang-rag",
+        "lang-retrieval",
+        "openai-retrieval",
+        "rag-eval",
+        "video-rag"
+      ]
+    },
+    {
+      "subject": "AI_PROJECTS",
+      "topic": "project-2-tool-using-personal-agent",
+      "resources": [
+        "agents-quick",
+        "agents-tools",
+        "agents-sessions",
+        "agents-guard",
+        "agent-evals",
+        "hf-agents",
+        "video-agents"
+      ]
+    },
+    {
+      "subject": "AI_PROJECTS",
+      "topic": "project-3-multi-agent-workflow",
+      "resources": [
+        "agents-handoff",
+        "anthropic-multi",
+        "langgraph",
+        "agents-tracing",
+        "agent-evals",
+        "hf-langgraph",
+        "video-langgraph"
+      ]
+    },
+    {
+      "subject": "CLOUD_PLATFORM",
+      "topic": "containers-at-scale",
+      "resources": [
+        "kubernetes",
+        "kube-probes",
+        "kube-deploy",
+        "video-kube"
+      ]
+    },
+    {
+      "subject": "CLOUD_PLATFORM",
+      "topic": "infrastructure-as-code-delivery",
+      "resources": [
+        "terraform",
+        "actions-start",
+        "opentelemetry",
+        "sre-incident",
+        "video-terraform"
+      ]
+    },
+    {
+      "subject": "CAREER",
+      "topic": "behavioral-project-storytelling",
+      "resources": [
+        "gh-readme",
+        "gh-project",
+        "system-primer"
+      ]
+    },
+    {
+      "subject": "CAREER",
+      "topic": "ai-engineer-interviews",
+      "resources": [
+        "hf-llm",
+        "anthropic-agents",
+        "agent-evals",
+        "owasp-llm",
+        "system-primer",
+        "video-llm"
+      ]
+    },
+    {
+      "subject": "CAPSTONE",
+      "topic": "capstone-sprint-i",
+      "resources": [
+        "gh-project",
+        "agents-quick",
+        "spring-rest",
+        "react-learn",
+        "gh-readme"
+      ]
+    },
+    {
+      "subject": "CAPSTONE",
+      "topic": "capstone-sprint-ii",
+      "resources": [
+        "agent-evals",
+        "agents-guard",
+        "docker-compose",
+        "opentelemetry",
+        "gh-readme"
+      ]
+    },
+    {
+      "subject": "CAPSTONE",
+      "topic": "spaced-revision-i",
+      "resources": [
+        "java-basics",
+        "pg-tutorial",
+        "spring-boot",
+        "react-learn",
+        "docker-start",
+        "video-java"
+      ]
+    },
+    {
+      "subject": "CAPSTONE",
+      "topic": "spaced-revision-ii",
+      "resources": [
+        "anthropic-agents",
+        "hf-llm",
+        "lang-retrieval",
+        "owasp-llm",
+        "system-primer",
+        "video-llm"
+      ]
+    },
+    {
+      "subject": "CAPSTONE",
+      "topic": "program-finale",
+      "resources": [
+        "gh-project",
+        "gh-readme",
+        "sre"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "java-basics",
+      "subtopic": "day-002",
+      "resources": [
+        "w3-java-vars"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "java-basics",
+      "subtopic": "day-003",
+      "resources": [
+        "w3-java-operators"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "java-basics",
+      "subtopic": "day-004",
+      "resources": [
+        "w3-java-input"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "java-basics",
+      "subtopic": "day-005",
+      "resources": [
+        "w3-java-if"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "algorithm-foundations",
+      "subtopic": "day-006",
+      "resources": [
+        "gfg-complexity"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "java-basics",
+      "subtopic": "day-006",
+      "resources": [
+        "w3-java-loops"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "methods-arrays-strings",
+      "subtopic": "day-008",
+      "resources": [
+        "java-methods"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "complexity-arrays-strings",
+      "subtopic": "day-008",
+      "resources": [
+        "gfg-complexity"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "complexity-arrays-strings",
+      "subtopic": "day-009",
+      "resources": [
+        "gfg-arrays"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "methods-arrays-strings",
+      "subtopic": "day-010",
+      "resources": [
+        "java-arrays",
+        "w3-java-arrays"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "complexity-arrays-strings",
+      "subtopic": "day-010",
+      "resources": [
+        "gfg-arrays"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "complexity-arrays-strings",
+      "subtopic": "day-011",
+      "resources": [
+        "gfg-arrays"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "methods-arrays-strings",
+      "subtopic": "day-011",
+      "resources": [
+        "java-arrays",
+        "w3-java-arrays"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "methods-arrays-strings",
+      "subtopic": "day-012",
+      "resources": [
+        "java-strings",
+        "w3-java-strings"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "complexity-arrays-strings",
+      "subtopic": "day-012",
+      "resources": [
+        "gfg-strings"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "complexity-arrays-strings",
+      "subtopic": "day-013",
+      "resources": [
+        "gfg-strings"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "oop-foundations",
+      "subtopic": "day-015",
+      "resources": [
+        "java-classes",
+        "w3-java-classes"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "searching-sorting-prefix",
+      "subtopic": "day-016",
+      "resources": [
+        "cp-binary",
+        "gfg-search"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "searching-sorting-prefix",
+      "subtopic": "day-017",
+      "resources": [
+        "gfg-sort",
+        "visual-sort"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "searching-sorting-prefix",
+      "subtopic": "day-018",
+      "resources": [
+        "gfg-sort",
+        "visual-sort"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "searching-sorting-prefix",
+      "subtopic": "day-019",
+      "resources": [
+        "gfg-prefix"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "oop-depth-and-exceptions",
+      "subtopic": "day-022",
+      "resources": [
+        "java-inheritance",
+        "w3-java-inherit"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "recursion-sorting-pointers",
+      "subtopic": "day-022",
+      "resources": [
+        "gfg-recursion"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "recursion-sorting-pointers",
+      "subtopic": "day-023",
+      "resources": [
+        "gfg-recursion"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "recursion-sorting-pointers",
+      "subtopic": "day-024",
+      "resources": [
+        "cp-binary",
+        "gfg-search"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "oop-depth-and-exceptions",
+      "subtopic": "day-024",
+      "resources": [
+        "java-interfaces",
+        "w3-java-interface"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "recursion-sorting-pointers",
+      "subtopic": "day-025",
+      "resources": [
+        "gfg-sort",
+        "visual-sort"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "recursion-sorting-pointers",
+      "subtopic": "day-026",
+      "resources": [
+        "gfg-sort",
+        "visual-sort"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "oop-depth-and-exceptions",
+      "subtopic": "day-027",
+      "resources": [
+        "java-exceptions",
+        "tp-exceptions"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "recursion-sorting-pointers",
+      "subtopic": "day-027",
+      "resources": [
+        "gfg-two-pointers"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "collections-and-generics",
+      "subtopic": "day-029",
+      "resources": [
+        "w3-java-list",
+        "java-collections"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "hashing-sliding-window",
+      "subtopic": "day-029",
+      "resources": [
+        "gfg-two-pointers"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "hashing-sliding-window",
+      "subtopic": "day-030",
+      "resources": [
+        "gfg-hash"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "hashing-sliding-window",
+      "subtopic": "day-031",
+      "resources": [
+        "gfg-hash"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "collections-and-generics",
+      "subtopic": "day-031",
+      "resources": [
+        "w3-java-map",
+        "java-collections"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "hashing-sliding-window",
+      "subtopic": "day-032",
+      "resources": [
+        "gfg-two-pointers"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "hashing-sliding-window",
+      "subtopic": "day-033",
+      "resources": [
+        "gfg-window"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "hashing-sliding-window",
+      "subtopic": "day-034",
+      "resources": [
+        "gfg-window"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "collections-and-generics",
+      "subtopic": "day-034",
+      "resources": [
+        "java-generics"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "modern-java-and-tooling",
+      "subtopic": "day-036",
+      "resources": [
+        "java-streams",
+        "w3-java-lambda"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "modern-java-and-tooling",
+      "subtopic": "day-037",
+      "resources": [
+        "java-streams"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "arrays-hashing-mixed",
+      "subtopic": "day-037",
+      "resources": [
+        "gfg-window"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "arrays-hashing-mixed",
+      "subtopic": "day-038",
+      "resources": [
+        "gfg-strings"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "modern-java-and-tooling",
+      "subtopic": "day-038",
+      "resources": [
+        "java-files"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "arrays-hashing-mixed",
+      "subtopic": "day-039",
+      "resources": [
+        "gfg-prefix"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "modern-java-and-tooling",
+      "subtopic": "day-039",
+      "resources": [
+        "java-concurrency",
+        "w3-java-threads"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "arrays-hashing-mixed",
+      "subtopic": "day-040",
+      "resources": [
+        "gfg-two-pointers"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "modern-java-and-tooling",
+      "subtopic": "day-040",
+      "resources": [
+        "java-concurrency",
+        "w3-java-threads"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "modern-java-and-tooling",
+      "subtopic": "day-041",
+      "resources": [
+        "maven",
+        "junit"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "linked-lists",
+      "subtopic": "day-043",
+      "resources": [
+        "gfg-list",
+        "visual-list"
+      ]
+    },
+    {
+      "subject": "FOUNDATIONS",
+      "topic": "git-and-linux",
+      "subtopic": "day-044",
+      "resources": [
+        "git-branch"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "linked-lists",
+      "subtopic": "day-044",
+      "resources": [
+        "gfg-list",
+        "visual-list"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "linked-lists",
+      "subtopic": "day-047",
+      "resources": [
+        "gfg-list",
+        "visual-list"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "linked-lists",
+      "subtopic": "day-048",
+      "resources": [
+        "gfg-list",
+        "visual-list"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "stacks-and-queues",
+      "subtopic": "day-053",
+      "resources": [
+        "gfg-stack"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-search-intervals",
+      "subtopic": "day-057",
+      "resources": [
+        "cp-binary",
+        "gfg-search"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-search-intervals",
+      "subtopic": "day-058",
+      "resources": [
+        "cp-binary",
+        "gfg-search"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-search-intervals",
+      "subtopic": "day-059",
+      "resources": [
+        "cp-binary",
+        "gfg-search"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-trees",
+      "subtopic": "day-064",
+      "resources": [
+        "gfg-tree"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-trees",
+      "subtopic": "day-065",
+      "resources": [
+        "gfg-tree"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-search-trees",
+      "subtopic": "day-071",
+      "resources": [
+        "gfg-bst",
+        "visual-tree"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-search-trees",
+      "subtopic": "day-072",
+      "resources": [
+        "gfg-bst",
+        "visual-tree"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "binary-search-trees",
+      "subtopic": "day-075",
+      "resources": [
+        "cp-lca"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "heaps-priority-queues",
+      "subtopic": "day-078",
+      "resources": [
+        "gfg-heap",
+        "visual-heap"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "heaps-priority-queues",
+      "subtopic": "day-080",
+      "resources": [
+        "gfg-heap",
+        "visual-heap"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "heaps-priority-queues",
+      "subtopic": "day-081",
+      "resources": [
+        "gfg-heap",
+        "visual-heap"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "backtracking",
+      "subtopic": "day-085",
+      "resources": [
+        "gfg-backtrack"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "backtracking",
+      "subtopic": "day-090",
+      "resources": [
+        "gfg-backtrack"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "greedy",
+      "subtopic": "day-092",
+      "resources": [
+        "gfg-greedy"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-traversal",
+      "subtopic": "day-100",
+      "resources": [
+        "cp-bfs"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-traversal",
+      "subtopic": "day-101",
+      "resources": [
+        "cp-dfs"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-advanced",
+      "subtopic": "day-106",
+      "resources": [
+        "cp-topo"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-advanced",
+      "subtopic": "day-108",
+      "resources": [
+        "cp-dsu"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-advanced",
+      "subtopic": "day-110",
+      "resources": [
+        "cp-dijkstra"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "graphs-advanced",
+      "subtopic": "day-111",
+      "resources": [
+        "cp-mst"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "dp-knapsack-grid",
+      "subtopic": "day-124",
+      "resources": [
+        "cp-knapsack"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "dp-knapsack-grid",
+      "subtopic": "day-125",
+      "resources": [
+        "cp-knapsack"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "dp-strings-subsequences",
+      "subtopic": "day-129",
+      "resources": [
+        "cp-lis"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "tries-bits-math",
+      "subtopic": "day-134",
+      "resources": [
+        "gfg-trie"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "tries-bits-math",
+      "subtopic": "day-137",
+      "resources": [
+        "cp-bit"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "window-mastery",
+      "subtopic": "day-197",
+      "resources": [
+        "gfg-window"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "window-mastery",
+      "subtopic": "day-201",
+      "resources": [
+        "gfg-window"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "advanced-trees",
+      "subtopic": "day-212",
+      "resources": [
+        "gfg-tree"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "advanced-trees",
+      "subtopic": "day-214",
+      "resources": [
+        "cp-lca"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "heaps-streams-design",
+      "subtopic": "day-219",
+      "resources": [
+        "gfg-heap",
+        "visual-heap"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "constraint-backtracking",
+      "subtopic": "day-229",
+      "resources": [
+        "gfg-backtrack"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "pattern-integration",
+      "subtopic": "day-323",
+      "resources": [
+        "gfg-stack"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "pattern-integration",
+      "subtopic": "day-324",
+      "resources": [
+        "gfg-window"
+      ]
+    },
+    {
+      "subject": "DSA",
+      "topic": "pattern-integration",
+      "subtopic": "day-325",
+      "resources": [
+        "gfg-tree"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "sql-basics",
+      "subtopic": "day-054",
+      "resources": [
+        "w3-sql-group"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "sql-basics",
+      "subtopic": "day-055",
+      "resources": [
+        "w3-sql-joins",
+        "pg-query"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "database-depth",
+      "subtopic": "day-057",
+      "resources": [
+        "pg-cte"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "database-depth",
+      "subtopic": "day-058",
+      "resources": [
+        "pg-window"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "database-depth",
+      "subtopic": "day-060",
+      "resources": [
+        "pg-index",
+        "pg-explain"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "database-depth",
+      "subtopic": "day-061",
+      "resources": [
+        "pg-transaction"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "database-depth",
+      "subtopic": "day-062",
+      "resources": [
+        "java-jdbc"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "networking-and-http",
+      "subtopic": "day-067",
+      "resources": [
+        "mdn-methods"
+      ]
+    },
+    {
+      "subject": "DATA_NETWORKS",
+      "topic": "networking-and-http",
+      "subtopic": "day-068",
+      "resources": [
+        "mdn-cookies"
+      ]
+    },
+    {
+      "subject": "BACKEND",
+      "topic": "backend-quality",
+      "subtopic": "day-093",
+      "resources": [
+        "spring-test"
+      ]
+    },
+    {
+      "subject": "BACKEND",
+      "topic": "backend-quality",
+      "subtopic": "day-094",
+      "resources": [
+        "openapi"
+      ]
+    },
+    {
+      "subject": "BACKEND",
+      "topic": "backend-quality",
+      "subtopic": "day-095",
+      "resources": [
+        "spring-cache",
+        "redis"
+      ]
+    },
+    {
+      "subject": "BACKEND",
+      "topic": "backend-quality",
+      "subtopic": "day-096",
+      "resources": [
+        "spring-async"
+      ]
+    },
+    {
+      "subject": "BACKEND",
+      "topic": "backend-quality",
+      "subtopic": "day-097",
+      "resources": [
+        "spring-actuator"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "html-and-css",
+      "subtopic": "day-100",
+      "resources": [
+        "mdn-forms",
+        "w3-forms"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "html-and-css",
+      "subtopic": "day-102",
+      "resources": [
+        "mdn-flex",
+        "w3-flex"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "html-and-css",
+      "subtopic": "day-103",
+      "resources": [
+        "mdn-grid",
+        "w3-grid"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "html-and-css",
+      "subtopic": "day-104",
+      "resources": [
+        "mdn-responsive"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-core",
+      "subtopic": "day-108",
+      "resources": [
+        "mdn-closures"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-core",
+      "subtopic": "day-110",
+      "resources": [
+        "mdn-arrays"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-core",
+      "subtopic": "day-111",
+      "resources": [
+        "mdn-modules"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-async-and-browser",
+      "subtopic": "day-113",
+      "resources": [
+        "mdn-dom"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-async-and-browser",
+      "subtopic": "day-114",
+      "resources": [
+        "mdn-events"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-async-and-browser",
+      "subtopic": "day-115",
+      "resources": [
+        "mdn-promises",
+        "w3-js-promises"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-async-and-browser",
+      "subtopic": "day-116",
+      "resources": [
+        "mdn-async",
+        "w3-js-async"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-async-and-browser",
+      "subtopic": "day-117",
+      "resources": [
+        "mdn-loop"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "javascript-async-and-browser",
+      "subtopic": "day-118",
+      "resources": [
+        "mdn-fetch"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "typescript",
+      "subtopic": "day-122",
+      "resources": [
+        "ts-narrow"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "typescript",
+      "subtopic": "day-124",
+      "resources": [
+        "ts-generics"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "typescript",
+      "subtopic": "day-125",
+      "resources": [
+        "ts-utility"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "react-basics",
+      "subtopic": "day-132",
+      "resources": [
+        "react-effect"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "react-depth",
+      "subtopic": "day-134",
+      "resources": [
+        "react-hooks"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "react-depth",
+      "subtopic": "day-135",
+      "resources": [
+        "react-state"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "react-depth",
+      "subtopic": "day-137",
+      "resources": [
+        "react-router"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "react-depth",
+      "subtopic": "day-139",
+      "resources": [
+        "react-testing"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "next-js",
+      "subtopic": "day-142",
+      "resources": [
+        "next-server"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "next-js",
+      "subtopic": "day-144",
+      "resources": [
+        "next-data"
+      ]
+    },
+    {
+      "subject": "FRONTEND",
+      "topic": "next-js",
+      "subtopic": "day-145",
+      "resources": [
+        "next-actions"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "docker",
+      "subtopic": "day-150",
+      "resources": [
+        "docker-build"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "docker",
+      "subtopic": "day-152",
+      "resources": [
+        "docker-compose"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "ci-cd",
+      "subtopic": "day-158",
+      "resources": [
+        "actions-secrets"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "cloud-and-nginx",
+      "subtopic": "day-163",
+      "resources": [
+        "aws-iam"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "cloud-and-nginx",
+      "subtopic": "day-164",
+      "resources": [
+        "aws-ec2"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "cloud-and-nginx",
+      "subtopic": "day-165",
+      "resources": [
+        "aws-s3"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "cloud-and-nginx",
+      "subtopic": "day-166",
+      "resources": [
+        "aws-vpc"
+      ]
+    },
+    {
+      "subject": "DEVOPS",
+      "topic": "cloud-and-nginx",
+      "subtopic": "day-167",
+      "resources": [
+        "nginx"
+      ]
+    },
+    {
+      "subject": "AI_FOUNDATIONS",
+      "topic": "llm-foundations",
+      "subtopic": "day-199",
+      "resources": [
+        "hf-generation"
+      ]
+    },
+    {
+      "subject": "AI_FOUNDATIONS",
+      "topic": "llm-foundations",
+      "subtopic": "day-201",
+      "resources": [
+        "hf-token"
+      ]
+    },
+    {
+      "subject": "AI_FOUNDATIONS",
+      "topic": "prompting-structured-output",
+      "subtopic": "day-207",
+      "resources": [
+        "openai-structured"
+      ]
+    },
+    {
+      "subject": "AI_FOUNDATIONS",
+      "topic": "embeddings-retrieval",
+      "subtopic": "day-211",
+      "resources": [
+        "openai-embedding"
+      ]
+    },
+    {
+      "subject": "AI_FOUNDATIONS",
+      "topic": "embeddings-retrieval",
+      "subtopic": "day-213",
+      "resources": [
+        "qdrant",
+        "faiss"
+      ]
+    },
+    {
+      "subject": "AI_FOUNDATIONS",
+      "topic": "embeddings-retrieval",
+      "subtopic": "day-216",
+      "resources": [
+        "rag-eval"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "agents-101",
+      "subtopic": "day-220",
+      "resources": [
+        "openai-tools",
+        "agents-tools"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "agents-101",
+      "subtopic": "day-223",
+      "resources": [
+        "anthropic-agents"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "tool-use-model-context-protocol",
+      "subtopic": "day-225",
+      "resources": [
+        "anthropic-tools",
+        "agents-tools"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "tool-use-model-context-protocol",
+      "subtopic": "day-226",
+      "resources": [
+        "anthropic-tools",
+        "agents-tools"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "tool-use-model-context-protocol",
+      "subtopic": "day-227",
+      "resources": [
+        "mcp-architecture"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "tool-use-model-context-protocol",
+      "subtopic": "day-228",
+      "resources": [
+        "mcp-architecture"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "tool-use-model-context-protocol",
+      "subtopic": "day-229",
+      "resources": [
+        "mcp-server"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "tool-use-model-context-protocol",
+      "subtopic": "day-230",
+      "resources": [
+        "mcp-security"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "planning-orchestration",
+      "subtopic": "day-237",
+      "resources": [
+        "lang-hitl"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "memory-context-engineering",
+      "subtopic": "day-239",
+      "resources": [
+        "agents-sessions",
+        "lang-memory"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "memory-context-engineering",
+      "subtopic": "day-240",
+      "resources": [
+        "anthropic-context"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "memory-context-engineering",
+      "subtopic": "day-242",
+      "resources": [
+        "anthropic-context"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "memory-context-engineering",
+      "subtopic": "day-243",
+      "resources": [
+        "lang-memory",
+        "agents-sessions"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "multi-agent-patterns",
+      "subtopic": "day-247",
+      "resources": [
+        "agents-handoff",
+        "anthropic-multi"
+      ]
+    },
+    {
+      "subject": "AGENTIC_AI",
+      "topic": "multi-agent-patterns",
+      "subtopic": "day-249",
+      "resources": [
+        "agents-handoff",
+        "anthropic-multi"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "evaluating-agents",
+      "subtopic": "day-253",
+      "resources": [
+        "agent-evals"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "evaluating-agents",
+      "subtopic": "day-254",
+      "resources": [
+        "agent-evals"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "evaluating-agents",
+      "subtopic": "day-255",
+      "resources": [
+        "agent-evals"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "evaluating-agents",
+      "subtopic": "day-256",
+      "resources": [
+        "agent-evals"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "evaluating-agents",
+      "subtopic": "day-257",
+      "resources": [
+        "agent-evals"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "securing-agentic-systems",
+      "subtopic": "day-260",
+      "resources": [
+        "owasp-llm"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "securing-agentic-systems",
+      "subtopic": "day-261",
+      "resources": [
+        "owasp-llm"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "securing-agentic-systems",
+      "subtopic": "day-262",
+      "resources": [
+        "agents-guard",
+        "mcp-security"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "securing-agentic-systems",
+      "subtopic": "day-263",
+      "resources": [
+        "owasp-llm"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "securing-agentic-systems",
+      "subtopic": "day-265",
+      "resources": [
+        "agents-guard",
+        "mcp-security"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "operating-llm-apps",
+      "subtopic": "day-267",
+      "resources": [
+        "agents-tracing"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "operating-llm-apps",
+      "subtopic": "day-268",
+      "resources": [
+        "openai-prod"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "operating-llm-apps",
+      "subtopic": "day-269",
+      "resources": [
+        "openai-prod"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "operating-llm-apps",
+      "subtopic": "day-270",
+      "resources": [
+        "openai-prod"
+      ]
+    },
+    {
+      "subject": "AI_PRODUCTION",
+      "topic": "operating-llm-apps",
+      "subtopic": "day-272",
+      "resources": [
+        "sre-incident"
+      ]
+    },
+    {
+      "subject": "AI_PROJECTS",
+      "topic": "project-1-rag-study-assistant",
+      "subtopic": "day-275",
+      "resources": [
+        "lang-rag",
+        "lang-retrieval"
+      ]
+    },
+    {
+      "subject": "AI_PROJECTS",
+      "topic": "project-1-rag-study-assistant",
+      "subtopic": "day-276",
+      "resources": [
+        "lang-rag",
+        "lang-retrieval"
+      ]
+    },
+    {
+      "subject": "AI_PROJECTS",
+      "topic": "project-2-tool-using-personal-agent",
+      "subtopic": "day-285",
+      "resources": [
+        "agents-guard"
+      ]
+    },
+    {
+      "subject": "AI_PROJECTS",
+      "topic": "project-3-multi-agent-workflow",
+      "subtopic": "day-290",
+      "resources": [
+        "agents-handoff"
+      ]
+    },
+    {
+      "subject": "AI_PROJECTS",
+      "topic": "project-3-multi-agent-workflow",
+      "subtopic": "day-292",
+      "resources": [
+        "agents-tracing",
+        "agent-evals"
+      ]
+    },
+    {
+      "subject": "CLOUD_PLATFORM",
+      "topic": "containers-at-scale",
+      "subtopic": "day-311",
+      "resources": [
+        "kube-probes"
+      ]
+    },
+    {
+      "subject": "CLOUD_PLATFORM",
+      "topic": "containers-at-scale",
+      "subtopic": "day-313",
+      "resources": [
+        "kube-deploy"
+      ]
+    },
+    {
+      "subject": "CLOUD_PLATFORM",
+      "topic": "infrastructure-as-code-delivery",
+      "subtopic": "day-319",
+      "resources": [
+        "opentelemetry"
+      ]
+    },
+    {
+      "subject": "CLOUD_PLATFORM",
+      "topic": "infrastructure-as-code-delivery",
+      "subtopic": "day-320",
+      "resources": [
+        "sre-incident"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-12-29T15:27:33.149804+00:00",
+  "topic_groups": 106,
+  "daily_sessions": 730,
+  "resources": 264,
+  "videos": 28,
+  "exact_daily_reference_groups": 180,
+  "topic_links": 518,
+  "daily_links": 233,
+  "excluded": [
+    {
+      "key": "gfg-sweep",
+      "url": "https://www.geeksforgeeks.org/dsa/sweep-line-algorithm-introduction-and-closest-pair/",
+      "reason": "HTTP 404"
+    },
+    {
+      "key": "visual-trie",
+      "url": "https://visualgo.net/en/trie",
+      "reason": "HTTP 404"
+    },
+    {
+      "key": "dev-java",
+      "url": "https://dev.java/learn/language-basics/",
+      "reason": "missing title, soft 404, or access challenge"
+    },
+    {
+      "key": "dev-records",
+      "url": "https://dev.java/learn/records/",
+      "reason": "missing title, soft 404, or access challenge"
+    },
+    {
+      "key": "dev-lambdas",
+      "url": "https://dev.java/learn/lambdas/",
+      "reason": "missing title, soft 404, or access challenge"
+    },
+    {
+      "key": "dev-collections",
+      "url": "https://dev.java/learn/api/collections-framework/",
+      "reason": "missing title, soft 404, or access challenge"
+    },
+    {
+      "key": "dev-streams",
+      "url": "https://dev.java/learn/api/streams/",
+      "reason": "missing title, soft 404, or access challenge"
+    },
+    {
+      "key": "aws-idempotent",
+      "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+      "reason": "missing title, soft 404, or access challenge"
+    },
+    {
+      "key": "amazon-interview",
+      "url": "https://www.amazon.jobs/content/en/how-we-hire/interview-prep/behavioral-interview-prep",
+      "reason": "missing title, soft 404, or access challenge"
+    }
+  ]
+}

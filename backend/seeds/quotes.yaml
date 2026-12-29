@@ -1,0 +1,1100 @@
+version: 1
+quotes:
+- day_of_year: 1
+  quote: Start before you feel ready; readiness is built by starting.
+  author: null
+- day_of_year: 2
+  quote: One honest hour of practice beats a day of planning to practice.
+  author: null
+- day_of_year: 3
+  quote: Discipline is choosing the next small step when motivation is quiet.
+  author: null
+- day_of_year: 4
+  quote: You do not need a perfect plan to make today count.
+  author: null
+- day_of_year: 5
+  quote: Show up for the work, and let the results catch up later.
+  author: null
+- day_of_year: 6
+  quote: Small consistent reps compound into unfair-looking skill.
+  author: null
+- day_of_year: 7
+  quote: The hardest problem on the page is still just a sequence of small steps.
+  author: null
+- day_of_year: 8
+  quote: Confusion is not failure; it is the feeling of learning beginning.
+  author: null
+- day_of_year: 9
+  quote: If you can explain it simply, you have actually understood it.
+  author: null
+- day_of_year: 10
+  quote: Write the brute force first; clarity beats cleverness at the start.
+  author: null
+- day_of_year: 11
+  quote: An algorithm you can derive is worth more than one you memorized.
+  author: null
+- day_of_year: 12
+  quote: Read the error message twice before changing the code.
+  author: null
+- day_of_year: 13
+  quote: Debugging is a conversation with your assumptions; listen carefully.
+  author: null
+- day_of_year: 14
+  quote: Name the invariant, and half the bugs reveal themselves.
+  author: null
+- day_of_year: 15
+  quote: 'Progress hides in boring places: notes, edge cases, and revision.'
+  author: null
+- day_of_year: 16
+  quote: You are allowed to solve it slowly; you are not allowed to skip understanding it.
+  author: null
+- day_of_year: 17
+  quote: Consistency turns average days into an extraordinary year.
+  author: null
+- day_of_year: 18
+  quote: A missed morning is not a missed day; a missed day is not a lost month.
+  author: null
+- day_of_year: 19
+  quote: The streak matters because you return, not because you never stumble.
+  author: null
+- day_of_year: 20
+  quote: 'Make the next decision obvious: open the dashboard and begin.'
+  author: null
+- day_of_year: 21
+  quote: Study the idea until you can rebuild it from a blank page.
+  author: null
+- day_of_year: 22
+  quote: Every expert has a long archive of clumsy first attempts.
+  author: null
+- day_of_year: 23
+  quote: Do the easy problem properly; fundamentals pay rent forever.
+  author: null
+- day_of_year: 24
+  quote: When stuck, shrink the problem until it confesses.
+  author: null
+- day_of_year: 25
+  quote: A clean base case prevents a messy story.
+  author: null
+- day_of_year: 26
+  quote: You cannot debug what you refuse to look at.
+  author: null
+- day_of_year: 27
+  quote: The best time to review is before you forget, not after.
+  author: null
+- day_of_year: 28
+  quote: Test the edge where your confidence is thinnest.
+  author: null
+- day_of_year: 29
+  quote: Your notes are a tool, not a museum; rewrite them until they help.
+  author: null
+- day_of_year: 30
+  quote: Depth beats breadth when you are building confidence.
+  author: null
+- day_of_year: 31
+  quote: Learn the pattern, then learn when the pattern lies.
+  author: null
+- day_of_year: 32
+  quote: Speed is a byproduct of repeated accuracy.
+  author: null
+- day_of_year: 33
+  quote: Today's discomfort is tomorrow's familiar ground.
+  author: null
+- day_of_year: 34
+  quote: Finish one thing fully before opening three new things.
+  author: null
+- day_of_year: 35
+  quote: A revision done today can save an hour tomorrow.
+  author: null
+- day_of_year: 36
+  quote: The person who understands the why can handle the how changing.
+  author: null
+- day_of_year: 37
+  quote: It is fine to look things up; it is not fine to stop asking why.
+  author: null
+- day_of_year: 38
+  quote: Type it out by hand; recognition is weaker than recall.
+  author: null
+- day_of_year: 39
+  quote: Draw the picture before you write the loop.
+  author: null
+- day_of_year: 40
+  quote: Every bug you fix teaches you something the textbook could not.
+  author: null
+- day_of_year: 41
+  quote: Silent progress still counts.
+  author: null
+- day_of_year: 42
+  quote: Do not trade understanding for the relief of copying an answer.
+  author: null
+- day_of_year: 43
+  quote: Consistency is a form of self-respect.
+  author: null
+- day_of_year: 44
+  quote: The goal is not to feel busy; the goal is to be ready.
+  author: null
+- day_of_year: 45
+  quote: You will not remember every detail, but you can remember how to find it.
+  author: null
+- day_of_year: 46
+  quote: Build the habit of finishing, not just starting.
+  author: null
+- day_of_year: 47
+  quote: A short focused session can outwork a long distracted one.
+  author: null
+- day_of_year: 48
+  quote: Ask what the problem is really testing before you code.
+  author: null
+- day_of_year: 49
+  quote: When in doubt, write down what you know and what you do not.
+  author: null
+- day_of_year: 50
+  quote: The blank page is a starting line, not a verdict.
+  author: null
+- day_of_year: 51
+  quote: Measure progress in reps you can repeat.
+  author: null
+- day_of_year: 52
+  quote: Hard days are part of the training, not an interruption of it.
+  author: null
+- day_of_year: 53
+  quote: Be patient with the process and strict with the distractions.
+  author: null
+- day_of_year: 54
+  quote: Your future self is watching what you do with this hour.
+  author: null
+- day_of_year: 55
+  quote: An hour today is a vote for the engineer you are becoming.
+  author: null
+- day_of_year: 56
+  quote: The work gets lighter when you stop negotiating with it.
+  author: null
+- day_of_year: 57
+  quote: Choose depth over dopamine.
+  author: null
+- day_of_year: 58
+  quote: There is no shortcut to the feeling of actually knowing.
+  author: null
+- day_of_year: 59
+  quote: When the code fails, let curiosity lead instead of frustration.
+  author: null
+- day_of_year: 60
+  quote: You cannot think your way into consistency; you must act your way into it.
+  author: null
+- day_of_year: 61
+  quote: A calm mind finds more bugs than a rushed one.
+  author: null
+- day_of_year: 62
+  quote: Take the note, take the break, then take the next step.
+  author: null
+- day_of_year: 63
+  quote: You are closer than your impatience makes you feel.
+  author: null
+- day_of_year: 64
+  quote: The only wasted practice is the practice you did not reflect on.
+  author: null
+- day_of_year: 65
+  quote: Trade perfection for iteration.
+  author: null
+- day_of_year: 66
+  quote: Learn to enjoy the click of a failing test turning green.
+  author: null
+- day_of_year: 67
+  quote: A strong foundation makes speed safe.
+  author: null
+- day_of_year: 68
+  quote: Do not compare your chapter one with someone else's highlight reel.
+  author: null
+- day_of_year: 69
+  quote: Small wins deserve to be noticed; they are fuel, not vanity.
+  author: null
+- day_of_year: 70
+  quote: Sleep is part of the study plan.
+  author: null
+- day_of_year: 71
+  quote: A rested brain spots patterns a tired one misses.
+  author: null
+- day_of_year: 72
+  quote: Rest is not a reward for finishing; it is part of finishing well.
+  author: null
+- day_of_year: 73
+  quote: You can be disciplined without being harsh with yourself.
+  author: null
+- day_of_year: 74
+  quote: Tomorrow's focus is built by tonight's rest.
+  author: null
+- day_of_year: 75
+  quote: One clear task at a time is a superpower.
+  author: null
+- day_of_year: 76
+  quote: The mind wanders; bring it back without a lecture.
+  author: null
+- day_of_year: 77
+  quote: Make your environment make the right choice easy.
+  author: null
+- day_of_year: 78
+  quote: Put the phone away and watch time return to you.
+  author: null
+- day_of_year: 79
+  quote: Boredom is often the doorway to deep focus.
+  author: null
+- day_of_year: 80
+  quote: Do the first two minutes before judging your motivation.
+  author: null
+- day_of_year: 81
+  quote: Momentum is manufactured by motion.
+  author: null
+- day_of_year: 82
+  quote: Start with the smallest version of the task.
+  author: null
+- day_of_year: 83
+  quote: A blank page becomes a draft when you lower the stakes.
+  author: null
+- day_of_year: 84
+  quote: You do not have to feel inspired to be effective.
+  author: null
+- day_of_year: 85
+  quote: Show up especially on the days you do not feel like it.
+  author: null
+- day_of_year: 86
+  quote: The habit is the real achievement; the streak is just its shadow.
+  author: null
+- day_of_year: 87
+  quote: Every day you practice, you make consistency more like your identity.
+  author: null
+- day_of_year: 88
+  quote: Discipline today buys freedom tomorrow.
+  author: null
+- day_of_year: 89
+  quote: The pain of regret is heavier than the weight of the work.
+  author: null
+- day_of_year: 90
+  quote: You can do hard things in small pieces.
+  author: null
+- day_of_year: 91
+  quote: Read the problem out loud; your ears catch what your eyes skip.
+  author: null
+- day_of_year: 92
+  quote: Review your own notes before searching for new ones.
+  author: null
+- day_of_year: 93
+  quote: The answer is often one assumption away.
+  author: null
+- day_of_year: 94
+  quote: Try the simplest example by hand.
+  author: null
+- day_of_year: 95
+  quote: If the code is confusing, the data structure probably is too.
+  author: null
+- day_of_year: 96
+  quote: Complexity analysis is a story about growth, not a ritual.
+  author: null
+- day_of_year: 97
+  quote: Write comments that explain decisions, not mechanics.
+  author: null
+- day_of_year: 98
+  quote: Choose names that make bugs harder to hide.
+  author: null
+- day_of_year: 99
+  quote: Refactor before the mess becomes furniture.
+  author: null
+- day_of_year: 100
+  quote: A working ugly solution is a bridge; cross it, then improve it.
+  author: null
+- day_of_year: 101
+  quote: Do not optimize what you do not yet understand.
+  author: null
+- day_of_year: 102
+  quote: Correctness first, clarity second, speed third.
+  author: null
+- day_of_year: 103
+  quote: Make it work, make it clear, make it fast.
+  author: null
+- day_of_year: 104
+  quote: The best code is code you can delete without fear.
+  author: null
+- day_of_year: 105
+  quote: A test is a promise you make to your future self.
+  author: null
+- day_of_year: 106
+  quote: Test behavior, not your favorite implementation detail.
+  author: null
+- day_of_year: 107
+  quote: When a test is flaky, fix the test before trusting it.
+  author: null
+- day_of_year: 108
+  quote: A failing test is a clue with its sleeves rolled up.
+  author: null
+- day_of_year: 109
+  quote: Edge cases are where average solutions stop and good ones begin.
+  author: null
+- day_of_year: 110
+  quote: 'Empty input, single element, all equal, already sorted: ask early.'
+  author: null
+- day_of_year: 111
+  quote: Boundaries are where stories change.
+  author: null
+- day_of_year: 112
+  quote: Think about zero, one, and many.
+  author: null
+- day_of_year: 113
+  quote: Draw the state before and after each step.
+  author: null
+- day_of_year: 114
+  quote: If you cannot trace it on paper, do not trust it in code.
+  author: null
+- day_of_year: 115
+  quote: The debugger is faster than guessing, almost always.
+  author: null
+- day_of_year: 116
+  quote: Print statements are not primitive; they are precise questions.
+  author: null
+- day_of_year: 117
+  quote: Reproduce the bug before fixing it.
+  author: null
+- day_of_year: 118
+  quote: Change one thing at a time.
+  author: null
+- day_of_year: 119
+  quote: Keep a list of hypotheses, then test the cheapest one first.
+  author: null
+- day_of_year: 120
+  quote: The bug is usually in the part you were sure about.
+  author: null
+- day_of_year: 121
+  quote: Read stack traces from the top down and the line numbers carefully.
+  author: null
+- day_of_year: 122
+  quote: A clean reproduction is half the fix.
+  author: null
+- day_of_year: 123
+  quote: Do not fix symptoms you cannot explain.
+  author: null
+- day_of_year: 124
+  quote: Every fix should come with a way to notice if it breaks again.
+  author: null
+- day_of_year: 125
+  quote: The compiler is your first reviewer; listen before it repeats itself.
+  author: null
+- day_of_year: 126
+  quote: Warnings are small debts; pay them early.
+  author: null
+- day_of_year: 127
+  quote: Consistency is built in ordinary moments, not heroic ones.
+  author: null
+- day_of_year: 128
+  quote: The plan is a compass, not a cage.
+  author: null
+- day_of_year: 129
+  quote: If today goes sideways, salvage one small win and begin again tomorrow.
+  author: null
+- day_of_year: 130
+  quote: Missing one day is an accident; quitting is a decision; do not make it.
+  author: null
+- day_of_year: 131
+  quote: Your streak is not fragile; your next action is what matters.
+  author: null
+- day_of_year: 132
+  quote: Perfectionism delays more dreams than failure ever has.
+  author: null
+- day_of_year: 133
+  quote: A rough draft is evidence of courage.
+  author: null
+- day_of_year: 134
+  quote: 'Learn in public with yourself: keep notes, track questions, revisit them.'
+  author: null
+- day_of_year: 135
+  quote: Curiosity is a study skill.
+  author: null
+- day_of_year: 136
+  quote: Ask why one more time.
+  author: null
+- day_of_year: 137
+  quote: Questions you write down stop haunting you and start helping you.
+  author: null
+- day_of_year: 138
+  quote: The best students are not the ones with no questions; they are the ones who chase their questions.
+  author: null
+- day_of_year: 139
+  quote: Teach the concept to an empty chair; the gaps will speak.
+  author: null
+- day_of_year: 140
+  quote: If it feels obvious, check whether you could prove it.
+  author: null
+- day_of_year: 141
+  quote: You understand recursion when you can explain why the base case is enough.
+  author: null
+- day_of_year: 142
+  quote: You understand graphs when you can choose the right traversal without guessing.
+  author: null
+- day_of_year: 143
+  quote: You understand dynamic programming when you can say what the state means in one sentence.
+  author: null
+- day_of_year: 144
+  quote: You understand pointers when you can draw each arrow.
+  author: null
+- day_of_year: 145
+  quote: You understand concurrency when you can name what is shared.
+  author: null
+- day_of_year: 146
+  quote: You understand a database when you can explain what happens before the commit.
+  author: null
+- day_of_year: 147
+  quote: You understand a network when you can follow one packet's journey.
+  author: null
+- day_of_year: 148
+  quote: You understand an operating system when you can see the trade-offs behind the abstraction.
+  author: null
+- day_of_year: 149
+  quote: You understand OOP when you can explain what you are hiding and why.
+  author: null
+- day_of_year: 150
+  quote: Abstractions are tools for managing complexity, not decorations.
+  author: null
+- day_of_year: 151
+  quote: Memorize less; derive more.
+  author: null
+- day_of_year: 152
+  quote: A formula forgotten is a small loss; a method forgotten is a large one.
+  author: null
+- day_of_year: 153
+  quote: Learn the shape of a problem before reaching for a template.
+  author: null
+- day_of_year: 154
+  quote: Patterns are useful servants and terrible masters.
+  author: null
+- day_of_year: 155
+  quote: When a template stops fitting, trust the first principles.
+  author: null
+- day_of_year: 156
+  quote: The simplest solution that meets the constraints is usually the most professional.
+  author: null
+- day_of_year: 157
+  quote: Clever code impresses for an afternoon; clear code pays for years.
+  author: null
+- day_of_year: 158
+  quote: Write for the teammate who will read this at midnight.
+  author: null
+- day_of_year: 159
+  quote: Comments should explain why, not repeat what.
+  author: null
+- day_of_year: 160
+  quote: Good names are free documentation.
+  author: null
+- day_of_year: 161
+  quote: Prefer boring, obvious control flow.
+  author: null
+- day_of_year: 162
+  quote: Handle errors where you can actually do something about them.
+  author: null
+- day_of_year: 163
+  quote: Do not swallow errors; future-you deserves the truth.
+  author: null
+- day_of_year: 164
+  quote: Log facts, not feelings.
+  author: null
+- day_of_year: 165
+  quote: Validate at the boundary; trust inside.
+  author: null
+- day_of_year: 166
+  quote: Make invalid states hard to represent.
+  author: null
+- day_of_year: 167
+  quote: Data shapes decide how hard the code will be.
+  author: null
+- day_of_year: 168
+  quote: Think about what changes before designing what stays.
+  author: null
+- day_of_year: 169
+  quote: The right data structure turns a struggle into a loop.
+  author: null
+- day_of_year: 170
+  quote: Where there is a nested loop, ask whether a lookup can replace it.
+  author: null
+- day_of_year: 171
+  quote: Where there is repeated work, ask what can be remembered.
+  author: null
+- day_of_year: 172
+  quote: Where there is a tree, ask what a traversal order reveals.
+  author: null
+- day_of_year: 173
+  quote: Where there is a graph, ask what is reachable and at what cost.
+  author: null
+- day_of_year: 174
+  quote: Breadth asks how close; depth asks how connected.
+  author: null
+- day_of_year: 175
+  quote: Sorting is often the first step toward a simpler problem.
+  author: null
+- day_of_year: 176
+  quote: Hashing trades memory for speed; spend it deliberately.
+  author: null
+- day_of_year: 177
+  quote: Two pointers work when the structure gives you a reason to move inward.
+  author: null
+- day_of_year: 178
+  quote: Sliding windows work when the answer is a contiguous region.
+  author: null
+- day_of_year: 179
+  quote: Binary search works when the answer space is monotonic; verify that first.
+  author: null
+- day_of_year: 180
+  quote: Recursion asks the same question on a smaller world.
+  author: null
+- day_of_year: 181
+  quote: Backtracking explores choices and un-chooses them carefully.
+  author: null
+- day_of_year: 182
+  quote: Dynamic programming is recursion plus memory plus discipline.
+  author: null
+- day_of_year: 183
+  quote: Greedy works when local choices are provably safe; prove it or test it hard.
+  author: null
+- day_of_year: 184
+  quote: Stacks remember what you still owe; queues remember who arrived first.
+  author: null
+- day_of_year: 185
+  quote: Heaps keep the most urgent thing visible.
+  author: null
+- day_of_year: 186
+  quote: Tries trade space for shared prefixes.
+  author: null
+- day_of_year: 187
+  quote: Union-find is about which group you belong to.
+  author: null
+- day_of_year: 188
+  quote: A graph is just relationships made explicit.
+  author: null
+- day_of_year: 189
+  quote: Always check whether the graph is directed, weighted, or cyclic.
+  author: null
+- day_of_year: 190
+  quote: In problems, constraints are hints in disguise.
+  author: null
+- day_of_year: 191
+  quote: Read the limits before choosing the approach.
+  author: null
+- day_of_year: 192
+  quote: An O(n log n) idea often starts with sorting.
+  author: null
+- day_of_year: 193
+  quote: An O(n) idea often starts with a hash map or a monotonic pointer.
+  author: null
+- day_of_year: 194
+  quote: An exponential idea needs pruning, memoization, or a different question.
+  author: null
+- day_of_year: 195
+  quote: When the brute force is too slow, ask what it recomputes.
+  author: null
+- day_of_year: 196
+  quote: When the obvious solution is too slow, change the representation.
+  author: null
+- day_of_year: 197
+  quote: When the answer is a number, ask whether it can be binary-searched.
+  author: null
+- day_of_year: 198
+  quote: When the task is about subarrays, think prefix aggregates.
+  author: null
+- day_of_year: 199
+  quote: When the task is about order, think stacks.
+  author: null
+- day_of_year: 200
+  quote: When the task is about reachability, think queues.
+  author: null
+- day_of_year: 201
+  quote: When the task is about shortest paths, ask what the edge weights are.
+  author: null
+- day_of_year: 202
+  quote: When the task is about schedules, ask what can be swapped.
+  author: null
+- day_of_year: 203
+  quote: When the task is about choices over time, ask what state you need to remember.
+  author: null
+- day_of_year: 204
+  quote: State is the heart of dynamic programming; choose it with care.
+  author: null
+- day_of_year: 205
+  quote: A recurrence is a promise about smaller versions of the same problem.
+  author: null
+- day_of_year: 206
+  quote: Memoization is a cache with a purpose.
+  author: null
+- day_of_year: 207
+  quote: Backtracking becomes fast when dead ends announce themselves early.
+  author: null
+- day_of_year: 208
+  quote: Try small cases until a pattern appears, then prove the pattern.
+  author: null
+- day_of_year: 209
+  quote: A pattern without proof is a hypothesis, not a solution.
+  author: null
+- day_of_year: 210
+  quote: Do not trust a greedy choice until you have tried to break it.
+  author: null
+- day_of_year: 211
+  quote: Do not trust a formula until you have checked it on a tiny case.
+  author: null
+- day_of_year: 212
+  quote: Do not trust an optimization until you have measured it.
+  author: null
+- day_of_year: 213
+  quote: Do not trust a benchmark until you know what it measured.
+  author: null
+- day_of_year: 214
+  quote: Measure first; then optimize the real bottleneck.
+  author: null
+- day_of_year: 215
+  quote: Readable and fast is better than clever and fragile.
+  author: null
+- day_of_year: 216
+  quote: The fastest operation is the one you never needed to do.
+  author: null
+- day_of_year: 217
+  quote: Memory is a budget, not an infinite warehouse.
+  author: null
+- day_of_year: 218
+  quote: Every recursive call has a cost; make sure it earns it.
+  author: null
+- day_of_year: 219
+  quote: The call stack is a physical place; respect its limits.
+  author: null
+- day_of_year: 220
+  quote: An iterative version can be clearer once the recursion is understood.
+  author: null
+- day_of_year: 221
+  quote: Do not fear rewriting; fear defending a design you no longer believe in.
+  author: null
+- day_of_year: 222
+  quote: Refactoring is how code stays alive.
+  author: null
+- day_of_year: 223
+  quote: Version control lets you be bold safely; commit small, meaningful steps.
+  author: null
+- day_of_year: 224
+  quote: A commit message is a tiny letter to your future self.
+  author: null
+- day_of_year: 225
+  quote: If you cannot describe the change in one sentence, split it.
+  author: null
+- day_of_year: 226
+  quote: Code review is a gift; accept it with curiosity.
+  author: null
+- day_of_year: 227
+  quote: Ask for feedback on the idea, not just the syntax.
+  author: null
+- day_of_year: 228
+  quote: When someone finds a bug in your work, thank the bug for showing up early.
+  author: null
+- day_of_year: 229
+  quote: Your code is not you; improve it without ego.
+  author: null
+- day_of_year: 230
+  quote: Mistakes are tuition; pay attention so you do not repeat the course.
+  author: null
+- day_of_year: 231
+  quote: The strongest engineers ask the most precise questions.
+  author: null
+- day_of_year: 232
+  quote: Admitting you do not know is the first step to knowing.
+  author: null
+- day_of_year: 233
+  quote: A question asked early saves hours of wandering.
+  author: null
+- day_of_year: 234
+  quote: 'Search well: read the docs, check the version, look for the error code.'
+  author: null
+- day_of_year: 235
+  quote: The answer you need is often in the documentation you skipped.
+  author: null
+- day_of_year: 236
+  quote: Learn the tools you use daily; shortcuts are compound interest.
+  author: null
+- day_of_year: 237
+  quote: Master your editor, your terminal, and your debugger.
+  author: null
+- day_of_year: 238
+  quote: Automate the repeated step so your attention stays on the hard part.
+  author: null
+- day_of_year: 239
+  quote: A good script is a small gift to your future self.
+  author: null
+- day_of_year: 240
+  quote: Document the weird parts; the obvious parts can speak for themselves.
+  author: null
+- day_of_year: 241
+  quote: 'Keep a running log of decisions: future-you will forget the context.'
+  author: null
+- day_of_year: 242
+  quote: When stuck for too long, explain the problem to someone else, even an empty room.
+  author: null
+- day_of_year: 243
+  quote: Take the walk; the answer often arrives when you stop forcing it.
+  author: null
+- day_of_year: 244
+  quote: Ideas need idle time to settle.
+  author: null
+- day_of_year: 245
+  quote: If a problem will not crack, switch to an easier related one and return.
+  author: null
+- day_of_year: 246
+  quote: Sleep on it, then reread the statement with fresh eyes.
+  author: null
+- day_of_year: 247
+  quote: Re-read the problem after every failed attempt; assumptions drift.
+  author: null
+- day_of_year: 248
+  quote: Underline the constraints, the outputs, and the examples.
+  author: null
+- day_of_year: 249
+  quote: Write your own examples; they reveal hidden requirements.
+  author: null
+- day_of_year: 250
+  quote: Test the sample first, then invent the nasty case.
+  author: null
+- day_of_year: 251
+  quote: No solution is complete until it handles the empty case.
+  author: null
+- day_of_year: 252
+  quote: No solution is complete until it handles the largest allowed input.
+  author: null
+- day_of_year: 253
+  quote: No solution is complete until you know its time and space cost.
+  author: null
+- day_of_year: 254
+  quote: Complexity is part of correctness at scale.
+  author: null
+- day_of_year: 255
+  quote: An elegant idea that times out is still a lesson.
+  author: null
+- day_of_year: 256
+  quote: An inelegant idea that passes is still progress; refine it later.
+  author: null
+- day_of_year: 257
+  quote: The first solution is a conversation starter, not a final answer.
+  author: null
+- day_of_year: 258
+  quote: Interviewers and compilers both reward clear reasoning.
+  author: null
+- day_of_year: 259
+  quote: Thinking aloud is a skill; practice it while studying.
+  author: null
+- day_of_year: 260
+  quote: Explain the trade-off before choosing the tool.
+  author: null
+- day_of_year: 261
+  quote: There is rarely one right answer; there are reasons for answers.
+  author: null
+- day_of_year: 262
+  quote: When two approaches look equal, test the one that is easier to verify.
+  author: null
+- day_of_year: 263
+  quote: Keep the simplest thing that could possibly work.
+  author: null
+- day_of_year: 264
+  quote: Complexity added "just in case" is complexity you must maintain forever.
+  author: null
+- day_of_year: 265
+  quote: Delete more than you add when you can.
+  author: null
+- day_of_year: 266
+  quote: A smaller surface area is a smaller bug surface.
+  author: null
+- day_of_year: 267
+  quote: Boring technology lets you spend your courage on the actual problem.
+  author: null
+- day_of_year: 268
+  quote: Do not outsource your understanding to a framework.
+  author: null
+- day_of_year: 269
+  quote: Use tools to go faster, not to stop thinking.
+  author: null
+- day_of_year: 270
+  quote: The fundamentals travel with you across every stack.
+  author: null
+- day_of_year: 271
+  quote: Learn the concept behind the command.
+  author: null
+- day_of_year: 272
+  quote: Mastery is repetitions plus reflection, not repetitions alone.
+  author: null
+- day_of_year: 273
+  quote: 'Practice deliberately: target the thing you keep getting wrong.'
+  author: null
+- day_of_year: 274
+  quote: Comfort zones are where plateaus live.
+  author: null
+- day_of_year: 275
+  quote: If it feels too easy, raise the difficulty or explain it more deeply.
+  author: null
+- day_of_year: 276
+  quote: If it feels too hard, lower the difficulty and rebuild the missing step.
+  author: null
+- day_of_year: 277
+  quote: Struggle at the right level is productive; struggle with no foothold is wasted.
+  author: null
+- day_of_year: 278
+  quote: Ask for a hint after honest effort, not before.
+  author: null
+- day_of_year: 279
+  quote: A hint is a shortcut to understanding only if you follow why it works.
+  author: null
+- day_of_year: 280
+  quote: Do not memorize solutions; memorize the questions that lead to them.
+  author: null
+- day_of_year: 281
+  quote: Rebuild yesterday's solution from scratch today.
+  author: null
+- day_of_year: 282
+  quote: Spaced repetition is not just for facts; revisit ideas after a sleep.
+  author: null
+- day_of_year: 283
+  quote: Interleave topics so your brain learns to choose, not just recognize.
+  author: null
+- day_of_year: 284
+  quote: Mix easy wins with hard challenges; both have a job.
+  author: null
+- day_of_year: 285
+  quote: Confidence comes from evidence; collect evidence of finishing.
+  author: null
+- day_of_year: 286
+  quote: Track your reps, not just your mood.
+  author: null
+- day_of_year: 287
+  quote: A study log is a mirror, not a judge.
+  author: null
+- day_of_year: 288
+  quote: Look at what you avoided last week; that is your syllabus for growth.
+  author: null
+- day_of_year: 289
+  quote: The topic you dread most is often closest to a breakthrough.
+  author: null
+- day_of_year: 290
+  quote: Fear of a topic shrinks the moment you open a book on it.
+  author: null
+- day_of_year: 291
+  quote: You do not have to love every subject to become excellent.
+  author: null
+- day_of_year: 292
+  quote: Be a beginner on purpose; it is the fastest way to grow.
+  author: null
+- day_of_year: 293
+  quote: Everyone you admire was once confused by something you find easy.
+  author: null
+- day_of_year: 294
+  quote: Comparison steals reps; focus returns them.
+  author: null
+- day_of_year: 295
+  quote: Your pace is valid, as long as you keep moving.
+  author: null
+- day_of_year: 296
+  quote: The finish line is built from ordinary Tuesdays.
+  author: null
+- day_of_year: 297
+  quote: Future-you will thank you for the notes you took today.
+  author: null
+- day_of_year: 298
+  quote: Future-you will thank you for the sleep you protected tonight.
+  author: null
+- day_of_year: 299
+  quote: Future-you will thank you for the hard thing you did not postpone.
+  author: null
+- day_of_year: 300
+  quote: Future-you will thank you for the distraction you left behind.
+  author: null
+- day_of_year: 301
+  quote: Make the choice future-you would applaud.
+  author: null
+- day_of_year: 302
+  quote: One page of notes is better than a perfect plan for ten pages.
+  author: null
+- day_of_year: 303
+  quote: Do a little more than you feel like; stop before resentment.
+  author: null
+- day_of_year: 304
+  quote: Leaving a session with a clear next step makes returning easy.
+  author: null
+- day_of_year: 305
+  quote: 'Start tomorrow before you close today: write the first task down.'
+  author: null
+- day_of_year: 306
+  quote: The desk you clear tonight is a gift to tomorrow's focus.
+  author: null
+- day_of_year: 307
+  quote: A tidy workspace is not magic, but it removes excuses.
+  author: null
+- day_of_year: 308
+  quote: Close the extra tabs; attention has a carrying capacity.
+  author: null
+- day_of_year: 309
+  quote: Single-task like your learning depends on it, because it does.
+  author: null
+- day_of_year: 310
+  quote: Boredom is not a problem to scroll away; it is a doorway.
+  author: null
+- day_of_year: 311
+  quote: When you feel the urge to switch tasks, wait two more minutes.
+  author: null
+- day_of_year: 312
+  quote: The urge to quit peaks right before the second wind.
+  author: null
+- day_of_year: 313
+  quote: Breathe, reread, and try one smaller step.
+  author: null
+- day_of_year: 314
+  quote: Frustration is energy without a direction; give it a next action.
+  author: null
+- day_of_year: 315
+  quote: You are not behind; you are here. Begin from here.
+  author: null
+- day_of_year: 316
+  quote: The best day to restart is today; the second best is the next minute.
+  author: null
+- day_of_year: 317
+  quote: A missed session is data, not identity.
+  author: null
+- day_of_year: 318
+  quote: Ask what made the session hard and design around it next time.
+  author: null
+- day_of_year: 319
+  quote: Systems beat willpower on tired days.
+  author: null
+- day_of_year: 320
+  quote: Prepare your materials the night before.
+  author: null
+- day_of_year: 321
+  quote: 'Make starting rituals small: open the file, read one line, begin.'
+  author: null
+- day_of_year: 322
+  quote: Momentum forgives an imperfect start but not endless delay.
+  author: null
+- day_of_year: 323
+  quote: Done and reviewed beats perfect and imaginary.
+  author: null
+- day_of_year: 324
+  quote: Publish your practice in small ways; finishing builds trust in yourself.
+  author: null
+- day_of_year: 325
+  quote: Keep promises to yourself, especially the small ones.
+  author: null
+- day_of_year: 326
+  quote: Self-trust is built one kept appointment at a time.
+  author: null
+- day_of_year: 327
+  quote: You can be kind to yourself and still expect effort.
+  author: null
+- day_of_year: 328
+  quote: Rest without guilt; work without dread.
+  author: null
+- day_of_year: 329
+  quote: Balance is not equal hours; it is honest attention to what matters.
+  author: null
+- day_of_year: 330
+  quote: A walk can be part of the work.
+  author: null
+- day_of_year: 331
+  quote: Hydrate, stretch, and return to the screen with fresh eyes.
+  author: null
+- day_of_year: 332
+  quote: The body is part of the study system.
+  author: null
+- day_of_year: 333
+  quote: Your brain is not a machine; treat it like a garden.
+  author: null
+- day_of_year: 334
+  quote: Water the habit daily, and do not dig it up to check the roots.
+  author: null
+- day_of_year: 335
+  quote: Plateaus are the soil where the next level takes root.
+  author: null
+- day_of_year: 336
+  quote: When progress feels invisible, review how far the starting line is.
+  author: null
+- day_of_year: 337
+  quote: Read an old note and notice how much is now obvious.
+  author: null
+- day_of_year: 338
+  quote: The feeling of knowing is not proof; test yourself.
+  author: null
+- day_of_year: 339
+  quote: Recall beats rereading; close the book and reconstruct.
+  author: null
+- day_of_year: 340
+  quote: Mistakes found during practice are discounts on future failure.
+  author: null
+- day_of_year: 341
+  quote: The mock interview is a rehearsal, not a verdict.
+  author: null
+- day_of_year: 342
+  quote: Bombing a practice question early is cheaper than bombing the real one.
+  author: null
+- day_of_year: 343
+  quote: Each weak answer points to a specific lesson; follow the pointer.
+  author: null
+- day_of_year: 344
+  quote: The goal is not to never fail; the goal is to fail cheaper each time.
+  author: null
+- day_of_year: 345
+  quote: Courage is trying the problem before you feel qualified.
+  author: null
+- day_of_year: 346
+  quote: You become qualified by attempting qualified work.
+  author: null
+- day_of_year: 347
+  quote: Take the hard problem in small bites.
+  author: null
+- day_of_year: 348
+  quote: Take the easy problem seriously.
+  author: null
+- day_of_year: 349
+  quote: Both easy and hard problems are training for judgment.
+  author: null
+- day_of_year: 350
+  quote: Judgment comes from many small decisions reviewed honestly.
+  author: null
+- day_of_year: 351
+  quote: After every problem, ask what general pattern you can keep.
+  author: null
+- day_of_year: 352
+  quote: After every bug, ask what assumption fooled you.
+  author: null
+- day_of_year: 353
+  quote: After every study session, ask what you would explain to a friend.
+  author: null
+- day_of_year: 354
+  quote: The explanation you can give is the knowledge you actually own.
+  author: null
+- day_of_year: 355
+  quote: Keep a list of questions you cannot yet answer; it is a treasure map.
+  author: null
+- day_of_year: 356
+  quote: Curiosity turns a syllabus into a set of puzzles.
+  author: null
+- day_of_year: 357
+  quote: You are allowed to find this fun.
+  author: null
+- day_of_year: 358
+  quote: Play with the idea; break it; see what it does.
+  author: null
+- day_of_year: 359
+  quote: The joy is not a distraction from learning; it is part of the retention.
+  author: null
+- day_of_year: 360
+  quote: When it stops being fun, shrink the challenge until it is interesting again.
+  author: null
+- day_of_year: 361
+  quote: Small curiosity is more sustainable than grand motivation.
+  author: null
+- day_of_year: 362
+  quote: The next hour is enough to change the direction of the month.
+  author: null
+- day_of_year: 363
+  quote: You do not need to see the whole staircase; take the next step.
+  author: null
+- day_of_year: 364
+  quote: One clean commit. One solved problem. One honest page. That is a good day.
+  author: null
+- day_of_year: 365
+  quote: Show up. Open the book. Write the first line.
+  author: null
+- day_of_year: 366
+  quote: Keep the promise. Build the streak. Trust the reps.
+  author: null

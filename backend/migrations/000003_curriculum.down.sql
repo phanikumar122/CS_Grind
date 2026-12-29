@@ -1,0 +1,9 @@
+DROP INDEX IF EXISTS idx_daily_schedules_subtopic;
+DROP INDEX IF EXISTS idx_daily_schedules_topic;
+DROP TABLE IF EXISTS daily_schedules;
+DROP INDEX IF EXISTS idx_subtopics_topic_order;
+DROP TABLE IF EXISTS subtopics;
+DROP INDEX IF EXISTS idx_topics_subject_order;
+DROP TABLE IF EXISTS topics;
+DROP INDEX IF EXISTS idx_subjects_track_order;
+DROP TABLE IF EXISTS subjects;

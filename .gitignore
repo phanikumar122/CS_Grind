@@ -1,0 +1,85 @@
+# Local environment and credentials (keep safe templates)
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private uploads, local databases, backups, and test captures
+/private/
+/.playwright-mcp/
+*.dump
+*.backup
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.pid
+*.pid.lock
+
+# Dependencies and package-manager caches
+node_modules/
+.pnpm-store/
+.npm/
+.pnp.*
+
+# Frontend builds, deployment output, and generated type declarations
+.next/
+out/
+.vercel/
+.netlify/
+.turbo/
+*.tsbuildinfo
+/frontend/next-env.d.ts
+
+# Backend binaries and build output
+/backend/bin/
+/backend/api
+/backend/admin
+/backend/migrate
+/backend/resources
+/backend/seed
+/backend/worker
+/dist/
+/build/
+*.test
+*.prof
+
+# Test reports, coverage, and browser artifacts
+coverage/
+coverage.out
+coverage.html
+playwright-report/
+test-results/
+blob-report/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Runtime logs and temporary files
+*.log
+*.log.*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+/tmp/
+/temp/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

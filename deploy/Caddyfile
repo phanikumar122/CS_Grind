@@ -1,0 +1,33 @@
+# Caddy reverse proxy for the CS Grind 2027 reference deployment.
+# Enable the optional Compose profile with:
+#   docker compose --profile proxy up -d
+# Set APP_DOMAIN to your public hostname (for example grind.example.com) so
+# Caddy can obtain and renew a TLS certificate automatically.
+
+{$APP_DOMAIN:localhost} {
+	encode zstd gzip
+
+	handle /api/* {
+		reverse_proxy api:8080
+	}
+
+	handle /healthz {
+		reverse_proxy api:8080
+	}
+
+	handle /readyz {
+		reverse_proxy api:8080
+	}
+
+	handle {
+		reverse_proxy web:3000
+	}
+
+	header {
+		-Server
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "no-referrer"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+	}
+}
