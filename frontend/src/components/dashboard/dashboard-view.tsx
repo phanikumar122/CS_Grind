@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { TrackCard } from "@/components/dashboard/track-card";
+import { DailyQuote } from "@/components/dashboard/daily-quote";
 import { StreakHeatmap } from "@/components/progress/streak-heatmap";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
@@ -322,6 +323,7 @@ export function DashboardView() {
         </div>
 
         <aside className="space-y-5">
+          <DailyQuote />
           <section
             className="rounded-2xl border border-border bg-card p-5 shadow-sm"
             aria-labelledby="streak-heading"

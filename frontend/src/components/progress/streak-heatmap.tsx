@@ -208,9 +208,10 @@ export function StreakHeatmap({
                   return (
                     <span
                       key={cell.date}
-                      role="img"
-                      aria-label={label}
-                      title={label}
+                      role={cell.day ? "img" : undefined}
+                      aria-hidden={cell.day ? undefined : true}
+                      aria-label={label || undefined}
+                      title={label || undefined}
                       className={cn(
                         "rounded-[2px]",
                         compact ? "size-2" : "size-3",

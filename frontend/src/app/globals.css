@@ -158,51 +158,6 @@
   }
 }
 
-.landing-surface {
-  --landing-glow-primary: rgba(114, 9, 183, 0.09);
-  --landing-glow-secondary: rgba(217, 114, 255, 0.07);
-  --landing-glow-bottom: rgba(114, 9, 183, 0.04);
-  --landing-grid: rgba(114, 9, 183, 0.045);
-  background-color: var(--background);
-  background-image:
-    radial-gradient(
-      ellipse 62% 55% at 88% 6%,
-      var(--landing-glow-primary),
-      transparent 66%
-    ),
-    radial-gradient(
-      46% 42% at 4% 96%,
-      var(--landing-glow-secondary),
-      transparent 70%
-    ),
-    radial-gradient(
-      ellipse 46% 42% at 4% 96%,
-      var(--landing-glow-bottom),
-      transparent 70%
-    ),
-    linear-gradient(var(--landing-grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--landing-grid) 1px, transparent 1px);
-  background-size:
-    auto,
-    auto,
-    auto,
-    34px 34px,
-    34px 34px;
-  background-position:
-    0 0,
-    0 0,
-    0 0,
-    -1px -1px,
-    -1px -1px;
-}
-
-.dark .landing-surface {
-  --landing-glow-primary: rgba(114, 9, 183, 0.35);
-  --landing-glow-secondary: rgba(217, 114, 255, 0.12);
-  --landing-glow-bottom: rgba(114, 9, 183, 0.15);
-  --landing-grid: rgba(255, 255, 255, 0.04);
-}
-
 .blueprint-grid {
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
@@ -215,24 +170,6 @@
   background-size: 18px 18px;
 }
 
-@keyframes marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-marquee {
-  animation: marquee 42s linear infinite;
-  will-change: transform;
-}
-
-.marquee-group:hover .animate-marquee {
-  animation-play-state: paused;
-}
-
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,
@@ -241,22 +178,5 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-  .animate-marquee {
-    animation: none !important;
-    transform: none !important;
-  }
-  .marquee-track {
-    flex-wrap: wrap;
-    width: auto !important;
-    row-gap: 0.75rem;
-    padding-block: 0.25rem;
-  }
-  .marquee-copy[data-duplicate="true"] {
-    display: none;
-  }
-  .marquee-copy {
-    flex-wrap: wrap;
-    row-gap: 0.75rem;
   }
 }

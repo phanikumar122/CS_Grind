@@ -1,7 +1,6 @@
 // Custom Cloudflare Worker entrypoint wrapping the OpenNext Next.js handler
 // so Cron Triggers can wake the InstaBox backend before the 20:30 IST reminder job.
 
-// @ts-expect-error .open-next/worker.js is generated during `opennextjs-cloudflare build`.
 import openNextHandler from "./.open-next/worker.js";
 
 interface WorkerEnv {
