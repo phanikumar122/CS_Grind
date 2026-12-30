@@ -12,6 +12,7 @@ Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, shadcn/ui (Radix)
 | `/roadmap` | All 365 days in expandable weekly sections; search, month filter, AI & agents filter |
 | `/progress` | Streaks, progress breakdown, 12-month activity calendar |
 | `/whiteboards`, `/whiteboards/[id]` | Excalidraw list + editor with autosave, associations, conflict handling |
+| `/todo` | Empty-by-default personal tasks; create, edit, complete, filter, and delete. Saved per account in this browser using local storage; no cross-device sync or study-task imports. |
 | `/settings` | Profile, daily reminder toggle, password change |
 
 ## Development

@@ -7,6 +7,7 @@ import {
   CalendarCheck2,
   Flame,
   LayoutDashboard,
+  ListTodo,
   ListRestart,
   LogOut,
   PenLine,
@@ -35,12 +36,6 @@ const navItems = [
     mobileLabel: "Today",
     icon: LayoutDashboard,
   },
-  {
-    href: "/review",
-    label: "Review",
-    mobileLabel: "Review",
-    icon: ListRestart,
-  },
   { href: "/roadmap", label: "Roadmap", mobileLabel: "Roadmap", icon: Route },
   {
     href: "/progress",
@@ -50,9 +45,16 @@ const navItems = [
   },
   {
     href: "/whiteboards",
-    label: "Whiteboards",
-    mobileLabel: "Boards",
+    label: "Whiteboard",
+    mobileLabel: "Whiteboard",
     icon: PenLine,
+  },
+  { href: "/todo", label: "To-Do", mobileLabel: "To-Do", icon: ListTodo },
+  {
+    href: "/review",
+    label: "Review",
+    mobileLabel: "Review",
+    icon: ListRestart,
   },
   {
     href: "/settings",
@@ -151,7 +153,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className="flex min-h-dvh flex-col bg-background">
       <header className="sticky top-0 z-40 border-b border-border/80 bg-background/85 backdrop-blur-xl">
         <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
-          <div className="flex items-center gap-7">
+          <div className="flex items-center gap-4">
             <Brand href="/dashboard" />
             {!isEditor && (
               <nav
@@ -166,7 +168,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                       href={item.href}
                       aria-current={active ? "page" : undefined}
                       className={cn(
-                        "inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-sm font-medium transition-colors",
+                        "inline-flex items-center gap-1.5 rounded-full px-2.5 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
                         active
                           ? "bg-primary text-primary-foreground"
                           : "text-muted-foreground hover:bg-secondary hover:text-foreground",
@@ -183,7 +185,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
           <div className="flex items-center gap-2.5">
             <ThemeToggle />
-            <div className="hidden text-right xl:block">
+            <div className="hidden text-right 2xl:block">
               <p className="max-w-[12rem] truncate text-sm font-medium leading-tight text-foreground">
                 {user.display_name}
               </p>
@@ -246,7 +248,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
           aria-label="Mobile navigation"
         >
-          <div className="grid grid-cols-6">
+          <div className="grid grid-cols-7">
             {navItems.map((item) => {
               const active = isActive(pathname, item.href);
               return (
@@ -255,7 +257,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "flex flex-col items-center gap-1 px-2 py-3 text-[11px] font-medium transition-colors",
+                    "flex min-w-0 flex-col items-center gap-1 px-0.5 py-3 text-[9px] font-medium transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring min-[375px]:text-[10px] sm:text-xs",
                     active
                       ? "text-primary"
                       : "text-muted-foreground hover:text-foreground",
