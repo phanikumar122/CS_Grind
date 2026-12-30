@@ -28,6 +28,7 @@ import { initials } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import { ApiError } from "@/lib/api";
 import { toast } from "sonner";
+import { LaunchCountdown } from "@/components/dashboard/launch-countdown";
 
 const navItems = [
   {
@@ -71,13 +72,26 @@ function isActive(pathname: string, href: string): boolean {
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
-export function AppShell({ children }: { children: React.ReactNode }) {
+export function AppShell({
+  children,
+  launchServerNow,
+}: {
+  children: React.ReactNode;
+  launchServerNow: number | null;
+}) {
   const pathname = usePathname();
   const router = useRouter();
   const { user, loading, error, refresh, logout } = useAuth();
   const loggingOutRef = useRef(false);
   const [loggingOut, setLoggingOut] = useState(false);
   const [retryingSession, setRetryingSession] = useState(false);
+  const launchLocked = launchServerNow !== null;
+
+  useEffect(() => {
+    if (user && launchLocked && pathname !== "/dashboard") {
+      router.replace("/dashboard");
+    }
+  }, [user, launchLocked, pathname, router]);
 
   useEffect(() => {
     if (!loading && !user && !error && !loggingOutRef.current) {
@@ -155,7 +169,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
           <div className="flex items-center gap-4">
             <Brand href="/dashboard" />
-            {!isEditor && (
+            {!launchLocked && !isEditor && (
               <nav
                 className="hidden items-center gap-1 lg:flex"
                 aria-label="Primary"
@@ -224,12 +238,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <main
         className={cn(
           "flex-1",
-          isEditor
-            ? ""
-            : "mx-auto w-full max-w-6xl px-4 py-6 pb-28 sm:px-6 sm:pt-8 sm:pb-28 lg:pb-12",
+          launchLocked
+            ? "mx-auto w-full max-w-6xl px-4 sm:px-6"
+            : isEditor
+              ? ""
+              : "mx-auto w-full max-w-6xl px-4 py-6 pb-28 sm:px-6 sm:pt-8 sm:pb-28 lg:pb-12",
         )}
       >
-        {user && !user.email_verified && !isEditor && (
+        {!launchLocked && user && !user.email_verified && !isEditor && (
           <p className="mb-5 rounded-xl border border-border bg-muted/40 px-4 py-3 text-sm leading-6">
             Confirm your email address.{" "}
             <Link
@@ -240,10 +256,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </Link>
           </p>
         )}
-        {children}
+        {launchServerNow !== null ? (
+          <LaunchCountdown key={launchServerNow} serverNow={launchServerNow} />
+        ) : (
+          children
+        )}
       </main>
 
-      {!isEditor && (
+      {!launchLocked && !isEditor && (
         <nav
           className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
           aria-label="Mobile navigation"
@@ -272,7 +292,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </nav>
       )}
 
-      {!isEditor && (
+      {!launchLocked && !isEditor && (
         <footer className="hidden border-t border-border/70 py-5 md:block">
           <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 text-xs text-muted-foreground">
             <span className="inline-flex items-center gap-1.5">
